@@ -660,3 +660,13 @@ button { cursor: pointer; }
   border-radius: var(--radius);
   background: #FFF9FB;
 }
+
+@media (max-width: 639px) {
+  .topbar-inner { padding: 0.5rem 0.75rem; gap: 0.4rem; }
+  .topbar-actions { gap: 0.35rem; }
+  .topbar-actions .btn { padding: 0.4rem 0.65rem; font-size: 0.88rem; }
+  .topbar-actions .btn-icon { padding: 0.4rem 0.55rem; min-width: 40px; }
+  .tabs { display: flex; width: 100%; }
+  .tab-btn { flex: 1 1 100%; text-align: center; }
+  .input-lg { flex: 1 1 140px; min-width: 0; }
+}

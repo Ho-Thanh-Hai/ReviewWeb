@@ -187,7 +187,7 @@
       '      <button type="button" class="btn btn-icon btn-sm" id="rw-close-modal" aria-label="Đóng">' + ICONS.close + '</button>' +
       '    </div>' +
       '    <label for="rw-api-key" style="font-weight:700;display:block;margin-bottom:0.35rem">Gemini API Key (chỉ lưu trên máy bạn)</label>' +
-      '    <input id="rw-api-key" class="input-lg" style="width:100%" type="password" value="' + esc(currentKey) + '" placeholder="Dán API key hoặc mở URL kèm ?k=KEY">' +
+      '    <input id="rw-api-key" class="input-lg" style="width:100%" type="password" value="' + esc(currentKey) + '" placeholder="Dán API key (hoặc ?k=KEY)">' +
       '    <p class="muted" style="font-size:0.86rem;margin-top:0.35rem">AI chỉ chạy khi bạn bấm nút "Hỏi AI". Không lưu key vào mã nguồn.</p>' +
       '    <label for="rw-ai-model" style="font-weight:700;display:block;margin:0.9rem 0 0.35rem">Model Gemini</label>' +
       '    <select id="rw-ai-model" class="input-lg" style="width:100%">' +
