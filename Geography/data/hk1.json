@@ -1,0 +1,4689 @@
+{
+  "subject": "geography",
+  "semester": "HK1",
+  "title": "Địa lí 12 – Thi Học kì 1 (Bài 1–15)",
+  "lessons": [
+    {
+      "id": 1,
+      "part": 1,
+      "partTitle": "Địa lí tự nhiên",
+      "title": "Bài 1: Vị trí địa lí và phạm vi lãnh thổ"
+    },
+    {
+      "id": 2,
+      "part": 1,
+      "partTitle": "Địa lí tự nhiên",
+      "title": "Bài 2: Thiên nhiên nhiệt đới ẩm gió mùa"
+    },
+    {
+      "id": 3,
+      "part": 1,
+      "partTitle": "Địa lí tự nhiên",
+      "title": "Bài 3: Sự phân hoá đa dạng của thiên nhiên"
+    },
+    {
+      "id": 4,
+      "part": 1,
+      "partTitle": "Địa lí tự nhiên",
+      "title": "Bài 4: Thực hành – Sự phân hoá tự nhiên"
+    },
+    {
+      "id": 5,
+      "part": 1,
+      "partTitle": "Địa lí tự nhiên",
+      "title": "Bài 5: Sử dụng hợp lí tài nguyên & bảo vệ môi trường"
+    },
+    {
+      "id": 6,
+      "part": 1,
+      "partTitle": "Địa lí tự nhiên",
+      "title": "Bài 6: Thực hành – Tuyên truyền bảo vệ môi trường"
+    },
+    {
+      "id": 7,
+      "part": 2,
+      "partTitle": "Địa lí dân cư",
+      "title": "Bài 7: Dân số Việt Nam"
+    },
+    {
+      "id": 8,
+      "part": 2,
+      "partTitle": "Địa lí dân cư",
+      "title": "Bài 8: Lao động và việc làm"
+    },
+    {
+      "id": 9,
+      "part": 2,
+      "partTitle": "Địa lí dân cư",
+      "title": "Bài 9: Đô thị hoá"
+    },
+    {
+      "id": 10,
+      "part": 2,
+      "partTitle": "Địa lí dân cư",
+      "title": "Bài 10: Thực hành – Chủ đề dân cư Việt Nam"
+    },
+    {
+      "id": 11,
+      "part": 3,
+      "partTitle": "Địa lí các ngành kinh tế",
+      "title": "Bài 11: Chuyển dịch cơ cấu kinh tế"
+    },
+    {
+      "id": 12,
+      "part": 3,
+      "partTitle": "Địa lí các ngành kinh tế",
+      "title": "Bài 12: Vấn đề phát triển ngành nông nghiệp"
+    },
+    {
+      "id": 13,
+      "part": 3,
+      "partTitle": "Địa lí các ngành kinh tế",
+      "title": "Bài 13: Vấn đề phát triển lâm nghiệp và thuỷ sản"
+    },
+    {
+      "id": 14,
+      "part": 3,
+      "partTitle": "Địa lí các ngành kinh tế",
+      "title": "Bài 14: Tổ chức lãnh thổ nông nghiệp"
+    },
+    {
+      "id": 15,
+      "part": 3,
+      "partTitle": "Địa lí các ngành kinh tế",
+      "title": "Bài 15: Thực hành – Nông, lâm, thuỷ sản"
+    }
+  ],
+  "exams": [
+    {
+      "id": 1,
+      "title": "Đề kiểm tra HK1 – Đề số 1"
+    },
+    {
+      "id": 2,
+      "title": "Đề kiểm tra HK1 – Đề số 2"
+    },
+    {
+      "id": 3,
+      "title": "Đề kiểm tra HK1 – Đề số 3"
+    },
+    {
+      "id": 4,
+      "title": "Đề kiểm tra HK1 – Đề số 4"
+    }
+  ],
+  "questions": [
+    {
+      "id": "geo_e1_mcq_01",
+      "lesson": 1,
+      "exam": 1,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Lãnh thổ nước ta nằm hoàn toàn trong vùng nội chí tuyến bán cầu Bắc, nên có",
+      "options": [
+        "khí hậu lạnh giá, tuyết rơi nhiều.",
+        "nền nhiệt cao, bức xạ luôn dương.",
+        "khối khí xích đạo khô nóng.",
+        "khí hậu cận cực, mưa rất ít."
+      ],
+      "answer": 1,
+      "explanation": "Việt Nam nằm trong vùng nội chí tuyến bán cầu Bắc nên quanh năm nền nhiệt cao, cán cân bức xạ luôn dương."
+    },
+    {
+      "id": "geo_e1_mcq_02",
+      "lesson": 1,
+      "exam": 1,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Điểm cực Bắc trên đất liền của nước ta thuộc xã Lũng Cú thuộc tỉnh",
+      "options": [
+        "Lạng Sơn.",
+        "Lào Cai.",
+        "Cao Bằng.",
+        "Tuyên Quang."
+      ],
+      "answer": 3,
+      "explanation": "Theo địa giới hành chính thống nhất từ 2025, xã Lũng Cú thuộc tỉnh Tuyên Quang."
+    },
+    {
+      "id": "geo_e1_mcq_03",
+      "lesson": 2,
+      "exam": 1,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Đặc điểm nào sau đây đúng với cấu trúc địa hình của nước ta?",
+      "options": [
+        "Địa hình có hai hướng chính là tây bắc - đông nam và vòng cung.",
+        "Địa hình chủ yếu là núi cao trên 2 000 m chiếm trên 85% diện tích.",
+        "Hướng nghiêng chung của địa hình là thấp dần từ đông nam sang tây bắc.",
+        "Không có các bậc địa hình kế tiếp nhau do không chịu vận động Tân kiến tạo."
+      ],
+      "answer": 0,
+      "explanation": "Địa hình nước ta có hai hướng chính là tây bắc - đông nam và vòng cung."
+    },
+    {
+      "id": "geo_e1_mcq_04",
+      "lesson": 2,
+      "exam": 1,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Gió mùa mùa đông hoạt động ở miền Bắc nước ta có hướng chủ yếu là",
+      "options": [
+        "đông nam.",
+        "tây bắc.",
+        "đông bắc.",
+        "tây nam."
+      ],
+      "answer": 2,
+      "explanation": "Gió mùa mùa đông ở miền Bắc thổi theo hướng đông bắc."
+    },
+    {
+      "id": "geo_e1_mcq_05",
+      "lesson": 3,
+      "exam": 1,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Đai nhiệt đới gió mùa chân núi ở miền Nam nước ta có độ cao giới hạn lên đến",
+      "options": [
+        "khoảng 600 - 700 m.",
+        "khoảng 1 000 m.",
+        "trên 3 000 m.",
+        "khoảng 2 600 m."
+      ],
+      "answer": 1,
+      "explanation": "Đai nhiệt đới gió mùa ở miền Nam lên đến độ cao khoảng 900–1 000 m."
+    },
+    {
+      "id": "geo_e1_mcq_06",
+      "lesson": 5,
+      "exam": 1,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Biện pháp quan trọng hàng đầu trong việc bảo vệ tài nguyên rừng đặc dụng ở nước ta là",
+      "options": [
+        "bảo vệ cảnh quan, đa dạng sinh học.",
+        "khai thác tối đa gỗ quý hiếm.",
+        "chặt thực bì trồng cây ăn quả.",
+        "đưa nước mặn vào rừng nuôi tôm."
+      ],
+      "answer": 0,
+      "explanation": "Rừng đặc dụng ưu tiên bảo vệ cảnh quan và đa dạng sinh học."
+    },
+    {
+      "id": "geo_e1_mcq_07",
+      "lesson": 7,
+      "exam": 1,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Hiện nay, cơ cấu dân số theo nhóm tuổi ở nước ta đang có sự chuyển dịch theo hướng",
+      "options": [
+        "cơ cấu nhóm tuổi hoàn toàn cố định không hề biến đổi qua các giai đoạn phát triển.",
+        "tỉ lệ nhóm từ 65 tuổi trở lên đã vượt mức 50% tổng dân số cả nước.",
+        "tỉ lệ nhóm 0 - 14 tuổi tăng rất nhanh và tỉ lệ người già giảm mạnh.",
+        "tỉ lệ nhóm 0 - 14 tuổi giảm, tỉ lệ nhóm từ 65 tuổi trở lên có xu hướng tăng."
+      ],
+      "answer": 3,
+      "explanation": "Cơ cấu dân số theo tuổi đang già hóa: nhóm 0–14 tuổi giảm, nhóm 65+ tăng."
+    },
+    {
+      "id": "geo_e1_mcq_08",
+      "lesson": 7,
+      "exam": 1,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Dân cư nước ta phân bố không đều giữa đồng bằng và miền núi gây khó khăn chủ yếu cho việc",
+      "options": [
+        "quy hoạch mạng lưới viễn thông.",
+        "phổ cập giáo dục ở đô thị.",
+        "sử dụng lao động, tài nguyên.",
+        "lưu thông hàng hóa đường thủy."
+      ],
+      "answer": 2,
+      "explanation": "Phân bố dân cư không đều gây khó khăn cho sử dụng hợp lí lao động và tài nguyên."
+    },
+    {
+      "id": "geo_e1_mcq_09",
+      "lesson": 8,
+      "exam": 1,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Cơ cấu lao động theo ngành kinh tế của nước ta đang có sự chuyển dịch tích cực theo hướng",
+      "options": [
+        "tăng mạnh lao động nông nghiệp.",
+        "giảm nông nghiệp, tăng công nghiệp, dịch vụ.",
+        "chuyển hết sang khu chế xuất.",
+        "giảm dịch vụ, tăng khai thác mỏ."
+      ],
+      "answer": 1,
+      "explanation": "Lao động chuyển dịch theo hướng giảm nông nghiệp, tăng công nghiệp và dịch vụ."
+    },
+    {
+      "id": "geo_e1_mcq_10",
+      "lesson": 9,
+      "exam": 1,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Tác động tích cực lớn nhất của quá trình đô thị hóa đến nền kinh tế nước ta là",
+      "options": [
+        "chuyển dịch cơ cấu, hút đầu tư.",
+        "xóa bỏ khoảng cách giàu nghèo.",
+        "dân nông thôn bỏ hẳn nghề nông.",
+        "xóa bỏ ô nhiễm, ùn tắc."
+      ],
+      "answer": 0,
+      "explanation": "Đô thị hóa thúc đẩy chuyển dịch cơ cấu kinh tế và thu hút vốn đầu tư."
+    },
+    {
+      "id": "geo_e1_mcq_11",
+      "lesson": 11,
+      "exam": 1,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Mục tiêu cốt lõi của việc chuyển dịch cơ cấu ngành kinh tế trong công cuộc Đổi mới ở nước ta là",
+      "options": [
+        "chỉ phát triển nông nghiệp thuần túy.",
+        "giải thể doanh nghiệp nhà nước.",
+        "đóng cửa thị trường, tự cung cấp.",
+        "tăng trưởng nhanh, công nghiệp hóa."
+      ],
+      "answer": 3,
+      "explanation": "Mục tiêu cốt lõi của chuyển dịch cơ cấu ngành là tăng trưởng nhanh, công nghiệp hóa."
+    },
+    {
+      "id": "geo_e1_mcq_12",
+      "lesson": 12,
+      "exam": 1,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Hai vùng chuyên canh cây công nghiệp lâu năm lớn nhất của nước ta hiện nay là",
+      "options": [
+        "Bắc Trung Bộ và Đồng bằng sông Cửu Long.",
+        "Trung du và miền núi Bắc Bộ và Đồng bằng sông Cửu Long.",
+        "Khu vực Tây Nguyên và Đông Nam Bộ.",
+        "Đồng bằng sông Hồng và Duyên hải miền Trung."
+      ],
+      "answer": 2,
+      "explanation": "Tây Nguyên và Đông Nam Bộ là hai vùng chuyên canh cây công nghiệp lâu năm lớn nhất."
+    },
+    {
+      "id": "geo_e1_mcq_13",
+      "lesson": 12,
+      "exam": 1,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Ngành chăn nuôi lợn và gia cầm phân bố tập trung nhiều nhất ở các đồng bằng lớn chủ yếu do",
+      "options": [
+        "nguồn thức ăn phong phú và thị trường tiêu thụ rộng lớn.",
+        "khí hậu quanh năm mát mẻ và không có dịch bệnh.",
+        "người dân không sử dụng các loại thực phẩm chế biến.",
+        "địa hình đồng bằng thuận lợi cho việc thả rông gia súc."
+      ],
+      "answer": 0,
+      "explanation": "Đồng bằng có nguồn thức ăn dồi dào và thị trường tiêu thụ lớn."
+    },
+    {
+      "id": "geo_e1_mcq_14",
+      "lesson": 13,
+      "exam": 1,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Điều kiện tự nhiên thuận lợi hàng đầu để nước ta phát triển ngành khai thác thủy sản biển là",
+      "options": [
+        "bờ biển cát trắng, không sóng.",
+        "biển rộng, nhiều ngư trường lớn.",
+        "biển lặng gió, không có bão.",
+        "đáy biển phẳng, không đá ngầm."
+      ],
+      "answer": 1,
+      "explanation": "Biển rộng và nhiều ngư trường lớn là điều kiện tự nhiên thuận lợi hàng đầu."
+    },
+    {
+      "id": "geo_e1_mcq_15",
+      "lesson": 4,
+      "exam": 1,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Để thể hiện tốc độ tăng trưởng diện tích và sản lượng cao su của nước ta giai đoạn 2015 – 2023, dạng biểu đồ nào sau đây là thích hợp nhất? Biểu đồ",
+      "options": [
+        "cột.",
+        "miền.",
+        "tròn.",
+        "đường."
+      ],
+      "answer": 3,
+      "explanation": "Thể hiện tốc độ tăng trưởng qua nhiều năm dùng biểu đồ đường."
+    },
+    {
+      "id": "geo_e1_mcq_16",
+      "lesson": 12,
+      "exam": 1,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Diện tích gieo trồng cây công nghiệp nước ta năm 2023 có cây lâu năm là 2 245 nghìn ha, cây hàng năm là 415 nghìn ha. Nhận xét nào sau đây đúng?",
+      "options": [
+        "Hai nhóm cây công nghiệp có diện tích hoàn toàn ngang bằng nhau trong cơ cấu gieo trồng.",
+        "Cây hàng năm chiếm tỉ trọng chủ đạo và đang có xu hướng tăng nhanh áp đảo cây lâu năm.",
+        "Diện tích cây lâu năm chiếm tỉ trọng vượt trội (trên 84% tổng diện tích cây công nghiệp).",
+        "Diện tích cây hàng năm lớn hơn gấp hai lần so với diện tích cây công nghiệp lâu năm."
+      ],
+      "answer": 2,
+      "explanation": "Tỉ trọng cây lâu năm = 2 245 / (2 245 + 415) = 84,4% (> 84%)."
+    },
+    {
+      "id": "geo_e1_tf_01",
+      "lesson": 2,
+      "exam": 1,
+      "type": "tf",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Đọc đoạn thông tin sau về đặc điểm thiên nhiên nhiệt đới ẩm gió mùa ở Việt Nam: \"Nước ta nằm hoàn toàn trong vùng nội chí tuyến bán cầu Bắc, tiếp giáp với Biển Đông rộng lớn và nằm ở khu vực hoạt động của gió mùa châu Á. Điều này làm cho thiên nhiên nước ta mang tính chất nhiệt đới ẩm gió mùa sâu sắc, đồng thời có sự phân hóa đa dạng theo không gian từ Bắc vào Nam, từ Đông sang Tây và theo độ cao địa hình. Hoạt động của các khối khí theo mùa kết hợp với địa hình đồi núi đã tạo nên các mùa thời tiết đặc trưng giữa các vùng miền.\"",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Nước ta có nền nhiệt độ cao quanh năm và cán cân bức xạ luôn dương do nằm trong vùng nội chí tuyến.",
+          "answer": true,
+          "explanation": "Nằm trong vùng nội chí tuyến nên nền nhiệt cao, bức xạ luôn dương."
+        },
+        {
+          "label": "b",
+          "text": "Biển Đông đóng vai trò như một nguồn cung cấp nhiệt ẩm dồi dào, làm giảm tính chất lục địa khắc nghiệt của khí hậu.",
+          "answer": true,
+          "explanation": "Biển Đông cung cấp nhiệt ẩm lớn làm giảm tính lục địa."
+        },
+        {
+          "label": "c",
+          "text": "Gió mùa Đông Bắc khi di chuyển xuống phía Nam bị suy yếu dần do ma sát địa hình và chịu tác động của dãy Bạch Mã.",
+          "answer": true,
+          "explanation": "Gió mùa Đông Bắc suy yếu dần khi tiến xuống phía Nam và bị chắn bởi dãy Bạch Mã."
+        },
+        {
+          "label": "d",
+          "text": "Hiện tượng phơn khô nóng ở vùng Bắc Trung Bộ vào đầu mùa hạ xuất hiện do khối khí lạnh từ phương Bắc thổi qua các đèo núi cao.",
+          "answer": false,
+          "explanation": "Sai: Gió phơn khô nóng ở Bắc Trung Bộ đầu mùa hạ là do gió Tây Nam vượt Trường Sơn."
+        }
+      ]
+    },
+    {
+      "id": "geo_e1_tf_02",
+      "lesson": 12,
+      "exam": 1,
+      "type": "tf",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Đọc đoạn thông tin sau về phát triển nông - lâm - thủy sản ở nước ta: \"Nông nghiệp nước ta đang chuyển dịch mạnh mẽ theo hướng sản xuất hàng hóa tập trung, ứng dụng công nghệ cao và nâng cao chất lượng sản phẩm. Việc hình thành các vùng chuyên canh quy mô lớn về cây công nghiệp, lúa gạo chất lượng cao và nuôi trồng thủy sản đã tạo nền tảng vững chắc cho công nghiệp chế biến và xuất khẩu. Đồng thời, công tác trồng và bảo vệ rừng được đẩy mạnh nhằm đảm bảo phát triển bền vững sinh thái.\"",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Cơ cấu giá trị sản xuất nông nghiệp nước ta đang có xu hướng giảm tỉ trọng ngành chăn nuôi và tăng nhanh ngành trồng trọt.",
+          "answer": false,
+          "explanation": "Sai: Tỉ trọng ngành chăn nuôi tăng, trồng trọt giảm nhẹ tỉ trọng."
+        },
+        {
+          "label": "b",
+          "text": "Việc hình thành các vùng chuyên canh cây công nghiệp lâu năm gắn liền với đất bazan màu mỡ ở Tây Nguyên và Đông Nam Bộ.",
+          "answer": true,
+          "explanation": "Đất bazan màu mỡ ở Tây Nguyên và Đông Nam Bộ tạo nên vùng chuyên canh lớn."
+        },
+        {
+          "label": "c",
+          "text": "Ngành thủy sản có tỉ trọng sản lượng nuôi trồng ngày càng vượt trội so với sản lượng khai thác hải sản tự nhiên.",
+          "answer": true,
+          "explanation": "Sản lượng nuôi trồng ngày càng vượt trội so với khai thác."
+        },
+        {
+          "label": "d",
+          "text": "Phát triển nông nghiệp sinh thái tuần hoàn giúp tận dụng triệt để phụ phẩm, giảm phát thải khí nhà kính và tăng giá trị gia tăng.",
+          "answer": true,
+          "explanation": "Nông nghiệp sinh thái tuần hoàn tận dụng phụ phẩm, giảm phát thải khí nhà kính."
+        }
+      ]
+    },
+    {
+      "id": "geo_e1_short_01",
+      "lesson": 2,
+      "exam": 1,
+      "type": "short",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Cho bảng số liệu nhiệt độ không khí trung bình tháng của trạm khí tượng Hà Nội: tháng thấp nhất là 16,4°C (tháng 1), tháng cao nhất là 28,9°C (tháng 7). Biên độ nhiệt độ năm của Hà Nội là bao nhiêu °C (làm tròn đến một chữ số thập phân)?",
+      "answer": "12.5",
+      "accept": [
+        "12,5",
+        "12.5"
+      ],
+      "unit": "°C",
+      "explanation": "Biên độ nhiệt năm = 28,9 - 16,4 = 12,5°C."
+    },
+    {
+      "id": "geo_e1_short_02",
+      "lesson": 7,
+      "exam": 1,
+      "type": "short",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Năm 2023, diện tích tự nhiên của nước ta là 331 345 km² và dân số là 100,30 triệu người. Mật độ dân số của nước ta năm 2023 là bao nhiêu người/km² (làm tròn đến hàng đơn vị)?",
+      "answer": "303",
+      "accept": [
+        "303"
+      ],
+      "unit": "người/km²",
+      "explanation": "Mật độ = 100 300 000 / 331 345 ≈ 303 người/km²."
+    },
+    {
+      "id": "geo_e1_short_03",
+      "lesson": 13,
+      "exam": 1,
+      "type": "short",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Năm 2023, tổng sản lượng thủy sản của nước ta đạt 9 400,0 nghìn tấn, trong đó sản lượng nuôi trồng đạt 5 415,0 nghìn tấn. Tỉ trọng sản lượng nuôi trồng chiếm bao nhiêu % trong tổng sản lượng thủy sản cả nước (làm tròn đến một chữ số thập phân)?",
+      "answer": "57.6",
+      "accept": [
+        "57,6",
+        "57.6"
+      ],
+      "unit": "%",
+      "explanation": "Tỉ trọng = 5 415,0 / 9 400,0 × 100% ≈ 57,6%."
+    },
+    {
+      "id": "geo_e1_short_04",
+      "lesson": 12,
+      "exam": 1,
+      "type": "short",
+      "sourceTag": "Bộ đề HK1 – Đề 1",
+      "prompt": "Năm 2023, diện tích gieo cấy lúa của nước ta là 7 120,5 nghìn ha, sản lượng lúa thu hoạch đạt 43 450,0 nghìn tấn. Năng suất lúa bình quân cả nước năm 2023 đạt bao nhiêu tạ/ha (làm tròn đến một chữ số thập phân)?",
+      "answer": "61.0",
+      "accept": [
+        "61,0",
+        "61.0",
+        "61"
+      ],
+      "unit": "tạ/ha",
+      "explanation": "Năng suất = (43 450,0 × 10) / 7 120,5 ≈ 61,0 tạ/ha."
+    },
+    {
+      "id": "geo_e2_mcq_01",
+      "lesson": 2,
+      "exam": 2,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Nhờ tiếp giáp với Biển Đông rộng lớn nên khí hậu nước ta có đặc điểm nổi bật là",
+      "options": [
+        "không chịu ảnh hưởng của bão.",
+        "nhiệt độ mùa hạ dưới 0°C.",
+        "mang tính hải dương, điều hòa.",
+        "quanh năm khô hạn, sa mạc."
+      ],
+      "answer": 2,
+      "explanation": "Tiếp giáp Biển Đông làm khí hậu mang tính hải dương, điều hòa."
+    },
+    {
+      "id": "geo_e2_mcq_02",
+      "lesson": 1,
+      "exam": 2,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Ranh giới ngoài của vùng lãnh hải nước ta chính là",
+      "options": [
+        "đường biên giới quốc gia trên biển.",
+        "đường cơ sở để tính chiều rộng lãnh hải.",
+        "ranh giới phân chia vùng nội thủy với đất liền.",
+        "ranh giới ngoài của vùng thềm lục địa kéo dài."
+      ],
+      "answer": 0,
+      "explanation": "Ranh giới ngoài của lãnh hải chính là đường biên giới quốc gia trên biển."
+    },
+    {
+      "id": "geo_e2_mcq_03",
+      "lesson": 2,
+      "exam": 2,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Địa hình đồi núi nước ta chiếm phần lớn diện tích nhưng chủ yếu là",
+      "options": [
+        "các dải cồn cát mặn di động ven bờ biển thường xuyên sạt lở.",
+        "các cao nguyên đá vôi karst dựng đứng chiếm toàn bộ diện tích miền Trung.",
+        "núi cao hiểm trở trên 2 000 m với nhiều đỉnh núi quanh năm có tuyết.",
+        "đồi núi thấp dưới 1 000 m (chiếm khoảng 85% diện tích lãnh thổ)."
+      ],
+      "answer": 3,
+      "explanation": "Địa hình nước ta chủ yếu là đồi núi thấp dưới 1 000 m (khoảng 85% diện tích)."
+    },
+    {
+      "id": "geo_e2_mcq_04",
+      "lesson": 2,
+      "exam": 2,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Gió mùa mùa hạ hoạt động ở nước ta vào giữa và cuối mùa hạ có nguồn gốc từ",
+      "options": [
+        "áp cao lạnh Xi-bia từ phương Bắc di chuyển xuống.",
+        "khối khí nhiệt đới ẩm bán cầu Nam (gió mùa Tây Nam).",
+        "áp cao Bắc Ấn Độ Dương thổi theo hướng đông bắc.",
+        "khối khí chí tuyến khô nóng xuất phát từ sa mạc Xa-ha-ra."
+      ],
+      "answer": 1,
+      "explanation": "Giữa và cuối mùa hạ là gió mùa Tây Nam từ khối khí nhiệt đới ẩm bán cầu Nam."
+    },
+    {
+      "id": "geo_e2_mcq_05",
+      "lesson": 2,
+      "exam": 2,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Đất feralit hình thành trên đá bazan và đá vôi có đặc tính vượt trội là",
+      "options": [
+        "phân bố ở ven biển ngập mặn.",
+        "nhiều cát sỏi, nghèo dinh dưỡng.",
+        "tầng phong hóa dày, độ phì cao.",
+        "chua mặn, không thể trồng trọt."
+      ],
+      "answer": 2,
+      "explanation": "Đất feralit trên đá bazan và đá vôi có tầng phong hóa dày, độ phì cao."
+    },
+    {
+      "id": "geo_e2_mcq_06",
+      "lesson": 3,
+      "exam": 2,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Thiên nhiên phần lãnh thổ phía Nam (từ dãy Bạch Mã trở vào) có đặc trưng nổi bật là",
+      "options": [
+        "sông ngòi đóng băng quanh năm.",
+        "rừng cận nhiệt đới lá kim.",
+        "có một mùa đông lạnh buốt.",
+        "khí hậu cận xích đạo gió mùa."
+      ],
+      "answer": 3,
+      "explanation": "Từ dãy Bạch Mã trở vào có khí hậu cận xích đạo gió mùa."
+    },
+    {
+      "id": "geo_e2_mcq_07",
+      "lesson": 9,
+      "exam": 2,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Đô thị hóa ở nước ta hiện nay có mối quan hệ tương hỗ chặt chẽ với quá trình",
+      "options": [
+        "công nghiệp hóa và hiện đại hóa đất nước.",
+        "du canh du cư của đồng bào miền núi cao.",
+        "thu hẹp quy mô các ngành dịch vụ vận tải.",
+        "mở rộng diện tích rừng đặc dụng phòng hộ."
+      ],
+      "answer": 0,
+      "explanation": "Đô thị hóa gắn bó chặt chẽ với công nghiệp hóa và hiện đại hóa đất nước."
+    },
+    {
+      "id": "geo_e2_mcq_08",
+      "lesson": 8,
+      "exam": 2,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Chất lượng nguồn lao động của nước ta ngày càng được nâng cao chủ yếu nhờ",
+      "options": [
+        "quy mô dân số giảm mạnh.",
+        "phát triển giáo dục, y tế.",
+        "ngành nông nghiệp biến mất.",
+        "bắt buộc du học châu Âu."
+      ],
+      "answer": 1,
+      "explanation": "Chất lượng lao động tăng nhờ phát triển giáo dục, đào tạo nghề và y tế."
+    },
+    {
+      "id": "geo_e2_mcq_09",
+      "lesson": 12,
+      "exam": 2,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Chuyển dịch cơ cấu cây trồng trong ngành nông nghiệp nước ta hiện nay có xu hướng",
+      "options": [
+        "cấm dùng giống lai, phân hữu cơ.",
+        "chỉ trồng hoa màu tự cấp, tự túc.",
+        "phá cây công nghiệp, độc canh lúa.",
+        "giảm cây lương thực, tăng cây ăn quả."
+      ],
+      "answer": 3,
+      "explanation": "Cơ cấu cây trồng giảm tỉ trọng cây lương thực, tăng cây ăn quả và cây giá trị cao."
+    },
+    {
+      "id": "geo_e2_mcq_10",
+      "lesson": 12,
+      "exam": 2,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Vùng chuyên canh cây cao su lớn nhất nước ta hiện nay là",
+      "options": [
+        "Bắc Trung Bộ.",
+        "Trung du và miền núi Bắc Bộ.",
+        "Đông Nam Bộ.",
+        "Tây Nguyên."
+      ],
+      "answer": 2,
+      "explanation": "Đông Nam Bộ là vùng chuyên canh cao su lớn nhất nước ta."
+    },
+    {
+      "id": "geo_e2_mcq_11",
+      "lesson": 5,
+      "exam": 2,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Hệ sinh thái rừng ngập mặn phân bố dọc bờ biển nước ta có vai trò sinh thái chủ yếu là",
+      "options": [
+        "cung cấp gỗ dăm xuất khẩu.",
+        "chắn sóng, bảo vệ bờ biển.",
+        "sản xuất xi măng, vật liệu.",
+        "chôn lấp rác thải công nghiệp."
+      ],
+      "answer": 1,
+      "explanation": "Rừng ngập mặn có vai trò chắn sóng, bảo vệ bờ biển."
+    },
+    {
+      "id": "geo_e2_mcq_12",
+      "lesson": 13,
+      "exam": 2,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Ngành nuôi trồng thủy sản nước ngọt nước ta phát triển mạnh mẽ nhất ở các vùng",
+      "options": [
+        "Đồng bằng sông Cửu Long",
+        "Trung du và miền núi Bắc Bộ.",
+        "Đông Nam Bộ.",
+        "Bắc Trung Bộ."
+      ],
+      "answer": 0,
+      "explanation": "Đồng bằng sông Cửu Long dẫn đầu về nuôi trồng thủy sản nước ngọt."
+    },
+    {
+      "id": "geo_e2_mcq_13",
+      "lesson": 12,
+      "exam": 2,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Tính mùa vụ trong sản xuất nông nghiệp ở miền Bắc nước ta được khắc phục hiệu quả nhờ",
+      "options": [
+        "tập trung chuyên canh lúa nước và mở rộng diện tích đất trồng trọt.",
+        "đẩy mạnh khai hoang đồi núi và tăng cường sử dụng phân bón hóa học.",
+        "phát triển cây vụ đông, đa dạng hóa mùa vụ và đẩy mạnh chế biến.",
+        "giảm bớt số vụ gieo trồng và tăng cường nhập khẩu nông sản."
+      ],
+      "answer": 2,
+      "explanation": "Miền Bắc khắc phục tính mùa vụ bằng phát triển cây vụ đông, đa dạng mùa vụ và chế biến."
+    },
+    {
+      "id": "geo_e2_mcq_14",
+      "lesson": 14,
+      "exam": 2,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Ý nghĩa lớn nhất của việc đẩy mạnh ứng dụng nông nghiệp công nghệ cao ở nước ta là",
+      "options": [
+        "mở rộng diện tích đất canh tác, tận dụng tối đa lao động thủ công.",
+        "giảm chi phí đầu tư ban đầu, mở rộng quy mô sản xuất nhỏ lẻ.",
+        "tăng tỉ trọng lao động nông nghiệp, đẩy mạnh khai hoang vùng đồi núi.",
+        "tăng năng suất, nâng cao chất lượng, giá trị nông sản và tiết kiệm tài nguyên."
+      ],
+      "answer": 3,
+      "explanation": "Nông nghiệp công nghệ cao giúp tăng năng suất, chất lượng, giá trị và tiết kiệm tài nguyên."
+    },
+    {
+      "id": "geo_e2_mcq_15",
+      "lesson": 15,
+      "exam": 2,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "(Kĩ năng Địa lí 10) Để thể hiện quy mô và cơ cấu diện tích lúa phân theo mùa vụ của nước ta trong 2 năm 2015 và 2023, dạng biểu đồ nào sau đây là thích hợp nhất? Biểu đồ",
+      "options": [
+        "đường.",
+        "tròn.",
+        "cột.",
+        "miền."
+      ],
+      "answer": 1,
+      "explanation": "Thể hiện quy mô và cơ cấu tại 2 mốc năm dùng biểu đồ tròn."
+    },
+    {
+      "id": "geo_e2_mcq_16",
+      "lesson": 15,
+      "exam": 2,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Sản lượng lúa của Đồng bằng sông Cửu Long năm 2023 đạt 24 150,0 nghìn tấn; Đồng bằng sông Hồng đạt 6 250,0 nghìn tấn. Nhận xét nào sau đây đúng?",
+      "options": [
+        "Sản lượng lúa của ĐBSCL gấp gần 3,9 lần sản lượng lúa của ĐBSH.",
+        "Sản lượng lúa của Đồng bằng sông Hồng lớn hơn rất nhiều so với ĐBSCL.",
+        "Hai vùng đồng bằng có sản lượng lúa hoàn toàn ngang bằng nhau trong tổng sản lượng cả nước.",
+        "ĐBSCL chỉ chiếm khoảng mười lăm phần trăm tổng sản lượng lúa của nước ta."
+      ],
+      "answer": 0,
+      "explanation": "24 150 / 6 250 = 3,864 ≈ gần 3,9 lần."
+    },
+    {
+      "id": "geo_e2_tf_01",
+      "lesson": 7,
+      "exam": 2,
+      "type": "tf",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Đọc đoạn thông tin sau về dân số và nguồn lao động nước ta: \"Việt Nam đang trong thời kì 'cơ cấu dân số vàng' với lực lượng lao động dồi dào, cần cù, có khả năng thích ứng nhanh với khoa học công nghệ, tạo lợi thế cạnh tranh to lớn để phát triển kinh tế và thu hút đầu tư quốc tế. Tuy nhiên, tốc độ già hóa dân số đang diễn ra nhanh chóng, đặt ra nhiều thách thức lớn về an sinh xã hội, chăm sóc y tế và chuyển đổi mô hình việc làm.\"",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Thời kì dân số vàng tạo ra cơ hội to lớn về nguồn lao động dồi dào cho các ngành công nghiệp và dịch vụ.",
+          "answer": true,
+          "explanation": "Cơ cấu dân số vàng đem lại nguồn lao động dồi dào."
+        },
+        {
+          "label": "b",
+          "text": "Hiện nay, tỉ lệ lao động đã qua đào tạo có bằng cấp, chứng chỉ ở nước ta đã đạt mức xấp xỉ 90% lực lượng lao động.",
+          "answer": false,
+          "explanation": "Sai: Tỉ lệ lao động qua đào tạo có bằng cấp, chứng chỉ chưa đạt mức 90%."
+        },
+        {
+          "label": "c",
+          "text": "Tốc độ già hóa dân số nhanh đòi hỏi nước ta phải sớm hoàn thiện hệ thống an sinh xã hội và dịch vụ y tế cho người cao tuổi.",
+          "answer": true,
+          "explanation": "Già hóa dân số nhanh đòi hỏi hoàn thiện an sinh xã hội và y tế người cao tuổi."
+        },
+        {
+          "label": "d",
+          "text": "Dân cư nước ta phân bố tập trung dày đặc ở vùng đồi núi và thưa thớt ở các đồng bằng châu thổ sông lớn.",
+          "answer": false,
+          "explanation": "Sai: Dân cư tập trung đông ở đồng bằng và thưa thớt ở vùng đồi núi."
+        }
+      ]
+    },
+    {
+      "id": "geo_e2_tf_02",
+      "lesson": 13,
+      "exam": 2,
+      "type": "tf",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Đọc đoạn thông tin sau về ngành thủy sản nước ta: \"Thủy sản là ngành kinh tế mũi nhọn của nước ta với tiềm năng to lớn từ cả khai thác và nuôi trồng. Sản lượng thủy sản liên tục tăng trưởng, đóng góp hàng tỉ USD vào kim ngạch xuất khẩu quốc gia. Tuy nhiên, ngành đang đối mặt với những yêu cầu khắt khe về bảo vệ nguồn lợi ven bờ, truy xuất nguồn gốc sản phẩm và kiên quyết tháo gỡ 'thẻ vàng' IUU của Ủy ban châu Âu (EC).\"",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Sản lượng thủy sản nuôi trồng ở nước ta hiện nay đang có tốc độ tăng trưởng nhanh hơn sản lượng khai thác hải sản.",
+          "answer": true,
+          "explanation": "Sản lượng nuôi trồng tăng trưởng nhanh hơn khai thác hải sản."
+        },
+        {
+          "label": "b",
+          "text": "Đồng bằng sông Cửu Long là vùng nuôi trồng thủy sản lớn nhất nước ta về cả tôm nước lợ và cá tra nước ngọt.",
+          "answer": true,
+          "explanation": "ĐBSCL là vùng nuôi tôm nước lợ và cá tra lớn nhất cả nước."
+        },
+        {
+          "label": "c",
+          "text": "Để tháo gỡ 'thẻ vàng' IUU, biện pháp căn cơ là bắt buộc lắp đặt thiết bị giám sát hành trình (VMS) và nhật kí điện tử cho tàu xa bờ.",
+          "answer": true,
+          "explanation": "Lắp thiết bị VMS và nhật kí điện tử là giải pháp căn cơ để gỡ thẻ vàng IUU."
+        },
+        {
+          "label": "d",
+          "text": "Ngành thủy sản nước ta chỉ tập trung tiêu thụ nội địa trong các chợ làng và hoàn toàn chưa tham gia xuất khẩu.",
+          "answer": false,
+          "explanation": "Sai: Thủy sản Việt Nam xuất khẩu hàng tỉ USD mỗi năm."
+        }
+      ]
+    },
+    {
+      "id": "geo_e2_short_01",
+      "lesson": 9,
+      "exam": 2,
+      "type": "short",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Năm 2023, dân số nước ta là 100,30 triệu người, trong đó dân số thành thị là 38,21 triệu người. Tỉ lệ dân thành thị của nước ta năm 2023 chiếm bao nhiêu % (làm tròn đến một chữ số thập phân)?",
+      "answer": "38.1",
+      "accept": [
+        "38,1",
+        "38.1"
+      ],
+      "unit": "%",
+      "explanation": "Tỉ lệ = 38,21 / 100,30 × 100% ≈ 38,1%."
+    },
+    {
+      "id": "geo_e2_short_02",
+      "lesson": 3,
+      "exam": 2,
+      "type": "short",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Một sườn núi đón gió có độ cao chân núi là 150 m với nhiệt độ không khí đo được là 29,5°C. Theo quy luật đai cao (cứ lên cao 100 m nhiệt độ giảm 0,6°C khi không khí ẩm), đỉnh núi này có độ cao 2 150 m sẽ có nhiệt độ không khí là bao nhiêu °C (làm tròn đến một chữ số thập phân)?",
+      "answer": "17.5",
+      "accept": [
+        "17,5",
+        "17.5"
+      ],
+      "unit": "°C",
+      "explanation": "29,5 - ((2 150 - 150) / 100) × 0,6 = 29,5 - 12 = 17,5°C."
+    },
+    {
+      "id": "geo_e2_short_03",
+      "lesson": 12,
+      "exam": 2,
+      "type": "short",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Năm 2023, tổng sản lượng lương thực có hạt (lúa, ngô) của nước ta đạt 47,88 triệu tấn và dân số là 100,30 triệu người. Bình quân lương thực có hạt theo đầu người của nước ta năm 2023 là bao nhiêu kg/người (làm tròn đến hàng đơn vị)?",
+      "answer": "477",
+      "accept": [
+        "477"
+      ],
+      "unit": "kg/người",
+      "explanation": "47,88 × 1000 / 100,30 ≈ 477 kg/người."
+    },
+    {
+      "id": "geo_e2_short_04",
+      "lesson": 13,
+      "exam": 2,
+      "type": "short",
+      "sourceTag": "Bộ đề HK1 – Đề 2",
+      "prompt": "Năm 2018, sản lượng thủy sản nuôi trồng của nước ta đạt 4 150,0 nghìn tấn; năm 2023 đạt 5 415,0 nghìn tấn. Tốc độ tăng trưởng sản lượng thủy sản nuôi trồng năm 2023 so với năm 2018 (lấy năm 2018 = 100%) là bao nhiêu % (làm tròn đến một chữ số thập phân)?",
+      "answer": "130.5",
+      "accept": [
+        "130,5",
+        "130.5"
+      ],
+      "unit": "%",
+      "explanation": "5 415,0 / 4 150,0 × 100% ≈ 130,5%."
+    },
+    {
+      "id": "geo_e3_mcq_01",
+      "lesson": 1,
+      "exam": 3,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Vùng đặc quyền kinh tế của nước ta là vùng biển có chiều rộng",
+      "options": [
+        "kéo dài đến tận bờ biển đối diện của Phi-líp-pin.",
+        "24 hải lí tính từ đường bờ biển.",
+        "12 hải lí tính từ mép ngoài lãnh hải.",
+        "200 hải lí tính từ đường cơ sở."
+      ],
+      "answer": 3,
+      "explanation": "Vùng đặc quyền kinh tế rộng 200 hải lí tính từ đường cơ sở."
+    },
+    {
+      "id": "geo_e3_mcq_02",
+      "lesson": 2,
+      "exam": 3,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Vùng núi Đông Bắc nước ta có hướng địa hình chính là",
+      "options": [
+        "hướng tây bắc - đông nam chạy dài dọc biên giới.",
+        "hướng vòng cung (gồm 4 cánh cung lớn chụm đầu ở Tam Đảo).",
+        "hướng vĩ tuyến tây - đông chạy ngang qua lãnh thổ.",
+        "hướng kinh tuyến bắc - nam thẳng đứng."
+      ],
+      "answer": 1,
+      "explanation": "Vùng núi Đông Bắc có hướng vòng cung với 4 cánh cung lớn chụm đầu ở Tam Đảo."
+    },
+    {
+      "id": "geo_e3_mcq_03",
+      "lesson": 2,
+      "exam": 3,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Hiện tượng thời tiết mưa phùn ẩm ướt ở miền Bắc nước ta thường diễn ra vào thời gian",
+      "options": [
+        "đầu mùa đông khi gió mùa Đông Bắc mới tràn về từ lục địa.",
+        "những ngày nắng gắt nhất trong các tháng chuyển tiếp mùa thu.",
+        "nửa sau mùa đông (khi khối không khí lạnh di chuyển lệch qua biển Đông).",
+        "giữa mùa hạ khi có bão nhiệt đới đổ bộ vào đất liền."
+      ],
+      "answer": 2,
+      "explanation": "Nửa sau mùa đông gió mùa Đông Bắc lệch qua biển Đông gây mưa phùn ở miền Bắc."
+    },
+    {
+      "id": "geo_e3_mcq_04",
+      "lesson": 2,
+      "exam": 3,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Chế độ nước của sông ngòi nước ta phân hóa thành hai mùa lũ – cạn rõ rệt chủ yếu do",
+      "options": [
+        "chế độ mưa mùa của khí hậu.",
+        "sự điều tiết của đập thủy lợi.",
+        "các đợt triều cường Biển Đông.",
+        "băng tuyết tan chảy vào mùa hè."
+      ],
+      "answer": 0,
+      "explanation": "Chế độ nước sông theo mùa lũ – cạn chủ yếu do chế độ mưa mùa của khí hậu."
+    },
+    {
+      "id": "geo_e3_mcq_05",
+      "lesson": 5,
+      "exam": 3,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Biện pháp kĩ thuật canh tác quan trọng hàng đầu để hạn chế xói mòn đất ở vùng đồi núi dốc nước ta là",
+      "options": [
+        "chặt bỏ cây rừng, trồng độc canh cây ngô.",
+        "cày bừa thật sâu, phơi ải đất mùa mưa.",
+        "đốt thảm thực vật, lấy tro bón cho đất.",
+        "làm ruộng bậc thang, nông lâm kết hợp."
+      ],
+      "answer": 3,
+      "explanation": "Làm ruộng bậc thang và nông lâm kết hợp hạn chế xói mòn đất đồi núi dốc."
+    },
+    {
+      "id": "geo_e3_mcq_06",
+      "lesson": 3,
+      "exam": 3,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Sự phân hóa thiên nhiên theo chiều Đông - Tây ở nước ta biểu hiện rõ nét nhất qua",
+      "options": [
+        "sự biến mất hoàn toàn của các loài chim di cư tại các khu bảo tồn thiên nhiên.",
+        "sự đồng nhất tuyệt đối về độ ẩm không khí và số giờ nắng trên khắp cả nước.",
+        "sự khác biệt giữa vùng đồi núi phía Tây và dải đồng bằng ven biển phía Đông.",
+        "sự chênh lệch nhiệt độ tuyệt đối giữa bờ vịnh Bắc Bộ và bờ biển cực Nam Bộ."
+      ],
+      "answer": 2,
+      "explanation": "Phân hóa Đông – Tây thể hiện giữa đồi núi phía Tây và đồng bằng ven biển phía Đông."
+    },
+    {
+      "id": "geo_e3_mcq_07",
+      "lesson": 8,
+      "exam": 3,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Hiện nay, tỉ lệ thiếu việc làm ở nước ta thường tập trung cao nhất ở khu vực nào?",
+      "options": [
+        "Khu vực các đô thị.",
+        "Khu vực nông thôn.",
+        "Các hải cảng quốc tế.",
+        "Các khu công nghiệp."
+      ],
+      "answer": 1,
+      "explanation": "Tỉ lệ thiếu việc làm tập trung cao hơn ở khu vực nông thôn."
+    },
+    {
+      "id": "geo_e3_mcq_08",
+      "lesson": 11,
+      "exam": 3,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Chuyển dịch cơ cấu thành phần kinh tế nước ta trong thời kì đổi mới thể hiện ở việc",
+      "options": [
+        "phát triển kinh tế nhiều thành phần, thu hút vốn FDI.",
+        "xóa bỏ khu vực kinh tế có vốn nước ngoài.",
+        "quốc hữu hóa toàn bộ cơ sở kinh doanh tư nhân.",
+        "chỉ cho hợp tác xã nông nghiệp xuất nhập khẩu."
+      ],
+      "answer": 0,
+      "explanation": "Chuyển dịch cơ cấu thành phần kinh tế thể hiện qua phát triển kinh tế nhiều thành phần và thu hút FDI."
+    },
+    {
+      "id": "geo_e3_mcq_09",
+      "lesson": 12,
+      "exam": 3,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Vùng sản xuất lương thực lớn nhất nước ta với sản lượng lúa và gạo xuất khẩu dẫn đầu cả nước là",
+      "options": [
+        "Duyên hải Nam Trung Bộ.",
+        "Bắc Trung Bộ.",
+        "Đồng bằng sông Cửu Long.",
+        "Đồng bằng sông Hồng."
+      ],
+      "answer": 2,
+      "explanation": "Đồng bằng sông Cửu Long là vùng sản xuất lương thực và xuất khẩu gạo lớn nhất."
+    },
+    {
+      "id": "geo_e3_mcq_10",
+      "lesson": 12,
+      "exam": 3,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Các sản phẩm cây công nghiệp lâu năm nhiệt đới chủ lực mang lại kim ngạch xuất khẩu hàng tỉ USD của nước ta gồm",
+      "options": [
+        "củ cải đường, hạt cải dầu, hoa tu-líp.",
+        "lúa mì, lúa mạch, ngô hạt, yến mạch.",
+        "chè búp, hồi, quế, thảo quả ôn đới.",
+        "cà phê, cao su, hạt điều, hồ tiêu."
+      ],
+      "answer": 3,
+      "explanation": "Cà phê, cao su, hạt điều, hồ tiêu là cây công nghiệp lâu năm xuất khẩu chủ lực."
+    },
+    {
+      "id": "geo_e3_mcq_11",
+      "lesson": 12,
+      "exam": 3,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Đàn trâu nước ta được nuôi nhiều nhất ở vùng Trung du và miền núi Bắc Bộ chủ yếu nhờ",
+      "options": [
+        "khí hậu ẩm lạnh, trâu chịu rét và thích nghi chăn thả.",
+        "thị trường miền núi tiêu thụ toàn bộ sữa trâu tươi.",
+        "người dân vùng này không nuôi gia súc, gia cầm khác.",
+        "nguồn thức ăn công nghiệp nhập khẩu cấp phát miễn phí."
+      ],
+      "answer": 0,
+      "explanation": "Trâu chịu rét tốt, ưa ẩm nên nuôi nhiều ở Trung du và miền núi Bắc Bộ."
+    },
+    {
+      "id": "geo_e3_mcq_12",
+      "lesson": 13,
+      "exam": 3,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Việc đẩy mạnh hoạt động đánh bắt hải sản xa bờ của ngư dân nước ta có ý nghĩa chiến lược sâu sắc là",
+      "options": [
+        "giúp tàu cá tránh hoàn toàn các cơn bão lớn trên đại dương.",
+        "khai thác hiệu quả nguồn lợi hải sản và bảo vệ chủ quyền.",
+        "xóa bỏ nhu cầu nuôi trồng thủy sản nước ngọt trong nội địa.",
+        "làm cho rạn san hô ven bờ tự phát triển thành ngọc trai."
+      ],
+      "answer": 1,
+      "explanation": "Đánh bắt xa bờ giúp khai thác hiệu quả hải sản và bảo vệ chủ quyền."
+    },
+    {
+      "id": "geo_e3_mcq_13",
+      "lesson": 14,
+      "exam": 3,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Xu hướng liên kết chuỗi giá trị từ sản xuất, chế biến đến tiêu thụ trong nông nghiệp nước ta nhằm",
+      "options": [
+        "ngừng quảng bá thương hiệu nông sản trên sàn thương mại điện tử.",
+        "buộc người tiêu dùng trong nước mua nông sản với giá đắt đỏ.",
+        "loại bỏ vai trò của hợp tác xã và thương lái tại địa phương.",
+        "nâng cao chất lượng nông sản, ổn định đầu ra và tăng giá trị."
+      ],
+      "answer": 3,
+      "explanation": "Liên kết chuỗi giá trị nâng cao chất lượng, ổn định đầu ra và tăng giá trị nông sản."
+    },
+    {
+      "id": "geo_e3_mcq_14",
+      "lesson": 13,
+      "exam": 3,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Để phát triển lâm nghiệp bền vững, phương hướng quan trọng hàng đầu của nước ta hiện nay là",
+      "options": [
+        "giao đất giao rừng, đẩy mạnh trồng rừng gắn với chế biến gỗ.",
+        "khai thác triệt để rừng cấm quốc gia lấy gỗ phục vụ xây dựng.",
+        "chuyển toàn bộ đất rừng đồi núi sang làm đô thị sinh thái.",
+        "cấm tất cả nhà máy chế biến dăm gỗ và đồ gỗ hoạt động."
+      ],
+      "answer": 0,
+      "explanation": "Giao đất giao rừng, trồng rừng gắn chế biến là hướng phát triển lâm nghiệp bền vững."
+    },
+    {
+      "id": "geo_e3_mcq_15",
+      "lesson": 15,
+      "exam": 3,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Để thể hiện sự chuyển dịch cơ cấu ngành kinh tế của nước ta trong giai đoạn từ năm 2010 đến 2023 (qua 5 mốc năm), dạng biểu đồ thích hợp nhất là",
+      "options": [
+        "thanh ngang.",
+        "đường.",
+        "miền.",
+        "tròn."
+      ],
+      "answer": 2,
+      "explanation": "Thể hiện chuyển dịch cơ cấu qua 5 mốc năm dùng biểu đồ miền."
+    },
+    {
+      "id": "geo_e3_mcq_16",
+      "lesson": 3,
+      "exam": 3,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": " Cho bảng số liệu sau, nhận xét nào đúng?",
+      "options": [
+        "Nhiệt độ trung bình năm giảm dần từ Bắc vào Nam do miền Nam chịu ảnh hưởng của gió lạnh.",
+        "Nhiệt độ trung bình năm có xu hướng tăng dần từ Bắc vào Nam do góc nhập xạ tăng dần.",
+        "Nhiệt độ trung bình năm tại tất cả các trạm khí tượng đều hoàn toàn ngang bằng nhau.",
+        "Các trạm khí tượng ở miền Bắc luôn có nhiệt độ cao hơn các trạm ở miền Trung và miền Nam."
+      ],
+      "answer": 1,
+      "explanation": "Từ Bắc vào Nam góc nhập xạ tăng nên nhiệt độ trung bình năm tăng dần (21,2°C → 27,1°C).",
+      "table": {
+        "title": "Nhiệt độ không khí trung bình tại một số trạm khí tượng",
+        "unit": "°C",
+        "headers": [
+          "Trạm khí tượng",
+          "Lạng Sơn",
+          "Hà Nội",
+          "Huế",
+          "TP. Hồ Chí Minh"
+        ],
+        "rows": [
+          [
+            "Nhiệt độ trung bình",
+            "21,2",
+            "23,5",
+            "25,1",
+            "27,1"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geo_e3_tf_01",
+      "lesson": 5,
+      "exam": 3,
+      "type": "tf",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Đọc đoạn thông tin sau về tài nguyên đất và vấn đề bảo vệ môi trường ở Việt Nam: \"Tài nguyên đất là tư liệu sản xuất đặc biệt quan trọng của nền nông nghiệp Việt Nam. Tuy nhiên, tình trạng thoái hóa đất do rửa trôi, xói mòn ở vùng đồi núi dốc và ô nhiễm, bạc màu do thâm canh lạm dụng hóa chất ở vùng đồng bằng đang diễn biến phức tạp. Việc triển khai các biện pháp canh tác bền vững, nông - lâm kết hợp và bảo vệ rừng phòng hộ là yêu cầu cấp thiết để duy trì an ninh lương thực quốc gia.\"",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Hiện tượng xói mòn, rửa trôi đất ở vùng đồi núi dốc diễn ra nghiêm trọng nhất ở những nơi bị mất lớp phủ thực vật.",
+          "answer": true,
+          "explanation": "Mất lớp phủ thực vật làm xói mòn, rửa trôi diễn ra nghiêm trọng nhất."
+        },
+        {
+          "label": "b",
+          "text": "Đất feralit ở nước ta có độ phì tự nhiên rất đồng đều và hoàn toàn không bao giờ bị chua hay thoái hóa.",
+          "answer": false,
+          "explanation": "Sai: Đất feralit dễ bị chua và thoái hóa nếu không bảo vệ đúng cách."
+        },
+        {
+          "label": "c",
+          "text": "Canh tác nông - lâm kết hợp là giải pháp hữu hiệu giúp giữ ẩm, chống xói mòn và nâng cao sinh kế cho người dân miền núi.",
+          "answer": true,
+          "explanation": "Nông - lâm kết hợp giúp giữ ẩm, chống xói mòn và tạo sinh kế."
+        },
+        {
+          "label": "d",
+          "text": "Bón thật nhiều phân bón vô cơ và thuốc bảo vệ thực vật hóa học là biện pháp bền vững nhất để phục hồi đất bạc màu.",
+          "answer": false,
+          "explanation": "Sai: Lạm dụng phân vô cơ và thuốc BVTV hóa học làm đất bạc màu, ô nhiễm."
+        }
+      ]
+    },
+    {
+      "id": "geo_e3_tf_02",
+      "lesson": 11,
+      "exam": 3,
+      "type": "tf",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Đọc đoạn thông tin sau về chuyển dịch cơ cấu kinh tế ở nước ta: \"Trong quá trình thực hiện công nghiệp hóa, hiện đại hóa, cơ cấu kinh tế nước ta đã có những bước chuyển biến căn bản. Tỉ trọng của khu vực nông, lâm, thủy sản giảm dần nhưng giá trị tuyệt đối vẫn không ngừng tăng lên nhờ đẩy mạnh thâm canh và áp dụng tiến bộ khoa học kĩ thuật. Khu vực công nghiệp - xây dựng và dịch vụ ngày càng đóng vai trò động lực thúc đẩy tăng trưởng kinh tế nhanh và bền vững.\"",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Tỉ trọng ngành nông, lâm, thủy sản trong cơ cấu GDP có xu hướng giảm phản ánh quá trình công nghiệp hóa đang diễn ra tích cực.",
+          "answer": true,
+          "explanation": "Tỉ trọng nông, lâm, thủy sản giảm phản ánh quá trình công nghiệp hóa tích cực."
+        },
+        {
+          "label": "b",
+          "text": "Mặc dù tỉ trọng giảm nhưng sản lượng và giá trị tuyệt đối của ngành nông nghiệp nước ta vẫn tăng trưởng liên tục.",
+          "answer": true,
+          "explanation": "Dù tỉ trọng giảm nhưng giá trị tuyệt đối của nông nghiệp vẫn tăng liên tục."
+        },
+        {
+          "label": "c",
+          "text": "Nền kinh tế nước ta đã hoàn thành xuất sắc mục tiêu công nghiệp hóa và cơ cấu kinh tế đã đạt mức ngang bằng các nước phát triển G7.",
+          "answer": false,
+          "explanation": "Sai: Việt Nam đang đẩy mạnh CNH-HĐH, chưa đạt mức các nước phát triển G7."
+        },
+        {
+          "label": "d",
+          "text": "Chuyển dịch cơ cấu kinh tế theo ngành gắn liền với quá trình chuyển dịch cơ cấu lao động và cơ cấu lãnh thổ kinh tế.",
+          "answer": true,
+          "explanation": "Chuyển dịch cơ cấu ngành gắn liền với chuyển dịch lao động và lãnh thổ."
+        }
+      ]
+    },
+    {
+      "id": "geo_e3_short_01",
+      "lesson": 5,
+      "exam": 3,
+      "type": "short",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Năm 2023, diện tích đất có rừng của nước ta là 14 860 nghìn ha trên tổng diện tích tự nhiên 331 345 km² (tương đương 33 134,5 nghìn ha). Tỉ lệ che phủ rừng của nước ta năm 2023 là bao nhiêu % (làm tròn đến một chữ số thập phân)?",
+      "answer": "44.8",
+      "accept": [
+        "44,8",
+        "44.8"
+      ],
+      "unit": "%",
+      "explanation": "14 860 / 33 134,5 × 100% ≈ 44,8%."
+    },
+    {
+      "id": "geo_e3_short_02",
+      "lesson": 7,
+      "exam": 3,
+      "type": "short",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Năm 2023, dân số nam của nước ta là 49,85 triệu người, dân số nữ là 50,45 triệu người. Tỉ số giới tính của dân số nước ta năm 2023 là bao nhiêu nam/100 nữ (làm tròn đến một chữ số thập phân)?",
+      "answer": "98.8",
+      "accept": [
+        "98,8",
+        "98.8"
+      ],
+      "unit": "nam/100 nữ",
+      "explanation": "49,85 / 50,45 × 100 ≈ 98,8 nam/100 nữ."
+    },
+    {
+      "id": "geo_e3_short_03",
+      "lesson": 12,
+      "exam": 3,
+      "type": "short",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Năm 2023, diện tích gieo trồng cây ngô của cả nước đạt 885,0 nghìn ha, sản lượng ngô thu hoạch đạt 4 425,0 nghìn tấn. Năng suất ngô bình quân cả nước năm 2023 là bao nhiêu tạ/ha (làm tròn đến hàng đơn vị)?",
+      "answer": "50",
+      "accept": [
+        "50",
+        "50,0",
+        "50.0"
+      ],
+      "unit": "tạ/ha",
+      "explanation": "(4 425,0 × 10) / 885,0 = 50 tạ/ha."
+    },
+    {
+      "id": "geo_e3_short_04",
+      "lesson": 12,
+      "exam": 3,
+      "type": "short",
+      "sourceTag": "Bộ đề HK1 – Đề 3",
+      "prompt": "Năm 2023, sản lượng lúa của vùng Đồng bằng sông Cửu Long đạt 24 150,0 nghìn tấn trong tổng sản lượng lúa cả nước là 43 450,0 nghìn tấn. Vùng Đồng bằng sông Cửu Long đóng góp bao nhiêu % trong tổng sản lượng lúa của cả nước (làm tròn đến một chữ số thập phân)?",
+      "answer": "55.6",
+      "accept": [
+        "55,6",
+        "55.6"
+      ],
+      "unit": "%",
+      "explanation": "24 150,0 / 43 450,0 × 100% ≈ 55,6%."
+    },
+    {
+      "id": "geo_e4_mcq_01",
+      "lesson": 1,
+      "exam": 4,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Vị trí địa lí nằm ở rìa phía đông của bán đảo Đông Dương mang lại cho nước ta thuận lợi nổi bật về",
+      "options": [
+        "tránh được hoàn toàn mọi thảm họa sóng thần và bão lốc trên biển Đông.",
+        "giao lưu kinh tế quốc tế bằng đường biển và phát triển kinh tế biển đa ngành.",
+        "đảm bảo nền nhiệt quanh năm luôn dưới 10°C thuận lợi cho du lịch trượt tuyết.",
+        "hình thành các mỏ than đá antraxít khổng lồ ở khắp các tỉnh đồng bằng."
+      ],
+      "answer": 1,
+      "explanation": "Vị trí rìa đông bán đảo Đông Dương thuận lợi giao lưu đường biển và kinh tế biển."
+    },
+    {
+      "id": "geo_e4_mcq_02",
+      "lesson": 2,
+      "exam": 4,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Bề mặt địa hình bán bình nguyên ở Đông Nam Bộ và đồi trung du ở Bắc Bộ có đặc điểm chung là",
+      "options": [
+        "thường xuyên bị ngập nước sâu.",
+        "giàu quặng kim loại màu nhất.",
+        "chuyển tiếp núi và đồng bằng.",
+        "chỉ toàn hẻm vực dốc đứng."
+      ],
+      "answer": 2,
+      "explanation": "Bán bình nguyên Đông Nam Bộ và đồi trung du Bắc Bộ là vùng chuyển tiếp núi và đồng bằng."
+    },
+    {
+      "id": "geo_e4_mcq_03",
+      "lesson": 2,
+      "exam": 4,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Khối khí nhiệt đới ẩm vịnh Ben-gan khi vượt qua dãy Trường Sơn Bắc gây ra hiện tượng thời tiết đặc trưng ở Bắc Trung Bộ là",
+      "options": [
+        "gió phơn Tây Nam khô nóng.",
+        "mưa dầm kéo dài, âm độ.",
+        "sương muối, băng giá bao phủ.",
+        "những trận mưa đá dữ dội."
+      ],
+      "answer": 0,
+      "explanation": "Khối khí vịnh Ben-gan vượt Trường Sơn Bắc gây gió phơn Tây Nam khô nóng ở Bắc Trung Bộ."
+    },
+    {
+      "id": "geo_e4_mcq_04",
+      "lesson": 2,
+      "exam": 4,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Mối quan hệ chặt chẽ giữa quá trình xâm thực ở miền núi và bồi tụ ở đồng bằng nước ta thể hiện ở việc",
+      "options": [
+        "diễn ra hoàn toàn độc lập.",
+        "làm núi cao bị sụp lún.",
+        "phù sa bay ngược lên núi.",
+        "xâm thực bồi đắp đồng bằng."
+      ],
+      "answer": 3,
+      "explanation": "Xâm thực mạnh ở miền núi cung cấp vật liệu bồi đắp đồng bằng hạ lưu."
+    },
+    {
+      "id": "geo_e4_mcq_05",
+      "lesson": 5,
+      "exam": 4,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Rừng ngập mặn ở nước ta phát triển tập trung với quy mô diện tích lớn nhất thuộc khu vực nào?",
+      "options": [
+        "Vùng bán đảo Cà Mau và dải bờ biển Nam Bộ.",
+        "Dải cồn cát ven biển các tỉnh Quảng Trị.",
+        "Vùng bờ biển nhiều vách đá vôi dựng đứng ở tỉnh Ninh Bình.",
+        "Khu vực ven các đầm phá nước ngọt ở Thừa Thiên Huế."
+      ],
+      "answer": 0,
+      "explanation": "Rừng ngập mặn tập trung lớn nhất ở bán đảo Cà Mau và dải bờ biển Nam Bộ."
+    },
+    {
+      "id": "geo_e4_mcq_06",
+      "lesson": 3,
+      "exam": 4,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Đai cận nhiệt đới gió mùa trên núi ở nước ta (từ 600 – 700 m đến 2 600 m ở miền Bắc) có đặc điểm là",
+      "options": [
+        "không có thực vật sinh sống.",
+        "chỉ thích hợp cây xích đạo.",
+        "khí hậu mát mẻ, mưa nhiều.",
+        "quanh năm nóng trên 32°C."
+      ],
+      "answer": 2,
+      "explanation": "Đai cận nhiệt đới gió mùa trên núi có khí hậu mát mẻ, mưa nhiều."
+    },
+    {
+      "id": "geo_e4_mcq_07",
+      "lesson": 9,
+      "exam": 4,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Vai trò kinh tế hàng đầu của mạng lưới các đô thị nước ta hiện nay là",
+      "options": [
+        "cung cấp gạo, thịt cả nước.",
+        "thị trường lớn, hút đầu tư.",
+        "dùng hết lao động thủ công.",
+        "cung cấp gỗ, củi vùng xa."
+      ],
+      "answer": 1,
+      "explanation": "Đô thị là thị trường tiêu thụ lớn và nơi hút đầu tư."
+    },
+    {
+      "id": "geo_e4_mcq_08",
+      "lesson": 7,
+      "exam": 4,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Nhân tố quyết định trực tiếp đến sự phân bố dân cư không đều giữa các vùng ở nước ta là",
+      "options": [
+        "miền núi có mưa tuyết nhiều.",
+        "cấm dân chuyển về thành phố.",
+        "chênh lệch nguồn nước khoáng ngầm.",
+        "kinh tế, lịch sử khai thác."
+      ],
+      "answer": 3,
+      "explanation": "Kinh tế và lịch sử khai thác là nhân tố quyết định phân bố dân cư."
+    },
+    {
+      "id": "geo_e4_mcq_09",
+      "lesson": 12,
+      "exam": 4,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Vùng Đồng bằng sông Hồng có thế mạnh vượt trội để phát triển cây vụ đông (khoai tây, cà rốt, bắp cải) nhờ",
+      "options": [
+        "có một mùa đông lạnh.",
+        "đất chỉ hợp cây ôn đới.",
+        "đất được bón tuyết nhân tạo.",
+        "chính quyền bắt buộc trồng rau."
+      ],
+      "answer": 0,
+      "explanation": "Đồng bằng sông Hồng có một mùa đông lạnh thuận lợi trồng cây vụ đông."
+    },
+    {
+      "id": "geo_e4_mcq_10",
+      "lesson": 13,
+      "exam": 4,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Điều kiện tự nhiên thuận lợi hàng đầu để Đồng bằng sông Cửu Long trở thành vùng nuôi tôm lớn nhất nước ta là",
+      "options": [
+        "đáy sông toàn là đá granit.",
+        "nhiều bãi triều, rừng ngập mặn.",
+        "nước sông không chứa phù sa.",
+        "vùng biển có lớp băng mỏng."
+      ],
+      "answer": 1,
+      "explanation": "Đồng bằng sông Cửu Long có nhiều bãi triều, rừng ngập mặn thuận lợi nuôi tôm."
+    },
+    {
+      "id": "geo_e4_mcq_11",
+      "lesson": 12,
+      "exam": 4,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Chăn nuôi bò sữa ở nước ta phát triển mạnh mẽ nhất ở các khu vực nào sau đây?",
+      "options": [
+        "Đỉnh núi cao trên 3 000 m.",
+        "Cồn cát khô Nam Trung Bộ.",
+        "Các đảo xa ngoài Biển Đông.",
+        "Ven đô thị, cao nguyên mát."
+      ],
+      "answer": 3,
+      "explanation": "Bò sữa phát triển mạnh ở ven đô thị và các cao nguyên mát."
+    },
+    {
+      "id": "geo_e4_mcq_12",
+      "lesson": 14,
+      "exam": 4,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Đặc trưng cơ bản của nền nông nghiệp hàng hóa hiện đại ở nước ta là",
+      "options": [
+        "chỉ dùng công cụ thủ công.",
+        "không ứng dụng khoa học kĩ thuật.",
+        "quy mô lớn, gắn thị trường.",
+        "sản xuất tự cấp tự túc."
+      ],
+      "answer": 2,
+      "explanation": "Nông nghiệp hàng hóa có quy mô lớn và gắn với thị trường."
+    },
+    {
+      "id": "geo_e4_mcq_13",
+      "lesson": 12,
+      "exam": 4,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Công nghiệp chế biến lương thực, thực phẩm có vai trò đặc biệt quan trọng đối với nông nghiệp nước ta là",
+      "options": [
+        "xuất thô nông sản sang châu Phi.",
+        "loại bỏ nông dân khỏi sản xuất.",
+        "tăng gấp mười lần khối lượng.",
+        "tăng giá trị, ổn định đầu ra."
+      ],
+      "answer": 3,
+      "explanation": "Công nghiệp chế biến giúp tăng giá trị nông sản và ổn định đầu ra."
+    },
+    {
+      "id": "geo_e4_mcq_14",
+      "lesson": 13,
+      "exam": 4,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Việc đẩy mạnh trồng rừng sản xuất ở vùng đồi núi nước ta nhằm mục tiêu chủ yếu là",
+      "options": [
+        "cung cấp gỗ, tăng thu nhập.",
+        "san phẳng núi xây nhà xưởng.",
+        "diệt động vật bảo vệ cây.",
+        "cấm tư nhân trồng cây rừng."
+      ],
+      "answer": 0,
+      "explanation": "Trồng rừng sản xuất nhằm cung cấp gỗ và tăng thu nhập."
+    },
+    {
+      "id": "geo_e4_mcq_15",
+      "lesson": 15,
+      "exam": 4,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Để thể hiện diện tích (nghìn ha) và sản lượng (nghìn tấn) lúa của nước ta giai đoạn 2015 – 2023 trên cùng một hệ trục tọa độ, dạng biểu đồ thích hợp nhất là",
+      "options": [
+        "tròn.",
+        "kết hợp.",
+        "đường.",
+        "miền."
+      ],
+      "answer": 1,
+      "explanation": "Thể hiện 2 đại lượng khác đơn vị qua các năm dùng biểu đồ kết hợp."
+    },
+    {
+      "id": "geo_e4_mcq_16",
+      "lesson": 15,
+      "exam": 4,
+      "type": "mcq",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": " Cho bảng số liệu sau, nhận xét nào đúng?",
+      "options": [
+        "Khu vực công nghiệp xây dựng có tỉ trọng lao động thấp nhất trong ba nhóm ngành kinh tế.",
+        "Tỉ trọng lao động của cả ba nhóm ngành đều hoàn toàn ngang bằng nhau ở mức 33,3%.",
+        "Khu vực dịch vụ chiếm tỉ trọng lao động lớn nhất, tiếp theo là công nghiệp - xây dựng và nông nghiệp.",
+        "Khu vực nông nghiệp vẫn chiếm tỉ trọng áp đảo tuyệt đối trên sáu mươi phần trăm tổng lao động."
+      ],
+      "answer": 2,
+      "explanation": "Dịch vụ 39,3% lớn nhất, tiếp theo là công nghiệp - xây dựng 33,5% và nông nghiệp 27,2%.",
+      "table": {
+        "title": "Cơ cấu lao động phân theo khu vực kinh tế năm 2023",
+        "unit": "%",
+        "headers": [
+          "Khu vực kinh tế",
+          "Tỉ lệ (%)"
+        ],
+        "rows": [
+          [
+            "Nông, lâm, thủy sản",
+            "27,2"
+          ],
+          [
+            "Công nghiệp – xây dựng",
+            "33,5"
+          ],
+          [
+            "Dịch vụ",
+            "39,3"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geo_e4_tf_01",
+      "lesson": 3,
+      "exam": 4,
+      "type": "tf",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Đọc đoạn thông tin sau về sự phân hóa thiên nhiên theo độ cao ở nước ta: \"Do địa hình đồi núi chiếm phần lớn diện tích và có sự phân hóa phức tạp nên thiên nhiên nước ta có sự thay đổi rõ rệt từ chân núi lên đỉnh núi. Nước ta có 3 đai cao tự nhiên chính: đai nhiệt đới gió mùa chân núi, đai cận nhiệt đới gió mùa trên núi và đai ôn đới gió mùa trên núi (chỉ xuất hiện ở độ cao trên 2 600 m tại dãy Hoàng Liên Sơn). Mỗi đai cao mang những nét đặc thù về nhiệt độ, lượng mưa, quá trình hình thành đất và các hệ sinh thái thực vật, động vật tương ứng.\"",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Đai ôn đới gió mùa trên núi có mặt ở tất cả các vùng đồi núi trên khắp lãnh thổ nước ta.",
+          "answer": false,
+          "explanation": "Sai: Đai ôn đới gió mùa trên núi (> 2 600 m) chỉ có ở dãy Hoàng Liên Sơn."
+        },
+        {
+          "label": "b",
+          "text": "Ranh giới trên của đai nhiệt đới gió mùa ở miền Bắc thấp hơn ở miền Nam do miền Bắc có mùa đông lạnh.",
+          "answer": true,
+          "explanation": "Miền Bắc có mùa đông lạnh nên ranh giới đai nhiệt đới thấp hơn miền Nam."
+        },
+        {
+          "label": "c",
+          "text": "Quá trình feralit là quá trình hình thành đất chủ yếu ở đai nhiệt đới gió mùa chân núi.",
+          "answer": true,
+          "explanation": "Feralit là quá trình hình thành đất chủ yếu ở đai nhiệt đới chân núi."
+        },
+        {
+          "label": "d",
+          "text": "Khí hậu đai cận nhiệt đới gió mùa trên núi mát mẻ quanh năm tạo điều kiện thuận lợi phát triển các loại rau, hoa, quả cận nhiệt.",
+          "answer": true,
+          "explanation": "Khí hậu mát mẻ đai cận nhiệt thuận lợi cho rau, hoa, quả cận nhiệt."
+        }
+      ]
+    },
+    {
+      "id": "geo_e4_tf_02",
+      "lesson": 14,
+      "exam": 4,
+      "type": "tf",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Đọc đoạn thông tin sau về phát triển nông nghiệp sinh thái tuần hoàn ở nước ta: \"Trước thách thức của biến đổi khí hậu và yêu cầu phát triển bền vững, nền nông nghiệp Việt Nam đang đẩy mạnh mô hình nông nghiệp tuần hoàn và phát thải thấp. Việc tái sử dụng rơm rạ làm nấm và phân hữu cơ, dùng vỏ trấu ép viên phát điện sinh khối, nuôi ruồi lính đen xử lí chất thải chăn nuôi... không chỉ gia tăng giá trị chuỗi sản phẩm mà còn giúp bảo vệ nguồn tài nguyên đất, nước và hướng tới mục tiêu Net Zero vào năm 2050.\"",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Mô hình nông nghiệp tuần hoàn giúp tái sử dụng phụ phẩm nông nghiệp, biến chất thải thành tài nguyên kinh tế mới.",
+          "answer": true,
+          "explanation": "Nông nghiệp tuần hoàn biến phụ phẩm thành tài nguyên kinh tế mới."
+        },
+        {
+          "label": "b",
+          "text": "Nông nghiệp phát thải thấp đòi hỏi người nông dân phải đốt bỏ toàn bộ rơm rạ ngoài đồng để lấy tro làm phân bón.",
+          "answer": false,
+          "explanation": "Sai: Đốt rơm rạ gây ô nhiễm và phát thải khí nhà kính."
+        },
+        {
+          "label": "c",
+          "text": "Phát triển nông nghiệp sinh thái giúp giảm chi phí phân bón hóa học, bảo vệ môi trường đất và nguồn nước ngầm.",
+          "answer": true,
+          "explanation": "Nông nghiệp sinh thái giảm phân hóa học, bảo vệ đất và nước ngầm."
+        },
+        {
+          "label": "d",
+          "text": "Ứng dụng các quy trình VietGAP, GlobalGAP là điều kiện tiên quyết để nông sản Việt Nam thâm nhập vào các thị trường cao cấp (EU, Mỹ, Nhật).",
+          "answer": true,
+          "explanation": "VietGAP, GlobalGAP giúp nông sản vào thị trường cao cấp."
+        }
+      ]
+    },
+    {
+      "id": "geo_e4_short_01",
+      "lesson": 2,
+      "exam": 4,
+      "type": "short",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Một con sông có lưu lượng dòng chảy trung bình năm tại một trạm thủy văn là 420 m³/s. Tổng lượng nước chảy qua trạm thủy văn này trong 1 năm chuẩn (365 ngày) đạt bao nhiêu tỉ m³ nước (làm tròn đến hai chữ số thập phân)?",
+      "answer": "13.25",
+      "accept": [
+        "13,25",
+        "13.25"
+      ],
+      "unit": "tỉ m³",
+      "explanation": "420 × 365 × 86 400 / 10⁹ ≈ 13,25 tỉ m³."
+    },
+    {
+      "id": "geo_e4_short_02",
+      "lesson": 8,
+      "exam": 4,
+      "type": "short",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Năm 2023, lực lượng lao động từ 15 tuổi trở lên của cả nước là 52,40 triệu người, trong đó số lao động làm việc trong khu vực nông, lâm, thủy sản là 13,80 triệu người. Lao động nông, lâm, thủy sản chiếm bao nhiêu % trong tổng lực lượng lao động (làm tròn đến một chữ số thập phân)?",
+      "answer": "26.3",
+      "accept": [
+        "26,3",
+        "26.3"
+      ],
+      "unit": "%",
+      "explanation": "13,80 / 52,40 × 100% ≈ 26,3%."
+    },
+    {
+      "id": "geo_e4_short_03",
+      "lesson": 12,
+      "exam": 4,
+      "type": "short",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Năm 2023, tổng đàn gia cầm của cả nước đạt 558,0 triệu con, trong đó hai vùng Đồng bằng sông Hồng và Đồng bằng sông Cửu Long đóng góp 245,5 triệu con. Tỉ trọng đàn gia cầm của hai vùng đồng bằng trên chiếm bao nhiêu % cả nước (làm tròn đến một chữ số thập phân)?",
+      "answer": "44.0",
+      "accept": [
+        "44,0",
+        "44.0",
+        "44"
+      ],
+      "unit": "%",
+      "explanation": "245,5 / 558,0 × 100% ≈ 44,0%."
+    },
+    {
+      "id": "geo_e4_short_04",
+      "lesson": 13,
+      "exam": 4,
+      "type": "short",
+      "sourceTag": "Bộ đề HK1 – Đề 4",
+      "prompt": "Năm 2018, kim ngạch xuất khẩu nông, lâm, thủy sản nước ta đạt 40,0 tỉ USD; năm 2023 đạt 53,0 tỉ USD. Tốc độ tăng trưởng kim ngạch xuất khẩu nông, lâm, thủy sản năm 2023 so với năm 2018 (lấy năm 2018 = 100%) là bao nhiêu % (làm tròn đến một chữ số thập phân)?",
+      "answer": "132.5",
+      "accept": [
+        "132,5",
+        "132.5"
+      ],
+      "unit": "%",
+      "explanation": "53,0 / 40,0 × 100% = 132,5%."
+    },
+    {
+      "id": "geo_b11_mcq_01",
+      "lesson": 11,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 11",
+      "prompt": "Ý nghĩa chiến lược của việc xác định cơ cấu kinh tế hợp lí ở nước ta là",
+      "options": [
+        "phát huy các lợi thế so sánh.",
+        "hạn chế thu hút vốn đầu tư.",
+        "giảm bớt các ngành dịch vụ.",
+        "duy trì công nghệ cũ, ít vốn."
+      ],
+      "answer": 0,
+      "explanation": "Xác định cơ cấu kinh tế hợp lí giúp phát huy các lợi thế so sánh của đất nước."
+    },
+    {
+      "id": "geo_b11_mcq_02",
+      "lesson": 11,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 11",
+      "prompt": "Trong cơ cấu ngành kinh tế nước ta hiện nay, nhóm ngành nào sau đây có tỉ trọng đang giảm dần rõ rệt nhất?",
+      "options": [
+        "Công nghiệp và xây dựng.",
+        "Nông nghiệp, lâm nghiệp và thủy sản.",
+        "Khu vực các ngành dịch vụ.",
+        "Thuế sản phẩm trừ trợ cấp sản phẩm."
+      ],
+      "answer": 1,
+      "explanation": "Nhóm ngành nông, lâm, thủy sản có tỉ trọng trong GDP giảm dần rõ rệt nhất."
+    },
+    {
+      "id": "geo_b11_mcq_03",
+      "lesson": 11,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 11",
+      "prompt": "Xu hướng chuyển dịch cơ cấu trong nội bộ ngành công nghiệp ở nước ta hiện nay là",
+      "options": [
+        "tăng tỉ trọng khai thác mỏ.",
+        "giảm tỉ trọng công nghiệp xanh.",
+        "tăng tỉ trọng ngành chế biến.",
+        "hạn chế ứng dụng công nghệ cao."
+      ],
+      "answer": 2,
+      "explanation": "Nội bộ công nghiệp chuyển dịch theo hướng tăng tỉ trọng ngành chế biến, chế tạo."
+    },
+    {
+      "id": "geo_b11_mcq_04",
+      "lesson": 11,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 11",
+      "prompt": "Các loại hình dịch vụ mới đang phát triển mạnh mẽ dựa trên nền tảng công nghệ ở nước ta là",
+      "options": [
+        "Nghề thủ công truyền thống.",
+        "Thương mại điện tử, logistics.",
+        "Khai thác tài nguyên thô sơ.",
+        "Sản xuất nông nghiệp tự cấp."
+      ],
+      "answer": 1,
+      "explanation": "Thương mại điện tử và logistics là các dịch vụ hiện đại phát triển nhanh."
+    },
+    {
+      "id": "geo_b11_mcq_05",
+      "lesson": 11,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 11",
+      "prompt": "Phát biểu nào sau đây đúng với sự chuyển dịch cơ cấu kinh tế nước ta?",
+      "options": [
+        "Chuyển dịch theo hướng công nghiệp hóa.",
+        "Tốc độ chuyển dịch diễn ra nhanh chóng.",
+        "Tỉ trọng dịch vụ giảm dần.",
+        "Tỉ trọng công nghiệp thấp."
+      ],
+      "answer": 0,
+      "explanation": "Cơ cấu kinh tế chuyển dịch theo hướng công nghiệp hóa."
+    },
+    {
+      "id": "geo_b11_mcq_06",
+      "lesson": 11,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 11",
+      "prompt": "Xu hướng chuyển dịch cơ cấu nền kinh tế ở nước ta không phải là",
+      "options": [
+        "hình thành các vùng chuyên canh cây công nghiệp và cây lương thực.",
+        "ưu tiên phát triển các ngành công nghiệp khai khoáng và nông nghiệp.",
+        "phát triển vùng kinh tế động lực, hình thành vùng kinh tế trọng điểm.",
+        "xây dựng các khu công nghiệp tập trung, khu chế xuất có quy mô lớn."
+      ],
+      "answer": 1,
+      "explanation": "Xu hướng không phải là ưu tiên phát triển khai khoáng thô và nông nghiệp."
+    },
+    {
+      "id": "geo_b11_mcq_07",
+      "lesson": 11,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 11",
+      "prompt": "Phát biểu nào sau đây không đúng với khu vực dịch vụ trong cơ cấu GDP nước ta?",
+      "options": [
+        "Kết cấu hạ tầng kinh tế và đô thị phát triển.",
+        "Có những bước tăng trưởng ở một số mặt.",
+        "Dịch vụ đóng góp nhỏ vào cơ cấu kinh tế.",
+        "Nhiều loại hình dịch vụ mới được ra đời."
+      ],
+      "answer": 2,
+      "explanation": "Dịch vụ đóng góp tỉ trọng lớn nhất trong cơ cấu GDP (trên 42%)."
+    },
+    {
+      "id": "geo_b11_mcq_08",
+      "lesson": 11,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 11",
+      "prompt": "Đặc điểm nào sau đây không đúng với khu vực kinh tế Nhà nước ở Việt Nam?",
+      "options": [
+        "Quản lí các ngành và lĩnh vực kinh tế then chốt.",
+        "Giữ vai trò chủ đạo trong nền kinh tế.",
+        "Tỉ trọng giảm nhưng vẫn có sự biến động nhẹ.",
+        "Tỉ trọng giữ ổn định trong cơ cấu GDP."
+      ],
+      "answer": 3,
+      "explanation": "Kinh tế Nhà nước giữ vai trò chủ đạo nhưng tỉ trọng trong GDP giảm dần, không giữ ổn định."
+    },
+    {
+      "id": "geo_b11_mcq_09",
+      "lesson": 11,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 11",
+      "prompt": "Phát biểu nào sau đây không đúng với sự chuyển dịch cơ cấu kinh tế nước ta?",
+      "options": [
+        "Xuất hiện các khu công nghiệp quy mô lớn.",
+        "Miền núi trở thành vùng kinh tế năng động.",
+        "Hình thành được các vùng kinh tế trọng điểm.",
+        "Hình thành các vùng chuyên canh nông nghiệp."
+      ],
+      "answer": 1,
+      "explanation": "Các vùng kinh tế năng động tập trung ở đồng bằng, đô thị lớn và vùng kinh tế trọng điểm."
+    },
+    {
+      "id": "geo_b11_mcq_10",
+      "lesson": 11,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 11",
+      "prompt": "Thành phần kinh tế nào sau đây ở nước ta giữ vai trò chủ đạo trong nền kinh tế?",
+      "options": [
+        "Kinh tế có vốn đầu tư nước ngoài.",
+        "Khu vực kinh tế ngoài Nhà nước.",
+        "Khu vực kinh tế Nhà nước.",
+        "Các loại hình kinh tế tập thể."
+      ],
+      "answer": 2,
+      "explanation": "Khu vực kinh tế Nhà nước giữ vai trò chủ đạo."
+    },
+    {
+      "id": "geo_b11_short_01",
+      "lesson": 11,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 11",
+      "prompt": "Căn cứ vào bảng số liệu trên, hãy cho biết bình quân GDP/người của nước ta năm 2024 so với năm 2021 tăng thêm bao nhiêu triệu đồng? (làm tròn kết quả đến một chữ số thập phân).",
+      "answer": "27.5",
+      "accept": [
+        "27,5",
+        "27.5"
+      ],
+      "unit": "triệu đồng",
+      "explanation": "GDP/người 2024 = 11 511 867,2 / (101,3×1000) ≈ 113,64 tr; 2021 ≈ 86,17 tr → tăng 27,5 triệu đồng.",
+      "table": {
+        "title": "Dân số và GDP theo giá hiện hành của nước ta (2021 & 2024)",
+        "headers": [
+          "Năm",
+          "Dân số (triệu người)",
+          "Tổng sản phẩm trong nước (tỉ đồng)"
+        ],
+        "rows": [
+          [
+            "2021",
+            "98,5",
+            "8 487 475,6"
+          ],
+          [
+            "2024",
+            "101,3",
+            "11 511 867,2"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2025"
+      }
+    },
+    {
+      "id": "geo_b11_short_02",
+      "lesson": 11,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 11",
+      "prompt": "Căn cứ vào bảng số liệu trên, hãy cho biết tốc độ tăng trưởng của ngành công nghiệp, xây dựng năm 2024 so với năm 2010 (coi năm 2010 = 100%) cao hơn tốc độ tăng trưởng của ngành dịch vụ bao nhiêu phần trăm (làm tròn kết quả đến một chữ số thập phân).",
+      "answer": "39.3",
+      "accept": [
+        "39,3",
+        "39.3"
+      ],
+      "unit": "%",
+      "explanation": "Tăng trưởng CN-XD = 4 318 248,8 / 904 775 × 100 = 477,3%; Dịch vụ = 4 875 107,5 / 1 113 126 × 100 = 438,0% → cao hơn 39,3%.",
+      "table": {
+        "title": "GDP của nước ta giai đoạn 2010 – 2024",
+        "unit": "Tỉ đồng",
+        "headers": [
+          "Khu vực \\ Năm",
+          "2010",
+          "2015",
+          "2018",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Nông, lâm, thủy sản",
+            "421 253",
+            "489 989",
+            "535 022",
+            "1 384 569,9"
+          ],
+          [
+            "Công nghiệp, xây dựng",
+            "904 775",
+            "1 778 887*",
+            "2 561 274",
+            "4 318 248,8"
+          ],
+          [
+            "Dịch vụ",
+            "1 113 126",
+            "2 190 376",
+            "2 955 777",
+            "4 875 107,5"
+          ],
+          [
+            "Thuế SP trừ trợ cấp SP",
+            "300 869",
+            "470 631",
+            "629 411",
+            "932 402,7"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2025 (*đề gốc in thiếu chữ số ở mốc 2015)"
+      }
+    },
+    {
+      "id": "geo_b11_short_03",
+      "lesson": 11,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 11",
+      "prompt": "Năm 2024, giá trị sản xuất công nghiệp, xây dựng của nước ta đạt 4 318 248,8 tỉ đồng, tổng GDP đạt 11 510 328,9 tỉ đồng. Hãy cho biết giá trị sản xuất công nghiệp, xây dựng chiếm bao nhiêu phần trăm trong cơ cấu GDP của nước ta năm 2024 (làm tròn kết quả đến một chữ số thập phân).",
+      "answer": "37.5",
+      "accept": [
+        "37,5",
+        "37.5"
+      ],
+      "unit": "%",
+      "explanation": "4 318 248,8 / 11 510 328,9 × 100% ≈ 37,5%."
+    },
+    {
+      "id": "geo_b11_short_04",
+      "lesson": 11,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 11",
+      "prompt": "Năm 2010, tỉ trọng của công nghiệp, xây dựng và dịch vụ trong cơ cấu GDP của nước ta lần lượt là 33% và 40,6%. Năm 2024, tỉ trọng đó lần lượt là 37,5% và 42,4%. Hãy cho biết tỉ trọng của công nghiệp, xây dựng tăng nhanh hơn tỉ trọng của dịch vụ bao nhiêu phần trăm (làm tròn kết quả đến một chữ số thập phân).",
+      "answer": "2.7",
+      "accept": [
+        "2,7",
+        "2.7",
+        "9.2",
+        "9,2"
+      ],
+      "unit": "%",
+      "explanation": "Mức tăng tỉ trọng CN-XD = 37,5 - 33,0 = 4,5%; Dịch vụ = 42,4 - 40,6 = 1,8% → cao hơn 2,7% (hoặc tính tốc độ tăng tỉ trọng là 9,2%)."
+    },
+    {
+      "id": "geo_b11_short_05",
+      "lesson": 11,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 11",
+      "prompt": "Tổng GDP của nước ta năm 2010 và năm 2024 lần lượt là 2740023 tỷ đồng và 11510328,9 tỷ đồng. Hãy cho biết tổng GDP của nước ta năm 2024 gấp bao nhiêu lần năm 2010 (làm tròn kết quả đến một chữ số thập phân).",
+      "answer": "4.2",
+      "accept": [
+        "4,2",
+        "4.2"
+      ],
+      "unit": "lần",
+      "explanation": "11 510 328,9 / 2 740 023 ≈ 4,2 lần."
+    },
+    {
+      "id": "geo_b11_short_06",
+      "lesson": 11,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 11",
+      "prompt": "Căn cứ vào bảng số liệu trên, hãy cho biết tổng số dự án đầu tư trực tiếp nước ngoài được cấp phép ở nước ta năm 2024 tăng thêm bao nhiêu phần trăm so với năm 2010 (làm tròn kết quả đến hàng đơn vị).",
+      "answer": "173",
+      "accept": [
+        "173"
+      ],
+      "unit": "%",
+      "explanation": "(3 375 / 1 237 × 100) - 100 ≈ 172,8% ≈ 173%.",
+      "table": {
+        "title": "Tổng số dự án FDI được cấp phép thời kỳ 2010 – 2024",
+        "headers": [
+          "Năm",
+          "2010",
+          "2015",
+          "2018",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Số dự án",
+            "1 237",
+            "2 120",
+            "3 147",
+            "3 375"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2025"
+      }
+    },
+    {
+      "id": "geo_b11_short_07",
+      "lesson": 11,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 11",
+      "prompt": "Năm 2024, tổng sản phẩm trong nước của nước ta là 11510,3 nghìn tỷ đồng. Trong đó khu vực dịch vụ chiếm 42,35%. Hãy cho biết giá trị của khu vực dịch vụ nước ta năm 2024 là bao nhiêu nghìn tỷ đồng (làm tròn kết quả đến hàng đơn vị).",
+      "answer": "4875",
+      "accept": [
+        "4875",
+        "4 875"
+      ],
+      "unit": "nghìn tỉ đồng",
+      "explanation": "11 510,3 × 42,35% ≈ 4 874,6 ≈ 4 875 nghìn tỉ đồng."
+    },
+    {
+      "id": "geo_b12_mcq_01",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Đàn trâu ở nước ta hiện nay được nuôi nhiều nhất tại khu vực",
+      "options": [
+        "các đồng bằng duyên hải.",
+        "trung du miền núi phía Bắc.",
+        "vùng ven các thành phố lớn.",
+        "vùng đồng bằng phía Nam."
+      ],
+      "answer": 1,
+      "explanation": "Đàn trâu tập trung nhiều nhất ở Trung du và miền núi phía Bắc."
+    },
+    {
+      "id": "geo_b12_mcq_02",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Xu hướng mới của phát triển nông nghiệp Việt Nam hiện nay là hướng tới",
+      "options": [
+        "nông nghiệp thông minh.",
+        "tập trung sản lượng lớn.",
+        "khai thác tài nguyên sẵn có.",
+        "chuyển đổi mục đích rừng."
+      ],
+      "answer": 0,
+      "explanation": "Nông nghiệp hướng tới nông nghiệp xanh, hữu cơ, nông nghiệp thông minh."
+    },
+    {
+      "id": "geo_b12_mcq_03",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Các cơ sở chăn nuôi bò sữa ở nước ta hiện nay thường được phát triển mạnh tại",
+      "options": [
+        "các vùng núi cao lạnh.",
+        "các đảo ven bờ biển.",
+        "các vùng cao nguyên.",
+        "vùng đất cát ven biển."
+      ],
+      "answer": 2,
+      "explanation": "Bò sữa phát triển mạnh ở các cao nguyên mát và ven đô thị lớn."
+    },
+    {
+      "id": "geo_b12_mcq_04",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Phát biểu nào sau đây không đúng với ngành chăn nuôi của nước ta hiện nay?",
+      "options": [
+        "Tỉ trọng trong giá trị sản xuất nông nghiệp tăng.",
+        "Xu hướng nổi bật là chăn nuôi theo hướng hàng hoá.",
+        "Sản phẩm không qua giết thịt chiếm tỉ trọng tăng.",
+        "Hiệu quả chăn nuôi đã ở mức độ cao và ổn định."
+      ],
+      "answer": 3,
+      "explanation": "Chăn nuôi còn gặp rủi ro dịch bệnh và thị trường, chưa ổn định ở mức cao."
+    },
+    {
+      "id": "geo_b12_mcq_05",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Đàn dê được nuôi nhiều nhất ở vùng nào trong các vùng sau đây?",
+      "options": [
+        "Trung du và miền núi phía Bắc.",
+        "Đồng bằng sông Hồng.",
+        "Đồng bằng sông Cửu Long.",
+        "Nam Trung Bộ."
+      ],
+      "answer": 0,
+      "explanation": "Đàn dê được nuôi nhiều nhất ở Trung du và miền núi phía Bắc."
+    },
+    {
+      "id": "geo_b12_mcq_06",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Đàn cừu được nuôi nhiều nhất ở vùng nào trong các vùng sau đây?",
+      "options": [
+        "Trung du và miền núi phía Bắc.",
+        "Đồng bằng sông Hồng.",
+        "Đồng bằng sông Cửu Long.",
+        "Nam Trung Bộ."
+      ],
+      "answer": 3,
+      "explanation": "Đàn cừu nuôi nhiều nhất ở Nam Trung Bộ."
+    },
+    {
+      "id": "geo_b12_mcq_07",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Nhân tố có tính chất quyết định đến sự phát triển nền nông nghiệp nhiệt đới của nước ta là",
+      "options": [
+        "địa hình đa dạng.",
+        "đất feralit.",
+        "khí hậu nhiệt đới.",
+        "nguồn nước."
+      ],
+      "answer": 2,
+      "explanation": "Khí hậu nhiệt đới ẩm gió mùa là nhân tố quyết định nền nông nghiệp nhiệt đới."
+    },
+    {
+      "id": "geo_b12_mcq_08",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Sản phẩm nông nghiệp của nước ta chủ yếu có nguồn gốc",
+      "options": [
+        "nhiệt đới.",
+        "ôn đới.",
+        "cận nhiệt.",
+        "hàn đới."
+      ],
+      "answer": 0,
+      "explanation": "Sản phẩm nông nghiệp nước ta chủ yếu có nguồn gốc nhiệt đới."
+    },
+    {
+      "id": "geo_b12_mcq_09",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Chăn nuôi bò sữa ở nước ta hiện nay có xu hướng phát triển mạnh ở khu vực nào sau đây?",
+      "options": [
+        "Đồng bằng duyên hải.",
+        "Các đồng bằng ven sông.",
+        "Ven các thành phố lớn.",
+        "Khu vực núi cao hiểm trở."
+      ],
+      "answer": 2,
+      "explanation": "Bò sữa phát triển mạnh ở ven các thành phố lớn nhờ gần thị trường tiêu thụ."
+    },
+    {
+      "id": "geo_b12_mcq_10",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Vùng nào có số lượng đàn trâu lớn nhất nước ta?",
+      "options": [
+        "Trung du và miền núi phía Bắc.",
+        "Đồng bằng sông Hồng.",
+        "Bắc Trung Bộ.",
+        "Đông Nam Bộ."
+      ],
+      "answer": 0,
+      "explanation": "Trung du và miền núi phía Bắc có đàn trâu lớn nhất."
+    },
+    {
+      "id": "geo_b12_mcq_11",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Nguồn thức ăn cho chăn nuôi gia súc lớn ở trung du và miền núi nước ta chủ yếu dựa vào",
+      "options": [
+        "hoa màu lương thực.",
+        "phụ phẩm thủy sản.",
+        "thức ăn công nghiệp.",
+        "đồng cỏ tự nhiên."
+      ],
+      "answer": 3,
+      "explanation": "Chăn nuôi gia súc lớn ở trung du miền núi chủ yếu dựa vào đồng cỏ tự nhiên."
+    },
+    {
+      "id": "geo_b12_mcq_12",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Vùng có sản lượng lúa lớn nhất nước ta là",
+      "options": [
+        "Đồng bằng sông Cửu Long.",
+        "Đông Nam Bộ.",
+        "Bắc Trung Bộ.",
+        "Đồng bằng sông Hồng."
+      ],
+      "answer": 0,
+      "explanation": "Đồng bằng sông Cửu Long có sản lượng lúa lớn nhất cả nước."
+    },
+    {
+      "id": "geo_b12_mcq_13",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Trong cơ cấu giá trị sản xuất ngành trồng trọt ở nước ta, loại cây trồng chiếm tỉ trọng cao nhất là",
+      "options": [
+        "cây lương thực.",
+        "cây rau đậu.",
+        "cây công nghiệp.",
+        "cây ăn quả."
+      ],
+      "answer": 0,
+      "explanation": "Cây lương thực chiếm tỉ trọng cao nhất trong giá trị sản xuất trồng trọt."
+    },
+    {
+      "id": "geo_b12_mcq_14",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Trong cơ cấu giá trị ngành trồng trọt ở nước ta, loại cây trồng có xu hướng tăng nhanh về tỉ trọng những năm gần đây là",
+      "options": [
+        "cây lương thực và cây công nghiệp.",
+        "cây rau đậu và cây công nghiệp.",
+        "cây rau đậu và cây ăn quả.",
+        "cây rau đậu và cây lương thực."
+      ],
+      "answer": 2,
+      "explanation": "Cây rau đậu và cây ăn quả tăng nhanh tỉ trọng nhờ nhu cầu thị trường."
+    },
+    {
+      "id": "geo_b12_mcq_15",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Cây công nghiệp ở nước ta có nguồn gốc chủ yếu là",
+      "options": [
+        "ôn đới.",
+        "nhiệt đới.",
+        "cận nhiệt.",
+        "xích đạo."
+      ],
+      "answer": 1,
+      "explanation": "Cây công nghiệp nước ta chủ yếu có nguồn gốc nhiệt đới."
+    },
+    {
+      "id": "geo_b12_mcq_16",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Vùng chuyên canh cây cao su lớn nhất của nước ta hiện nay là",
+      "options": [
+        "Nam Trung Bộ.",
+        "Đông Nam Bộ.",
+        "Bắc Trung Bộ.",
+        "Đồng bằng sông Hồng."
+      ],
+      "answer": 1,
+      "explanation": "Đông Nam Bộ là vùng chuyên canh cao su lớn nhất nước ta."
+    },
+    {
+      "id": "geo_b12_mcq_17",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Vùng trồng cây ăn quả lớn nhất ở nước ta là",
+      "options": [
+        "Trung du và miền núi phía Bắc.",
+        "Đồng bằng sông Hồng.",
+        "Đồng bằng sông Cửu Long.",
+        "Bắc Trung Bộ."
+      ],
+      "answer": 2,
+      "explanation": "Đồng bằng sông Cửu Long là vùng trồng cây ăn quả lớn nhất nước ta."
+    },
+    {
+      "id": "geo_b12_mcq_18",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Hai vùng chuyên canh cây công nghiệp lớn nhất ở nước ta là",
+      "options": [
+        "Đông nam Bộ và Trung du miền núi phía Bắc.",
+        "Trung du miền núi phía Bắc và Bắc Trung Bộ.",
+        "Đông nam Bộ và Nam Trung Bộ.",
+        "Nam Trung Bộ và Bắc Trung Bộ."
+      ],
+      "answer": 2,
+      "explanation": "Đông Nam Bộ và Nam Trung Bộ (gồm Tây Nguyên hợp nhất) là hai vùng cây công nghiệp lớn nhất."
+    },
+    {
+      "id": "geo_b12_mcq_19",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Phần lớn diện tích trồng chè ở Nam Trung Bộ tập trung tại tỉnh",
+      "options": [
+        "Quảng Ngãi.",
+        "Gia Lai.",
+        "Đắk Lắk.",
+        "Lâm Đồng."
+      ],
+      "answer": 3,
+      "explanation": "Chè ở Nam Trung Bộ tập trung chủ yếu tại tỉnh Lâm Đồng."
+    },
+    {
+      "id": "geo_b12_mcq_20",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Nội dung là thế mạnh về mặt kinh tế - xã hội đối với ngành nông nghiệp nước ta hiện nay là",
+      "options": [
+        "thị trường tiêu thụ hẹp.",
+        "lao động giàu kinh nghiệm.",
+        "kỹ thuật sản xuất thô.",
+        "chính sách còn lạc hậu."
+      ],
+      "answer": 1,
+      "explanation": "Lao động giàu kinh nghiệm sản xuất là thế mạnh kinh tế - xã hội quan trọng."
+    },
+    {
+      "id": "geo_b12_mcq_21",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Nền nông nghiệp nước ta hiện nay đang chuyển dịch mạnh mẽ theo xu hướng nào sau đây?",
+      "options": [
+        "Nền kinh tế tự cấp.",
+        "Sản xuất hàng hoá lớn.",
+        "Giảm tỷ trọng chăn nuôi.",
+        "Phân bố đồng đều."
+      ],
+      "answer": 1,
+      "explanation": "Nông nghiệp chuyển dịch theo hướng sản xuất hàng hóa lớn."
+    },
+    {
+      "id": "geo_b12_mcq_22",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Loại cây lương thực chiếm vị trí chủ đạo trong ngành trồng trọt của nước ta hiện nay là",
+      "options": [
+        "ngô.",
+        "lúa.",
+        "sắn.",
+        "khoai."
+      ],
+      "answer": 1,
+      "explanation": "Lúa là cây lương thực chiếm vị trí chủ đạo."
+    },
+    {
+      "id": "geo_b12_mcq_23",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Phát biểu nào sau đây không đúng với ngành chăn nuôi ở nước ta?",
+      "options": [
+        "tỉ trọng trong sản xuất nông nghiệp ngày càng tăng.",
+        "số lượng tất cả các loài vật nuôi ở đều tăng ổn định.",
+        "hình thức chăn nuôi trang trại ngày càng phổ biến.",
+        "sản xuất hàng hóa là xu hướng nổi bật trong chăn nuôi."
+      ],
+      "answer": 1,
+      "explanation": "Số lượng các loài vật nuôi không tăng ổn định đều (như đàn trâu giảm)."
+    },
+    {
+      "id": "geo_b12_mcq_24",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Nguồn cung cấp thịt chủ yếu trên thị trường nước ta hiện nay là từ chăn nuôi",
+      "options": [
+        "lợn.",
+        "gia cầm.",
+        "trâu.",
+        "bò."
+      ],
+      "answer": 0,
+      "explanation": "Thịt lợn là nguồn cung cấp thịt chủ yếu trên thị trường nước ta."
+    },
+    {
+      "id": "geo_b12_mcq_25",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Hai vùng phát triển bậc nhất cả nước về chăn nuôi lợn và gia cầm là",
+      "options": [
+        "Đồng bằng sông Hồng và Đông nam Bộ.",
+        "Đông nam Bộ và Đồng bằng sông Cửu Long.",
+        "Đồng bằng sông Hồng và Đồng bằng sông Cửu Long.",
+        "Đồng bằng sông Cửu Long và Trung du miền núi phía Bắc."
+      ],
+      "answer": 2,
+      "explanation": "Đồng bằng sông Hồng và Đồng bằng sông Cửu Long dẫn đầu nuôi lợn và gia cầm."
+    },
+    {
+      "id": "geo_b12_mcq_26",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Đàn gia cầm ở nước ta có xu hướng tăng chủ yếu là do",
+      "options": [
+        "có nguồn thức ăn dồi dào từ ngành trồng trọt.",
+        "nhu cầu thịt, trứng tiêu dùng ngày càng tăng.",
+        "dịch vụ thú y được chú trọng phát triển hơn.",
+        "chính sách phát triển chăn nuôi của Nhà nước."
+      ],
+      "answer": 1,
+      "explanation": "Đàn gia cầm tăng chủ yếu do nhu cầu thịt, trứng tiêu dùng ngày càng tăng."
+    },
+    {
+      "id": "geo_b12_mcq_27",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Vùng có số lượng đàn bò thịt phát triển nhất ở nước ta là",
+      "options": [
+        "Bắc Trung Bộ.",
+        "Đông Nam Bộ.",
+        "Đồng bằng sông Hồng",
+        "Trung du và miền núi phía Bắc."
+      ],
+      "answer": 0,
+      "explanation": "Bắc Trung Bộ là một trong những vùng nuôi bò thịt phát triển mạnh hàng đầu."
+    },
+    {
+      "id": "geo_b12_mcq_28",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Vùng sản xuất lương thực lớn nhất nước ta là",
+      "options": [
+        "Đồng bằng sông Hồng.",
+        "Đồng bằng sông Cửu Long.",
+        "Nam Trung Bộ.",
+        "Trung du và miền núi phía Bắc."
+      ],
+      "answer": 1,
+      "explanation": "Đồng bằng sông Cửu Long là vùng sản xuất lương thực lớn nhất cả nước."
+    },
+    {
+      "id": "geo_b12_mcq_29",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Một trong những thế mạnh về điều kiện tự nhiên của nước ta để phát triển cây công nghiệp lâu năm là",
+      "options": [
+        "diện tích đất feralit lớn.",
+        "địa hình đều bằng phẳng.",
+        "có rất ít thiên tai.",
+        "diện tích đất phèn lớn."
+      ],
+      "answer": 0,
+      "explanation": "Diện tích đất feralit lớn thuận lợi phát triển cây công nghiệp lâu năm."
+    },
+    {
+      "id": "geo_b12_mcq_30",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Cơ sở tự nhiên quan trọng để nước ta đa dạng hoá các loại cây trồng và vật nuôi là",
+      "options": [
+        "địa hình thấp và phẳng.",
+        "đất phù sa rất màu mỡ.",
+        "khí hậu phân hoá đa dạng.",
+        "sông ngòi dày đặc và lớn."
+      ],
+      "answer": 2,
+      "explanation": "Khí hậu phân hóa đa dạng giúp đa dạng hóa cơ cấu cây trồng, vật nuôi."
+    },
+    {
+      "id": "geo_b12_mcq_31",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Ngành trồng cây công nghiệp ở nước ta hiện nay đang được phát triển mạnh mẽ theo hướng",
+      "options": [
+        "chuyên môn hoá cao.",
+        "phân bố dàn trải đều.",
+        "chỉ phục vụ gia đình.",
+        "diện tích thu hẹp nhanh."
+      ],
+      "answer": 0,
+      "explanation": "Cây công nghiệp phát triển theo hướng chuyên môn hóa cao."
+    },
+    {
+      "id": "geo_b12_mcq_32",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Chăn nuôi lợn và gia cầm ở nước ta tập trung chủ yếu tại các vùng có đặc điểm nào sau đây?",
+      "options": [
+        "Không gian rộng lớn.",
+        "Địa hình bằng phẳng.",
+        "Nguồn thức ăn dồi dào.",
+        "Lao động trình độ cao."
+      ],
+      "answer": 2,
+      "explanation": "Lợn và gia cầm tập trung ở vùng có nguồn thức ăn dồi dào."
+    },
+    {
+      "id": "geo_b12_mcq_33",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Theo bảng số liệu, để thể hiện sự thay đổi diện tích một số cây công nghiệp lâu năm của nước ta giai đoạn 2018 - 2024, các dạng biểu đồ nào sau đây là thích hợp?",
+      "options": [
+        "Đường, cột.",
+        "Cột, tròn.",
+        "Tròn, miền.",
+        "Kết hợp, cột."
+      ],
+      "answer": 0,
+      "explanation": "Thay đổi quy mô qua 4 mốc năm: biểu đồ đường hoặc cột.",
+      "table": {
+        "title": "Diện tích một số cây công nghiệp lâu năm của nước ta (2018 – 2024)",
+        "unit": "Nghìn ha",
+        "headers": [
+          "Cây trồng \\ Năm",
+          "2018",
+          "2019",
+          "2020",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Điều",
+            "299,5",
+            "295,0",
+            "302,4",
+            "295,9"
+          ],
+          [
+            "Cao su",
+            "961,8",
+            "941,3",
+            "932,4",
+            "909,3"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2025"
+      }
+    },
+    {
+      "id": "geo_b12_mcq_34",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Theo bảng số liệu, để thể hiện sự thay đổi diện tích lúa và ngô của nước ta giai đoạn 2018 - 2024, các dạng biểu đồ nào sau đây là thích hợp?",
+      "options": [
+        "Đường, cột.",
+        "Cột, miền.",
+        "Tròn, miền.",
+        "Kết hợp, cột."
+      ],
+      "answer": 0,
+      "explanation": "Thay đổi diện tích lúa và ngô qua các năm: biểu đồ đường hoặc cột.",
+      "table": {
+        "title": "Diện tích gieo trồng lúa và ngô của nước ta (2018 – 2024)",
+        "unit": "Nghìn ha",
+        "headers": [
+          "Cây trồng \\ Năm",
+          "2018",
+          "2019",
+          "2020",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Lúa",
+            "7 570,9",
+            "7 469,9",
+            "7 278,9",
+            "7 127,1"
+          ],
+          [
+            "Ngô",
+            "1 032,9",
+            "986,7",
+            "942,5",
+            "871,5"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2025"
+      }
+    },
+    {
+      "id": "geo_b12_mcq_35",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Theo bảng số liệu, để thể hiện sự thay đổi diện tích các loại cây trồng phân theo nhóm cây của nước ta giai đoạn 2018 - 2024, các dạng biểu đồ nào sau đây là thích hợp?",
+      "options": [
+        "Tròn, miền.",
+        "Đường, cột.",
+        "Miền, cột.",
+        "Cột, kết hợp."
+      ],
+      "answer": 2,
+      "explanation": "Bảng có tổng số và thành phần qua nhiều năm: biểu đồ miền hoặc cột.",
+      "table": {
+        "title": "Diện tích các loại cây trồng phân theo nhóm cây (2018 – 2024)",
+        "unit": "Nghìn ha",
+        "headers": [
+          "Nhóm cây \\ Năm",
+          "2018",
+          "2019",
+          "2020",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Tổng số",
+            "14 768,5",
+            "14 703,0",
+            "14 487,4",
+            "14 462,4"
+          ],
+          [
+            "Cây hàng năm",
+            "11 271,7",
+            "11 156,8",
+            "10 871,1",
+            "10 658,7"
+          ],
+          [
+            "Cây lâu năm",
+            "3 496,8",
+            "3 546,2",
+            "3 616,3",
+            "3 803,7"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2025"
+      }
+    },
+    {
+      "id": "geo_b12_mcq_36",
+      "lesson": 12,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Theo bảng số liệu, để thể hiện sự thay đổi quy mô diện tích và sản lượng chè của nước ta giai đoạn 2015 - 2024, các dạng biểu đồ nào sau đây là thích hợp?",
+      "options": [
+        "Tròn, miền, kết hợp.",
+        "Đường, kết hợp, tròn.",
+        "Kết hợp, cột, đường.",
+        "Cột, kết hợp, miền."
+      ],
+      "answer": 2,
+      "explanation": "Hai đại lượng khác đơn vị qua nhiều năm: kết hợp, cột, đường.",
+      "table": {
+        "title": "Diện tích và sản lượng chè của nước ta (2015 – 2024)",
+        "unit": "Nghìn ha; nghìn tấn",
+        "headers": [
+          "Chỉ tiêu \\ Năm",
+          "2015",
+          "2017",
+          "2019",
+          "2020",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Diện tích (nghìn ha)",
+            "133,6",
+            "129,3",
+            "123,3",
+            "123,6",
+            "121,9"
+          ],
+          [
+            "Sản lượng (nghìn tấn)",
+            "967,8",
+            "975,1",
+            "1 017,6",
+            "1 065,0",
+            "1 154,1"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2025"
+      }
+    },
+    {
+      "id": "geo_b12_tf_01",
+      "lesson": 12,
+      "type": "tf",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Cho thông tin sau: Ngành trồng cây công nghiệp ở nước ta đang được phát triển theo chiều sâu, gắn với công nghiệp chế biến và tiêu thụ sản phẩm, nhiều sản phẩm có sức cạnh tranh cao trên thị trường trong nước và quốc tế. Năm 2024, diện tích gieo trồng cây công nghiệp chiếm 17,9% tổng diện tích gieo trồng các loại cây trồng. Việt Nam là quốc gia xuất khẩu cà phê, hồ tiêu và điều hàng đầu thế giới.",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Cây công nghiệp là nhóm cây trồng có đóng góp quan trọng vào giá trị xuất khẩu của ngành nông nghiệp.",
+          "answer": true,
+          "explanation": "Cây công nghiệp đóng góp lớn vào giá trị xuất khẩu nông sản."
+        },
+        {
+          "label": "b",
+          "text": "Sự phát triển bền vững của cây công nghiệp lâu năm đòi hỏi sự liên kết chặt chẽ giữa vùng nguyên liệu và nhà máy chế biến.",
+          "answer": true,
+          "explanation": "Cần liên kết chặt giữa vùng nguyên liệu và nhà máy chế biến."
+        },
+        {
+          "label": "c",
+          "text": "Nước ta phát triển cây công nghiệp chủ yếu dựa vào việc mở rộng tối đa diện tích canh tác sang các vùng đất mới.",
+          "answer": false,
+          "explanation": "Sai: Phát triển theo chiều sâu (năng suất, chất lượng), không mở rộng ồ ạt diện tích."
+        },
+        {
+          "label": "d",
+          "text": "Việc tham gia vào các chuỗi giá trị toàn cầu giúp nâng cao vị thế và giá trị của nông sản xuất khẩu Việt Nam.",
+          "answer": true,
+          "explanation": "Tham gia chuỗi giá trị toàn cầu giúp nâng cao vị thế nông sản Việt Nam."
+        }
+      ]
+    },
+    {
+      "id": "geo_b12_tf_02",
+      "lesson": 12,
+      "type": "tf",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Cho thông tin sau: Ngành chăn nuôi ngày càng có vai trò quan trọng. Năm 2024, giá trị sản xuất của ngành chiếm 30,6% tổng giá trị sản xuất ngành nông nghiệp. Chăn nuôi lợn và gia cầm hiện nay không chỉ gắn với vùng sản xuất lương thực mà còn dựa vào nguồn thức ăn công nghiệp với việc phát triển mô hình trang trại tập trung.",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Ngành chăn nuôi đang có sự chuyển dịch tăng dần về tỉ trọng trong cơ cấu giá trị sản xuất nông nghiệp.",
+          "answer": true,
+          "explanation": "Tỉ trọng ngành chăn nuôi đang tăng dần trong cơ cấu nông nghiệp."
+        },
+        {
+          "label": "b",
+          "text": "Chăn nuôi lợn và gia cầm tập trung nhiều ở các đồng bằng do gần nguồn thức ăn và thị trường tiêu thụ lớn.",
+          "answer": true,
+          "explanation": "Đồng bằng có nguồn thức ăn dồi dào và thị trường tiêu thụ lớn."
+        },
+        {
+          "label": "c",
+          "text": "Hiện nay, chăn nuôi gia súc lớn ở nước ta chỉ phát triển dựa vào các đồng cỏ tự nhiên ở vùng đồi núi.",
+          "answer": false,
+          "explanation": "Sai: Ngoài đồng cỏ còn dựa vào phụ phẩm nông nghiệp và thức ăn công nghiệp."
+        },
+        {
+          "label": "d",
+          "text": "Phát triển chăn nuôi theo hướng công nghiệp, an toàn sinh học là giải pháp tất yếu để hạn chế rủi ro từ dịch bệnh.",
+          "answer": true,
+          "explanation": "Chăn nuôi an toàn sinh học giúp hạn chế rủi ro dịch bệnh."
+        }
+      ]
+    },
+    {
+      "id": "geo_b12_tf_03",
+      "lesson": 12,
+      "type": "tf",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Cho thông tin sau: Ngành trồng cây công nghiệp ở nước ta đang được phát triển theo chiều sâu, gắn với công nghiệp chế biến và tiêu thụ sản phẩm, nhiều sản phẩm có sức cạnh tranh cao trên thị trường trong nước và quốc tế. Tổng diện tích gieo trồng cây công nghiệp nước ta năm 2024 là hơn 2588,9 nghìn ha.",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Diện tích cây công nghiệp của nước ta trong những năm gần đây có xu hướng tăng lên.",
+          "answer": true,
+          "explanation": "Diện tích cây công nghiệp những năm gần đây nhìn chung tăng lên."
+        },
+        {
+          "label": "b",
+          "text": "Cơ cấu cây công nghiệp của nước ta đa dạng chủ yếu do những thuận lợi về điều kiện dân cư và lao động.",
+          "answer": false,
+          "explanation": "Sai: Cơ cấu cây công nghiệp đa dạng chủ yếu nhờ điều kiện tự nhiên (khí hậu, đất đai đa dạng)."
+        },
+        {
+          "label": "c",
+          "text": "Thị trường xuất khẩu mở rộng đã thúc đẩy hoạt động sản xuất cây ăn quả theo hướng hàng hóa ở nước ta.",
+          "answer": true,
+          "explanation": "Thị trường xuất khẩu mở rộng thúc đẩy cây ăn quả hàng hóa."
+        },
+        {
+          "label": "d",
+          "text": "Để ổn định sản xuất cây công nghiệp, giải pháp chủ yếu là mở rộng thị trường tiêu thụ, thực hiện xen canh.",
+          "answer": true,
+          "explanation": "Mở rộng thị trường và xen canh hợp lí giúp ổn định sản xuất."
+        }
+      ]
+    },
+    {
+      "id": "geo_b12_tf_04",
+      "lesson": 12,
+      "type": "tf",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Căn cứ vào bảng số liệu \"Diện tích một số cây công nghiệp lâu năm ở nước ta\", hãy xác định các nhận xét sau đúng hay sai:",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Năm 2024 diện tích cây cao su lớn nhất.",
+          "answer": true,
+          "explanation": "Năm 2024 cao su đạt 909,3 nghìn ha, lớn nhất trong các cây nêu trên."
+        },
+        {
+          "label": "b",
+          "text": "Diện tích cây cà phê có tốc độ tăng nhanh hơn hồ tiêu.",
+          "answer": false,
+          "explanation": "Sai: Cà phê tăng 1,32 lần còn hồ tiêu tăng 2,14 lần → hồ tiêu tăng nhanh hơn."
+        },
+        {
+          "label": "c",
+          "text": "Tỉ lệ diện tích các cây công nghiệp đều tăng.",
+          "answer": false,
+          "explanation": "Sai: Diện tích chè giảm từ 129,9 xuống 121,9 nghìn ha."
+        },
+        {
+          "label": "d",
+          "text": "Diện tích cây công nghiệp lâu năm tăng là do mang lại giá trị kinh tế cao.",
+          "answer": true,
+          "explanation": "Mang lại giá trị kinh tế và kim ngạch xuất khẩu cao."
+        }
+      ],
+      "table": {
+        "title": "Diện tích một số cây công nghiệp lâu năm ở nước ta",
+        "unit": "Nghìn ha",
+        "headers": [
+          "Năm",
+          "Tổng cây CN lâu năm",
+          "Chè",
+          "Cà phê",
+          "Cao su",
+          "Hồ tiêu"
+        ],
+        "rows": [
+          [
+            "2010",
+            "2 010,5",
+            "129,9",
+            "554,8",
+            "748,7",
+            "51,3"
+          ],
+          [
+            "2024",
+            "2 168,8",
+            "121,9",
+            "731,9",
+            "909,3",
+            "109,8"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2025"
+      }
+    },
+    {
+      "id": "geo_b12_tf_05",
+      "lesson": 12,
+      "type": "tf",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Cho thông tin sau: Nước ta có 3/4 diện tích là đồi núi, chủ yếu là đồi núi thấp, một số vùng có các cao nguyên (Trung du và miền núi phía Bắc, Nam Trung Bộ). Khu vực này có đất feralit là chủ yếu, thuận lợi cho trồng cây công nghiệp, cây ăn quả; có các đồng cỏ lớn thích hợp để phát triển chăn nuôi gia súc lớn.",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Địa hình là một trong các thế mạnh tự nhiên để phát triển nông nghiệp nước ta.",
+          "answer": true,
+          "explanation": "Địa hình 3/4 đồi núi tạo thế mạnh phát triển cây lâu năm và chăn nuôi gia súc lớn."
+        },
+        {
+          "label": "b",
+          "text": "Địa hình đồi núi với đất feralit chiếm diện tích lớn thuận lợi cho phát triển các loại cây lâu năm.",
+          "answer": true,
+          "explanation": "Đất feralit diện tích lớn thích hợp cây công nghiệp, cây ăn quả."
+        },
+        {
+          "label": "c",
+          "text": "Chăn nuôi gia súc lớn tập trung chủ yếu ở vùng núi trên cơ sở các đồng cỏ rộng, phân bố chủ yếu ở các cao nguyên.",
+          "answer": true,
+          "explanation": "Chăn nuôi gia súc lớn tập trung ở vùng đồi núi và cao nguyên có đồng cỏ."
+        },
+        {
+          "label": "d",
+          "text": "Cao su là cây công nghiệp phát triển chủ yếu trên đất đá vôi và đất xám trên phù sa cổ ở nước ta.",
+          "answer": false,
+          "explanation": "Sai: Cao su phát triển chủ yếu trên đất bazan và đất xám trên phù sa cổ, không phải đất đá vôi."
+        }
+      ]
+    },
+    {
+      "id": "geo_b12_tf_06",
+      "lesson": 12,
+      "type": "tf",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Căn cứ vào bảng số liệu \"Diện tích lúa cả năm phân theo mùa vụ (2018 – 2024)\", hãy xác định các nhận xét sau đúng hay sai:",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Tổng diện tích lúa, diện tích lúa đông xuân tăng, lúa hè thu giảm.",
+          "answer": false,
+          "explanation": "Sai: Tổng diện tích lúa và diện tích lúa đông xuân đều giảm (2018 → 2024)."
+        },
+        {
+          "label": "b",
+          "text": "Diện tích lúa mùa giảm nhiều nhất và nhanh nhất trong các vụ lúa ở nước ta.",
+          "answer": false,
+          "explanation": "Sai: Về mức giảm tuyệt đối, lúa hè thu giảm 157,7 nghìn ha (lớn hơn lúa mùa giảm 137,4 nghìn ha)."
+        },
+        {
+          "label": "c",
+          "text": "Tỉ trọng diện tích lúa đông xuân luôn lớn nhất và tăng liên tục.",
+          "answer": false,
+          "explanation": "Sai: Tỉ trọng lúa đông xuân năm 2020 là 41,54% rồi giảm nhẹ còn 41,45% năm 2024 (không tăng liên tục)."
+        },
+        {
+          "label": "d",
+          "text": "Biểu đồ tròn là dạng biểu đồ thích hợp nhất để thể hiện quy mô và cơ cấu diện tích lúa cả năm phân theo mùa vụ của nước ta qua các năm.",
+          "answer": true,
+          "explanation": "Thể hiện quy mô và cơ cấu qua 3 mốc năm thích hợp dùng biểu đồ tròn (hoặc miền)."
+        }
+      ],
+      "table": {
+        "title": "Diện tích lúa cả năm phân theo mùa vụ (2018 – 2024)",
+        "unit": "Nghìn ha",
+        "headers": [
+          "Mùa vụ \\ Năm",
+          "2018",
+          "2020",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Tổng số",
+            "7 570,9",
+            "7 278,9",
+            "7 127,1"
+          ],
+          [
+            "Lúa đông xuân",
+            "3 102,8",
+            "3 024,0",
+            "2 954,1"
+          ],
+          [
+            "Lúa hè thu",
+            "2 784,8",
+            "2 669,1",
+            "2 627,1"
+          ],
+          [
+            "Lúa mùa",
+            "1 683,3",
+            "1 585,8",
+            "1 545,9"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2025"
+      }
+    },
+    {
+      "id": "geo_b12_tf_07",
+      "lesson": 12,
+      "type": "tf",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Căn cứ vào bảng số liệu \"Số lượng lợn và sản lượng thịt lợn của nước ta (2015 – 2024)\", hãy xác định các nhận xét sau đúng hay sai:",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Số lượng lợn của nước ta có sự biến động trong giai đoạn 2015 - 2024.",
+          "answer": true,
+          "explanation": "Số lượng lợn biến động mạnh (giảm sâu năm 2019 do dịch tả châu Phi rồi phục hồi)."
+        },
+        {
+          "label": "b",
+          "text": "Số lượng lợn năm 2024 so với năm 2015 giảm do tác động của thị trường, dịch bệnh.",
+          "answer": true,
+          "explanation": "Năm 2024 (26 519,4 nghìn con) vẫn thấp hơn 2015 (28 864 nghìn con) do dịch bệnh và tái cơ cấu."
+        },
+        {
+          "label": "c",
+          "text": "Sản lượng thịt lợn tăng do áp dụng khoa học kĩ thuật mới trong chăn nuôi.",
+          "answer": true,
+          "explanation": "Sản lượng thịt lợn tăng nhờ giống mới và kĩ thuật chăn nuôi công nghiệp."
+        },
+        {
+          "label": "d",
+          "text": "Biểu đồ kết hợp là dạng biểu đồ thích hợp nhất để thể hiện số lượng lợn và sản lượng thịt lợn của nước ta, giai đoạn 2015 - 2024.",
+          "answer": true,
+          "explanation": "Hai đại lượng khác đơn vị qua nhiều năm dùng biểu đồ kết hợp (cột và đường)."
+        }
+      ],
+      "table": {
+        "title": "Số lượng lợn và sản lượng thịt lợn của nước ta (2015 – 2024)",
+        "headers": [
+          "Chỉ tiêu \\ Năm",
+          "2015",
+          "2017",
+          "2019",
+          "2020",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Số lượng lợn (nghìn con)",
+            "28 864,0",
+            "29 110,7",
+            "20 208,3",
+            "22 028,1",
+            "26 519,4"
+          ],
+          [
+            "Sản lượng thịt lợn (nghìn tấn)",
+            "3 907,1",
+            "4 564,2",
+            "4 104,5",
+            "4 036,7",
+            "5 187,3"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2025"
+      }
+    },
+    {
+      "id": "geo_b12_tf_08",
+      "lesson": 12,
+      "type": "tf",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Căn cứ vào bảng số liệu \"Diện tích và sản lượng cà phê của nước ta (2015 – 2024)\", hãy xác định các nhận xét sau đúng hay sai:",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Diện tích và sản lượng cà phê của nước ta tăng liên tục từ năm 2015 đến 2024.",
+          "answer": true,
+          "explanation": "Cả diện tích (643,3 → 731,9) và sản lượng (1 473,4 → 2 015,2) đều tăng liên tục."
+        },
+        {
+          "label": "b",
+          "text": "Diện tích cà phê có tốc độ tăng trưởng nhanh hơn so với sản lượng trong giai đoạn trên.",
+          "answer": false,
+          "explanation": "Sai: Diện tích tăng 13,8% trong khi sản lượng tăng 36,8% → sản lượng tăng nhanh hơn."
+        },
+        {
+          "label": "c",
+          "text": "Diện tích cà phê tăng do việc phát triển các vùng chuyên canh, đáp ứng nhu cầu thị trường.",
+          "answer": true,
+          "explanation": "Phát triển vùng chuyên canh đáp ứng thị trường xuất khẩu."
+        },
+        {
+          "label": "d",
+          "text": "Biểu đồ kết hợp là dạng biểu đồ thích hợp nhất để thể hiện quy mô diện tích và sản lượng cà phê của nước ta, giai đoạn 2015 - 2024.",
+          "answer": true,
+          "explanation": "Biểu đồ kết hợp thể hiện rõ quy mô diện tích và sản lượng cà phê."
+        }
+      ],
+      "table": {
+        "title": "Diện tích và sản lượng cà phê của nước ta (2015 – 2024)",
+        "headers": [
+          "Chỉ tiêu \\ Năm",
+          "2015",
+          "2017",
+          "2019",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Diện tích (nghìn ha)",
+            "643,3",
+            "664,6",
+            "688,7",
+            "731,9"
+          ],
+          [
+            "Sản lượng (nghìn tấn)",
+            "1 473,4",
+            "1 575,3",
+            "1 684,0",
+            "2 015,2"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2025"
+      }
+    },
+    {
+      "id": "geo_b12_short_01",
+      "lesson": 12,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Năm 2024, số dân nước ta là 101,3 triệu người, sản lượng lúa là 43,46 triệu tấn. Hãy cho biết sản lượng lúa bình quân theo đầu người của nước ta năm 2024 là bao nhiêu kg/người (làm tròn kết quả đến hàng đơn vị).",
+      "answer": "429",
+      "accept": [
+        "429"
+      ],
+      "unit": "kg/người",
+      "explanation": "43,46 × 1000 / 101,3 ≈ 429 kg/người."
+    },
+    {
+      "id": "geo_b12_short_02",
+      "lesson": 12,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Căn cứ vào bảng số liệu trên, hãy cho biết sản lượng lương thực có hạt bình quân đầu người của nước ta từ năm 2015 đến năm 2024 giảm đi bao nhiêu kg/người (làm tròn kết quả đến một chữ số thập phân).",
+      "answer": "77.1",
+      "accept": [
+        "77,1",
+        "77.1"
+      ],
+      "unit": "kg/người",
+      "explanation": "2015: 50 379,5/91 713,3×1000 = 549,3 kg; 2024: 47 854,6/101 343,8×1000 = 472,2 kg → giảm 77,1 kg/người.",
+      "table": {
+        "title": "Số dân và sản lượng lương thực có hạt (2015 – 2024)",
+        "headers": [
+          "Năm",
+          "Tổng số dân (nghìn người)",
+          "Sản lượng lương thực (nghìn tấn)"
+        ],
+        "rows": [
+          [
+            "2015",
+            "91 713,3",
+            "50 379,5"
+          ],
+          [
+            "2017",
+            "93 671,6",
+            "47 852,2"
+          ],
+          [
+            "2019",
+            "96 484,0",
+            "48 230,9"
+          ],
+          [
+            "2020",
+            "97 582,7",
+            "47 325,5"
+          ],
+          [
+            "2024",
+            "101 343,8",
+            "47 854,6"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2024"
+      }
+    },
+    {
+      "id": "geo_b12_short_03",
+      "lesson": 12,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Số dân của nước ta năm 2024 là 101,3 triệu người, diện tích đất nông nghiệp là 27,98 triệu ha. Hãy cho biết bình quân diện tích đất nông nghiệp trên đầu người của nước ta năm 2024 là bao nhiêu ha/người (làm tròn kết quả đến hai chữ số thập phân).",
+      "answer": "0.28",
+      "accept": [
+        "0,28",
+        "0.28"
+      ],
+      "unit": "ha/người",
+      "explanation": "27,98 / 101,3 ≈ 0,28 ha/người."
+    },
+    {
+      "id": "geo_b12_short_04",
+      "lesson": 12,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Căn cứ vào bảng số liệu trên, hãy cho biết chênh lệch tốc độ tăng trưởng năm 2024 so với năm 2020 giữa số lượng lợn và số lượng gia cầm ở nước ta là bao nhiêu phần trăm (làm tròn kết quả đến một chữ số thập phân).",
+      "answer": "2.9",
+      "accept": [
+        "2,9",
+        "2.9"
+      ],
+      "unit": "%",
+      "explanation": "Lợn tăng: 26 519,4/23 202,8×100 = 114,3%; Gia cầm: 584,1/524,2×100 = 111,4% → chênh 2,9%.",
+      "table": {
+        "title": "Số lượng lợn và gia cầm của nước ta năm 2020 và 2024",
+        "headers": [
+          "Vật nuôi \\ Năm",
+          "2020",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Lợn (nghìn con)",
+            "23 202,8",
+            "26 519,4"
+          ],
+          [
+            "Gia cầm (triệu con)",
+            "524,2",
+            "584,1"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2024"
+      }
+    },
+    {
+      "id": "geo_b12_short_05",
+      "lesson": 12,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Căn cứ vào bảng số liệu trên, hãy cho biết năng suất lúa của nước ta năm 2024 so với năm 2020 tăng thêm bao nhiêu tạ/ha? (làm tròn kết quả đến hai chữ số thập phân).",
+      "answer": "2.21",
+      "accept": [
+        "2,21",
+        "2.21"
+      ],
+      "unit": "tạ/ha",
+      "explanation": "2020: 42 764,8/7 278,9×10 = 58,75 tạ/ha; 2024: 43 462,6/7 130,0×10 = 60,96 tạ/ha → tăng 2,21 tạ/ha.",
+      "table": {
+        "title": "Diện tích gieo trồng và sản lượng lúa cả năm (2020 & 2024)",
+        "headers": [
+          "Năm",
+          "Tổng diện tích (nghìn ha)",
+          "Tổng sản lượng (nghìn tấn)"
+        ],
+        "rows": [
+          [
+            "2020",
+            "7 278,9",
+            "42 764,8"
+          ],
+          [
+            "2024",
+            "7 130,0",
+            "43 462,6"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2024"
+      }
+    },
+    {
+      "id": "geo_b12_short_06",
+      "lesson": 12,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 12",
+      "prompt": "Căn cứ vào bảng số liệu trên, hãy cho biết tỷ trọng diện tích cây hàng năm trong tổng diện tích cây trồng của nước ta năm 2024 cao hơn tỷ trọng diện tích cây lâu năm bao nhiêu phần trăm? (làm tròn kết quả đến một chữ số thập phân).",
+      "answer": "47.4",
+      "accept": [
+        "47,4",
+        "47.4"
+      ],
+      "unit": "%",
+      "explanation": "(10 658,7 - 3 803,7) / 14 462,4 × 100% ≈ 47,4%.",
+      "table": {
+        "title": "Diện tích các loại cây trồng phân theo nhóm cây năm 2024",
+        "unit": "Nghìn ha",
+        "headers": [
+          "Loại cây",
+          "Tổng",
+          "Cây hàng năm",
+          "Cây lâu năm"
+        ],
+        "rows": [
+          [
+            "Diện tích",
+            "14 462,4",
+            "10 658,7",
+            "3 803,7"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2024"
+      }
+    },
+    {
+      "id": "geo_b13_mcq_01",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Ngành thủy sản nước ta hiện nay đang phát triển mạnh mẽ theo xu hướng nào sau đây?",
+      "options": [
+        "Đẩy mạnh hoạt động nuôi trồng.",
+        "Chỉ tập trung khai thác ven bờ.",
+        "Ngừng hoàn toàn việc đánh bắt cá.",
+        "Giảm bớt các sản phẩm xuất khẩu."
+      ],
+      "answer": 0,
+      "explanation": "Ngành thủy sản đẩy mạnh hoạt động nuôi trồng."
+    },
+    {
+      "id": "geo_b13_mcq_02",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Yếu tố giúp hoạt động khai thác hải sản của nước ta ngày càng đạt hiệu quả cao hơn là",
+      "options": [
+        "tàu thuyền, ngư cụ được hiện đại.",
+        "hải sản vùng ven bờ rất dồi dào.",
+        "biển Đông ít bão và tần suất giảm.",
+        "lao động đông và có trình độ cao."
+      ],
+      "answer": 0,
+      "explanation": "Tàu thuyền và ngư cụ hiện đại giúp khai thác hải sản đạt hiệu quả cao hơn."
+    },
+    {
+      "id": "geo_b13_mcq_03",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Để nâng cao giá trị lâm sản, ngành lâm nghiệp nước ta đang thực hiện việc gắn kết",
+      "options": [
+        "cơ sở chế biến với vùng nguyên liệu.",
+        "trồng rừng với các khu khai khoáng.",
+        "chăn nuôi với bảo vệ rừng đầu nguồn.",
+        "sản xuất lúa với vùng rừng ngập mặn."
+      ],
+      "answer": 0,
+      "explanation": "Gắn kết cơ sở chế biến với vùng nguyên liệu nâng cao giá trị lâm sản."
+    },
+    {
+      "id": "geo_b13_mcq_04",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Biện pháp quan trọng nhất để bảo vệ tài nguyên rừng ở nước ta hiện nay là",
+      "options": [
+        "hạn chế tình trạng du cư.",
+        "trồng rừng trên đất trống, đồi trọc.",
+        "triển khai Luật Lâm nghiệp.",
+        "giao quyền sử dụng, bảo vệ rừng."
+      ],
+      "answer": 2,
+      "explanation": "Triển khai Luật Lâm nghiệp là biện pháp quản lí bảo vệ rừng quan trọng nhất."
+    },
+    {
+      "id": "geo_b13_mcq_05",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Vùng nào sau đây có nghề nuôi tôm phát triển nhất nước ta?",
+      "options": [
+        "Nam Trung Bộ.",
+        "Đồng bằng sông Hồng.",
+        "Đồng bằng sông Cửu Long.",
+        "Bắc Trung Bộ."
+      ],
+      "answer": 2,
+      "explanation": "Đồng bằng sông Cửu Long có nghề nuôi tôm phát triển nhất nước ta."
+    },
+    {
+      "id": "geo_b13_mcq_06",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Nghề nuôi cá ba sa trong lồng bè phát triển mạnh trên các sông nào của nước ta?",
+      "options": [
+        "Sông Hồng, sông Thái Bình.",
+        "Sông Mã, sông Cả.",
+        "Sông Sài Gòn, sông Đồng Nai.",
+        "Sông Tiền, sông Hậu."
+      ],
+      "answer": 3,
+      "explanation": "Nuôi cá tra, cá ba sa phát triển mạnh trên sông Tiền, sông Hậu."
+    },
+    {
+      "id": "geo_b13_mcq_07",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Phát biểu nào sau đây không đúng với ngành thủy sản ở nước ta?",
+      "options": [
+        "Khai thác thủy sản nội địa chiếm tỉ trọng nhỏ.",
+        "Sản lượng khai thác luôn cao hơn nuôi trồng.",
+        "Sản lượng khai thác cá biển chiếm tỉ trọng lớn.",
+        "Khai thác hải sản xa bờ đang được đẩy mạnh."
+      ],
+      "answer": 1,
+      "explanation": "Hiện nay sản lượng nuôi trồng đã lớn hơn sản lượng khai thác."
+    },
+    {
+      "id": "geo_b13_mcq_08",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Hoạt động đánh bắt và nuôi trồng thủy sản ở nước ta gặp những khó khăn chủ yếu nào sau đây?",
+      "options": [
+        "Vùng biển rộng lớn, tài nguyên đa dạng.",
+        "Có nhiều ngư trường, bãi cá lớn.",
+        "Nhiều bão, áp thấp và ô nhiễm môi trường.",
+        "Nhiều vũng, vịnh, đầm phá ven bờ."
+      ],
+      "answer": 2,
+      "explanation": "Khó khăn chủ yếu là nhiều bão, áp thấp nhiệt đới và ô nhiễm môi trường."
+    },
+    {
+      "id": "geo_b13_mcq_09",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Vùng nào sau đây có sản lượng thủy sản nuôi trồng lớn nhất nước ta?",
+      "options": [
+        "Nam Trung Bộ.",
+        "Đông Nam Bộ.",
+        "Đồng bằng sông Hồng.",
+        "Đồng bằng sông Cửu Long."
+      ],
+      "answer": 3,
+      "explanation": "Đồng bằng sông Cửu Long có sản lượng nuôi trồng thủy sản lớn nhất."
+    },
+    {
+      "id": "geo_b13_mcq_10",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Khó khăn lớn nhất về tự nhiên đối với phát triển ngành thủy sản nước ta là",
+      "options": [
+        "bão.",
+        "lũ lụt.",
+        "hạn hán.",
+        "sạt lở bờ biển."
+      ],
+      "answer": 0,
+      "explanation": "Bão là khó khăn tự nhiên lớn nhất đối với ngành thủy sản."
+    },
+    {
+      "id": "geo_b13_mcq_11",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Vùng nào sau đây có nhiều điều kiện thuận lợi nhất để nuôi trồng thuỷ sản?",
+      "options": [
+        "Đồng bằng sông Cửu Long.",
+        "Bắc Trung Bộ.",
+        "Nam Trung Bộ.",
+        "Trung du miền núi phía Bắc."
+      ],
+      "answer": 0,
+      "explanation": "Đồng bằng sông Cửu Long có nhiều điều kiện tự nhiên thuận lợi nhất để nuôi trồng thủy sản."
+    },
+    {
+      "id": "geo_b13_mcq_12",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Thế mạnh vượt trội để phát triển mạnh ngành thủy sản ở Đồng băng sông Cửu Long so với các vùng khác là",
+      "options": [
+        "khai thác thủy sản.",
+        "chế biến thủy sản.",
+        "nuôi trồng thủy sản.",
+        "bảo quản thủy sản."
+      ],
+      "answer": 2,
+      "explanation": "Thế mạnh vượt trội của ĐBSCL là nuôi trồng thủy sản."
+    },
+    {
+      "id": "geo_b13_mcq_13",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Vai trò quan trọng về mặt môi trường của tài nguyên rừng ở nước ta là",
+      "options": [
+        "bảo tồn các nguồn gen sinh vật.",
+        "cung cấp gỗ cho ngành chế biến.",
+        "tạo nguồn hàng cho xuất khẩu gỗ.",
+        "giải quyết việc làm cho người dân."
+      ],
+      "answer": 0,
+      "explanation": "Vai trò môi trường của rừng là bảo tồn các nguồn gen sinh vật, điều hòa nước và khí hậu."
+    },
+    {
+      "id": "geo_b13_mcq_14",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Các hoạt động chính của ngành lâm nghiệp nước ta hiện nay bao gồm",
+      "options": [
+        "khai thác, chế biến và trồng rừng.",
+        "nuôi tôm và đánh bắt cá xa bờ.",
+        "trồng cây lúa và các loại rau màu.",
+        "chăn nuôi gia súc lớn và gia cầm."
+      ],
+      "answer": 0,
+      "explanation": "Các hoạt động chính của lâm nghiệp gồm trồng rừng, khai thác và chế biến lâm sản."
+    },
+    {
+      "id": "geo_b13_mcq_15",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Điều kiện tự nhiên đóng vai trò thuận lợi cho việc trồng và phát triển rừng ở nước ta là",
+      "options": [
+        "khí hậu nhiệt đới ẩm gió mùa.",
+        "có nhiều bãi triều và cửa sông.",
+        "mạng lưới sông ngòi rất dày đặc.",
+        "địa hình đồng bằng chiếm ưu thế."
+      ],
+      "answer": 0,
+      "explanation": "Khí hậu nhiệt đới ẩm gió mùa thuận lợi cho rừng sinh trưởng phát triển."
+    },
+    {
+      "id": "geo_b13_mcq_16",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Ngư trường nằm ngoài khơi xa của vùng biển nước ta là",
+      "options": [
+        "Hoàng Sa, Trường Sa.",
+        "Cà Mau - Kiên Giang (nay là tỉnh An Giang).",
+        "Ninh Thuận (nay là Khánh Hòa) - Bình Thuận (nay là Lâm Đồng) - Bà Rịa - Vũng Tàu (nay là TP. Hồ Chí Minh).",
+        "Hải Phòng - Quảng Ninh."
+      ],
+      "answer": 0,
+      "explanation": "Ngư trường Hoàng Sa, Trường Sa nằm ở ngoài khơi xa."
+    },
+    {
+      "id": "geo_b13_mcq_17",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Tỉnh nào có sản lượng khai thác thủy sản lớn nhất trong các tỉnh sau đây?",
+      "options": [
+        "An Giang.",
+        "Nghệ An.",
+        "Quảng Trị.",
+        "Thanh Hóa."
+      ],
+      "answer": 0,
+      "explanation": "Tỉnh An Giang mới (sau sáp nhập Kiên Giang) dẫn đầu về khai thác thủy sản."
+    },
+    {
+      "id": "geo_b13_mcq_18",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Nước ta có mấy ngư trường trọng điểm?",
+      "options": [
+        "4.",
+        "5.",
+        "6.",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "Nước ta có 4 ngư trường trọng điểm."
+    },
+    {
+      "id": "geo_b13_mcq_19",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Phát biểu nào sau đây đúng về tài nguyên rừng của nước ta hiện nay?",
+      "options": [
+        "Trong rừng có nhiều gỗ và lâm sản quý.",
+        "Diện tích rừng giàu được phục hồi nhanh.",
+        "Tỉ lệ che phủ rừng giảm sút nhanh chóng.",
+        "Tài nguyên rừng phân bố đều khắp các vùng."
+      ],
+      "answer": 0,
+      "explanation": "Trong rừng nước ta có nhiều loài gỗ và lâm sản quý."
+    },
+    {
+      "id": "geo_b13_mcq_20",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Hoạt động nuôi trồng thủy sản của nước ta hiện nay",
+      "options": [
+        "chịu sự chi phối của nhân tố thị trường.",
+        "chưa đa dạng về đối tượng nuôi trồng.",
+        "sản lượng nuôi trồng ngày càng giảm.",
+        "các vùng nước ngọt chủ yếu nuôi tôm."
+      ],
+      "answer": 0,
+      "explanation": "Hoạt động nuôi trồng thủy sản chịu sự chi phối mạnh mẽ của nhân tố thị trường."
+    },
+    {
+      "id": "geo_b13_mcq_21",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Khai thác thủy sản ở nước ta hiện nay",
+      "options": [
+        "chưa cải tiến về phương tiện.",
+        "chỉ tập trung ở các sông lớn.",
+        "đang đẩy mạnh đánh bắt xa bờ.",
+        "sản lượng lớn hơn nuôi trồng."
+      ],
+      "answer": 2,
+      "explanation": "Khai thác thủy sản đang đẩy mạnh đánh bắt xa bờ."
+    },
+    {
+      "id": "geo_b13_mcq_22",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Nuôi trồng thủy sản ở nước ta hiện nay",
+      "options": [
+        "tập trung ở các hồ thủy điện.",
+        "đa dạng về đối tượng nuôi.",
+        "hoàn toàn nuôi công nghiệp.",
+        "sản lượng có xu hướng giảm."
+      ],
+      "answer": 1,
+      "explanation": "Nuôi trồng thủy sản ngày càng đa dạng về đối tượng nuôi."
+    },
+    {
+      "id": "geo_b13_mcq_23",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Việc ứng dụng các tiến bộ khoa học và công nghệ vào ngành lâm nghiệp ở nước ta nhằm",
+      "options": [
+        "nâng cao năng suất và chất lượng.",
+        "giảm diện tích các loại rừng giàu.",
+        "tập trung khai thác mọi loại gỗ.",
+        "thu hẹp quy mô các vườn quốc gia."
+      ],
+      "answer": 0,
+      "explanation": "Ứng dụng KH&CN vào lâm nghiệp nhằm nâng cao năng suất và chất lượng."
+    },
+    {
+      "id": "geo_b13_mcq_24",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Vùng biển nước ta có nguồn lợi hải sản phong phú và đa dạng chủ yếu là do có",
+      "options": [
+        "sự giao thoa của các dòng hải lưu.",
+        "nhiều đảo và quần đảo ở ven bờ.",
+        "thềm lục địa rất hẹp và rất sâu.",
+        "hệ thống rừng ngập mặn rộng lớn."
+      ],
+      "answer": 0,
+      "explanation": "Sự giao thoa các dòng hải lưu làm nguồn lợi hải sản phong phú, đa dạng."
+    },
+    {
+      "id": "geo_b13_mcq_25",
+      "lesson": 13,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Hoạt động nuôi trồng thủy sản nước ngọt ở nước ta phát triển thuận lợi dựa trên",
+      "options": [
+        "hệ thống sông ngòi, ao hồ.",
+        "các bãi triều và đầm phá.",
+        "các đảo và quần đảo xa bờ.",
+        "vũng vịnh nước sâu và kín gió."
+      ],
+      "answer": 0,
+      "explanation": "Nuôi trồng nước ngọt dựa trên hệ thống sông ngòi, ao hồ rộng lớn."
+    },
+    {
+      "id": "geo_b13_tf_01",
+      "lesson": 13,
+      "type": "tf",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Cho thông tin sau: Nuôi trồng thuỷ sản ngày càng phát triển và có sản lượng luôn cao hơn sản lượng khai thác. Các hình thức nuôi trồng được cải tiến như nuôi trong trang trại công nghệ cao, nuôi hữu cơ,... đáp ứng yêu cầu an toàn thực phẩm. Nhiều sản phẩm nuôi trồng đã đáp ứng tiêu chuẩn quốc tế và xuất khẩu đến các thị trường lớn.",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Cơ cấu sản lượng thủy sản nước ta đang chuyển dịch theo hướng tăng mạnh tỉ trọng của ngành nuôi trồng.",
+          "answer": true,
+          "explanation": "Cơ cấu thủy sản chuyển dịch theo hướng tăng mạnh tỉ trọng nuôi trồng."
+        },
+        {
+          "label": "b",
+          "text": "Nuôi trồng thủy sản công nghệ cao giúp kiểm soát tốt dịch bệnh và nâng cao năng suất trên một đơn vị diện tích.",
+          "answer": true,
+          "explanation": "Nuôi công nghệ cao giúp kiểm soát dịch bệnh và tăng năng suất."
+        },
+        {
+          "label": "c",
+          "text": "Ngành nuôi trồng thủy sản ở nước ta hiện nay phát triển chủ yếu nhằm mục đích tự cấp tự túc tại chỗ.",
+          "answer": false,
+          "explanation": "Sai: Nuôi trồng phục vụ mạnh mẽ cho xuất khẩu, không phải tự cấp tự túc."
+        },
+        {
+          "label": "d",
+          "text": "Áp dụng các tiêu chuẩn quốc tế (như VietGAP, GlobalGAP) là hướng đi tất yếu để nâng cao sức cạnh tranh của thủy sản Việt Nam.",
+          "answer": true,
+          "explanation": "Áp dụng VietGAP, GlobalGAP nâng cao sức cạnh tranh thủy sản."
+        }
+      ]
+    },
+    {
+      "id": "geo_b13_tf_02",
+      "lesson": 13,
+      "type": "tf",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Cho thông tin sau: Trong những năm gần đây, hoạt động nuôi trồng thuỷ sản phát triển với tốc độ nhanh và có sản lượng luôn cao hơn sản lượng khai thác. Nuôi trồng thuỷ sản được phát triển theo hình thức trang trại công nghệ cao, nuôi hữu cơ,... đa dạng hoá đối tượng nuôi trồng.",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Ngành nuôi trồng thủy sản nước ta có đối tượng nuôi đa dạng, phong phú.",
+          "answer": true,
+          "explanation": "Đối tượng nuôi trồng đa dạng (tôm, cá tra, nhuyễn thể, cá biển...)."
+        },
+        {
+          "label": "b",
+          "text": "Hoạt động nuôi trồng ngày càng có vai trò quan trọng trong cơ cấu ngành thủy sản do thị trường xuất khẩu mở rộng, sản xuất thâm canh, hạ tầng hiện đại.",
+          "answer": true,
+          "explanation": "Thị trường xuất khẩu mở rộng và hạ tầng thâm canh thúc đẩy nuôi trồng."
+        },
+        {
+          "label": "c",
+          "text": "Việc đa dạng hóa đối tượng thủy sản nuôi trồng nhằm mục đích đáp ứng tốt cho thị trường tiêu thụ cả trong và ngoài nước.",
+          "answer": true,
+          "explanation": "Đa dạng hóa đối tượng đáp ứng tốt nhu cầu trong và ngoài nước."
+        },
+        {
+          "label": "d",
+          "text": "Nghề nuôi cá nước ngọt phát triển chậm và chưa tạo ra nhiều sản phẩm hàng hóa do cơ sở vật chất kĩ thuật hạn chế, thị trường biến động.",
+          "answer": false,
+          "explanation": "Sai: Nghề nuôi cá nước ngọt (nhất là cá tra ĐBSCL) phát triển rất mạnh và xuất khẩu lớn."
+        }
+      ]
+    },
+    {
+      "id": "geo_b13_tf_03",
+      "lesson": 13,
+      "type": "tf",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Cho thông tin sau: Rừng phòng hộ là rừng được sử dụng chủ yếu để bảo vệ nguồn nước, bảo vệ đất, chống xói mòn, sạt lở, lũ quét, lũ ống, chống sa mạc hóa, hạn chế thiên tai, điều hòa khí hậu, góp phần bảo vệ môi trường, quốc phòng, an ninh, kết hợp du lịch sinh thái, nghỉ dưỡng, giải trí; cung ứng dịch vụ môi trường.",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Rừng phòng hộ có vai trò quan trọng đối với tự nhiên, kinh tế - xã hội nước ta.",
+          "answer": true,
+          "explanation": "Rừng phòng hộ bảo vệ nguồn nước, đất và hạn chế thiên tai."
+        },
+        {
+          "label": "b",
+          "text": "Rừng phòng hộ của nước ta được trồng ở vùng thượng nguồn sông, suối, ven biển.",
+          "answer": true,
+          "explanation": "Trồng ở thượng nguồn sông suối (đầu nguồn) và ven biển."
+        },
+        {
+          "label": "c",
+          "text": "Việc phát triển rừng đầu nguồn ở các vùng đồi núi giúp hạn chế thiên tai, bảo vệ môi trường sinh thái.",
+          "answer": true,
+          "explanation": "Rừng đầu nguồn hạn chế lũ quét, sạt lở và bảo vệ sinh thái."
+        },
+        {
+          "label": "d",
+          "text": "Để tăng diện tích rừng phòng hộ, cần khai thác hợp lí rừng, giao đất giao rừng cho người dân.",
+          "answer": true,
+          "explanation": "Giao đất giao rừng, bảo vệ và khai thác hợp lí giúp phát triển rừng bền vững."
+        }
+      ]
+    },
+    {
+      "id": "geo_b13_tf_04",
+      "lesson": 13,
+      "type": "tf",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Cho thông tin sau: Sản lượng khai thác gỗ rừng trồng tăng, khai thác rừng tự nhiên được quản lí chặt chẽ theo hướng bền vững. Năm 2024, sản lượng gỗ khai thác của nước ta đạt 23968,3 nghìn m3 .Các sản phẩm chế biến gỗ quan trọng nhất là gỗ tròn, gỗ xẻ, ván sàn, đồ gỗ, gỗ lạng, gỗ giấy và gỗ dán.",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Hoạt động khai thác lâm sản của nước ta diễn ra chủ yếu ở vùng núi.",
+          "answer": true,
+          "explanation": "Khai thác lâm sản diễn ra chủ yếu ở vùng đồi núi."
+        },
+        {
+          "label": "b",
+          "text": "Sản phẩm của ngành khai thác lâm sản nước ta rất phong phú, trong đó chủ yếu là gỗ.",
+          "answer": true,
+          "explanation": "Gỗ là sản phẩm chủ yếu của ngành khai thác lâm sản."
+        },
+        {
+          "label": "c",
+          "text": "Năng suất của ngành chế biến lâm sản ngày càng tăng do việc trồng rừng được chú trọng.",
+          "answer": true,
+          "explanation": "Trồng rừng nguyên liệu giúp tăng sản lượng gỗ rừng trồng."
+        },
+        {
+          "label": "d",
+          "text": "Các xí nghiệp chế biến gỗ của nước ta tập trung nhiều ở Nam Trung Bộ và Bắc Trung Bộ do có nguồn vốn đầu tư lớn nhất cả nước.",
+          "answer": false,
+          "explanation": "Sai: Chế biến gỗ còn tập trung nhiều ở Đông Nam Bộ, ĐBSH (gần thị trường và cảng xuất khẩu), không phải vùng núi có vốn lớn nhất."
+        }
+      ]
+    },
+    {
+      "id": "geo_b13_short_01",
+      "lesson": 13,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Căn cứ vào bảng số liệu trên, hãy cho biết sản lượng thủy sản khai thác nội địa của nước ta năm 2024 bằng bao nhiêu phần trăm của sản lượng thủy sản khai thác biển? (làm tròn kết quả đến một chữ số thập phân).",
+      "answer": "5.3",
+      "accept": [
+        "5,3",
+        "5.3"
+      ],
+      "unit": "%",
+      "explanation": "5,01 / 94,99 × 100% ≈ 5,3%.",
+      "table": {
+        "title": "Sản lượng thủy sản khai thác và cơ cấu năm 2024",
+        "headers": [
+          "Chỉ tiêu (2024)",
+          "Tổng (nghìn tấn)",
+          "Tỷ trọng khai thác biển (%)",
+          "Tỷ trọng khai thác nội địa (%)"
+        ],
+        "rows": [
+          [
+            "Giá trị",
+            "3 863,9",
+            "94,99",
+            "5,01"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2024"
+      }
+    },
+    {
+      "id": "geo_b13_short_02",
+      "lesson": 13,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Căn cứ vào bảng số liệu trên, hãy cho biết tốc độ tăng trưởng sản lượng thủy sản khai thác biển năm 2024 so với năm 2010 (coi năm 2010 = 100%) cao hơn bao nhiêu phần trăm so với tốc độ tăng trưởng sản lượng thủy sản khai thác nội địa (làm tròn kết quả đến một chữ số thập phân).",
+      "answer": "63.4",
+      "accept": [
+        "63,4",
+        "63.4"
+      ],
+      "unit": "%",
+      "explanation": "Khai thác biển: 3 642,9/2 220,0×100 = 164,1%; Nội địa: 195,8/194,4×100 = 100,7% → cao hơn 63,4%.",
+      "table": {
+        "title": "Sản lượng thủy sản khai thác ở nước ta (2010 – 2024)",
+        "unit": "Nghìn tấn",
+        "headers": [
+          "Hoạt động \\ Năm",
+          "2010",
+          "2013",
+          "2016",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Khai thác biển",
+            "2 220,0",
+            "2 607,0",
+            "3 035,9",
+            "3 642,9"
+          ],
+          [
+            "Khai thác nội địa",
+            "194,4",
+            "196,8",
+            "190,2",
+            "195,8"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2024"
+      }
+    },
+    {
+      "id": "geo_b13_short_03",
+      "lesson": 13,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Sản lượng thuỷ sản nước ta năm 2024 là 9,66 triệu tấn. Trong đó tỉ trọng sản lượng nuôi trồng chiếm 60,2%. Hãy cho biết sản lượng thuỷ sản khai thác năm 2024 của nước ta là bao nhiêu triệu tấn? (làm tròn kết quả đến một chữ số thập phân).",
+      "answer": "3.8",
+      "accept": [
+        "3,8",
+        "3.8"
+      ],
+      "unit": "triệu tấn",
+      "explanation": "9,66 × (100 - 60,2)% ≈ 3,84 ≈ 3,8 triệu tấn."
+    },
+    {
+      "id": "geo_b13_short_04",
+      "lesson": 13,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Căn cứ vào bảng số liệu trên, hãy cho biết sản lượng thủy sản nuôi trồng của nước ta năm 2024 gấp bao nhiêu lần năm 2015 (làm tròn kết quả đến một chữ số thập phân).",
+      "answer": "1.6",
+      "accept": [
+        "1,6",
+        "1.6"
+      ],
+      "unit": "lần",
+      "explanation": "2024 tổng = 5 817,6; 2015 tổng = 3 550,7 → 5 817,6 / 3 550,7 ≈ 1,6 lần.",
+      "table": {
+        "title": "Sản lượng thủy sản nuôi trồng của nước ta (2015 & 2024)",
+        "unit": "Nghìn tấn",
+        "headers": [
+          "Năm",
+          "Cá nuôi",
+          "Tôm nuôi",
+          "Thủy sản khác"
+        ],
+        "rows": [
+          [
+            "2015",
+            "2 552,2",
+            "635,6",
+            "362,9"
+          ],
+          [
+            "2024",
+            "3 845,3",
+            "1 301,8",
+            "670,5"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2024"
+      }
+    },
+    {
+      "id": "geo_b13_short_05",
+      "lesson": 13,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Căn cứ vào bảng số liệu trên, hãy cho biết sản lượng thủy sản khai thác biển của nước ta năm 2024 so với năm 2020 giảm bao nhiêu nghìn tấn? (làm tròn kết quả đến một chữ số thập phân).",
+      "answer": "29.8",
+      "accept": [
+        "29,8",
+        "29.8"
+      ],
+      "unit": "nghìn tấn",
+      "explanation": "2020: 3 896,5×94,96% = 3 700,1; 2024: 3 863,9×94,99% = 3 670,3 → giảm 29,8 nghìn tấn.",
+      "table": {
+        "title": "Tổng sản lượng thủy sản khai thác và tỷ trọng khai thác biển (2020 & 2024)",
+        "headers": [
+          "Chỉ tiêu \\ Năm",
+          "2020",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Tổng (nghìn tấn)",
+            "3 896,5",
+            "3 863,9"
+          ],
+          [
+            "Tỷ trọng khai thác biển (%)",
+            "94,96",
+            "94,99"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2024"
+      }
+    },
+    {
+      "id": "geo_b13_short_06",
+      "lesson": 13,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Sản lượng thủy sản khai thác biển của nước ta năm 2010 và năm 2024 lần lượt là 2220,0 nghìn tấn và 3642,9 nghìn tấn. Hãy cho biết sản lượng thủy sản khai thác biển của nước ta năm 2024 so với năm 2010 tăng thêm bao nhiêu phần trăm (làm tròn kết quả đến một chữ số thập phân).",
+      "answer": "64.1",
+      "accept": [
+        "64,1",
+        "64.1"
+      ],
+      "unit": "%",
+      "explanation": "(3 642,9 / 2 220,0 × 100) - 100 ≈ 64,1%."
+    },
+    {
+      "id": "geo_b13_short_07",
+      "lesson": 13,
+      "type": "short",
+      "sourceTag": "Đề cương Bài 13",
+      "prompt": "Căn cứ vào bảng số liệu trên, hãy cho biết tỉ trọng sản lượng thủy sản khai thác nội địa năm 2024 giảm đi bao nhiêu phần trăm so với năm 2010 (làm tròn kết quả đến hai chữ số thập phân).",
+      "answer": "2.95",
+      "accept": [
+        "2,95",
+        "2.95"
+      ],
+      "unit": "%",
+      "explanation": "2010: 194,4/(2 220,0+194,4)×100 = 8,05%; 2024: 195,8/(3 642,9+195,8)×100 = 5,10% → giảm 2,95%.",
+      "table": {
+        "title": "Sản lượng thủy sản khai thác ở nước ta (2010 – 2024)",
+        "unit": "Nghìn tấn",
+        "headers": [
+          "Hoạt động \\ Năm",
+          "2010",
+          "2013",
+          "2016",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Khai thác biển",
+            "2 220,0",
+            "2 607,0",
+            "3 035,9",
+            "3 642,9"
+          ],
+          [
+            "Khai thác nội địa",
+            "194,4",
+            "196,8",
+            "190,2",
+            "195,8"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2024"
+      }
+    },
+    {
+      "id": "geo_b14_mcq_01",
+      "lesson": 14,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Các khu nông nghiệp công nghệ cao thường được phân bố ở những nơi có thuận lợi về",
+      "options": [
+        "hạ tầng và công nghệ.",
+        "địa hình rất bằng phẳng.",
+        "nguồn tài nguyên lớn.",
+        "vị trí giáp biển Đông."
+      ],
+      "answer": 0,
+      "explanation": "Khu nông nghiệp công nghệ cao phân bố nơi có hạ tầng và công nghệ thuận lợi."
+    },
+    {
+      "id": "geo_b14_mcq_02",
+      "lesson": 14,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Việc phát triển các mô hình vùng chuyên canh nông nghiệp hữu cơ ở nước ta nhằm hướng tới",
+      "options": [
+        "sự phát triển bền vững.",
+        "bảo vệ rừng đầu nguồn.",
+        "tăng nhanh sản lượng.",
+        "sản xuất tự cung tự cấp."
+      ],
+      "answer": 0,
+      "explanation": "Vùng chuyên canh nông nghiệp hữu cơ hướng tới phát triển bền vững."
+    },
+    {
+      "id": "geo_b14_mcq_03",
+      "lesson": 14,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Hình thức tổ chức sản xuất nông nghiệp nào sau đây được thực hiện dựa trên sở hữu tư liệu độc lập?",
+      "options": [
+        "Hình thức trang trại.",
+        "Hợp tác xã nông nghiệp.",
+        "Nông trường quốc doanh.",
+        "Doanh nghiệp nhà nước."
+      ],
+      "answer": 0,
+      "explanation": "Hình thức trang trại dựa trên sở hữu tư liệu sản xuất độc lập."
+    },
+    {
+      "id": "geo_b14_mcq_04",
+      "lesson": 14,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Hình thức sản xuất chủ yếu nào sau đây đưa nông nghiệp nước ta lên nền sản xuất hàng hóa?",
+      "options": [
+        "Hợp tác xã.",
+        "Nông trường.",
+        "Hộ gia đình.",
+        "Trang trại."
+      ],
+      "answer": 3,
+      "explanation": "Kinh tế trang trại đưa nông nghiệp lên sản xuất hàng hóa."
+    },
+    {
+      "id": "geo_b14_mcq_05",
+      "lesson": 14,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Vùng có số lượng trang trại nhiều nhất của nước ta hiện nay là",
+      "options": [
+        "Đồng bằng sông Hồng.",
+        "Bắc Trung Bộ.",
+        "Đông Nam Bộ.",
+        "Đồng bằng sông Cửu Long."
+      ],
+      "answer": 3,
+      "explanation": "Đồng bằng sông Cửu Long có số lượng trang trại nhiều nhất nước ta."
+    },
+    {
+      "id": "geo_b14_mcq_06",
+      "lesson": 14,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Loại hình trang trại nào sau đây chiếm tỉ trọng cao nhất ở nước ta?",
+      "options": [
+        "Trồng cây lâu năm.",
+        "Chăn nuôi.",
+        "Trồng cây hằng năm.",
+        "Nuôi trồng thủy sản."
+      ],
+      "answer": 1,
+      "explanation": "Trang trại chăn nuôi (cùng nuôi trồng thủy sản) chiếm tỉ trọng cao."
+    },
+    {
+      "id": "geo_b14_mcq_07",
+      "lesson": 14,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Vùng nông nghiệp ứng dụng công nghệ cao được hiểu tương đương với",
+      "options": [
+        "vùng chuyên canh.",
+        "vùng luân canh.",
+        "vùng quảng canh.",
+        "vùng xen canh."
+      ],
+      "answer": 0,
+      "explanation": "Vùng nông nghiệp ứng dụng công nghệ cao gắn tương đương với vùng chuyên canh."
+    },
+    {
+      "id": "geo_b14_mcq_08",
+      "lesson": 14,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Vùng nông nghiệp ứng dụng công nghệ cao được yêu cầu phải có đặc điểm nào sau đây?",
+      "options": [
+        "Nằm rải rác.",
+        "Liền vùng, liền thửa.",
+        "Tối thiểu trên 1000 ha.",
+        "Nhiều loại nông sản."
+      ],
+      "answer": 1,
+      "explanation": "Vùng nông nghiệp ứng dụng công nghệ cao yêu cầu liền vùng, liền thửa."
+    },
+    {
+      "id": "geo_b14_mcq_09",
+      "lesson": 14,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Giới hạn về địa giới hành chính của một vùng nông nghiệp ứng dụng công nghệ cao thường như thế nào?",
+      "options": [
+        "Trong một tỉnh.",
+        "Trong một xã.",
+        "Trong nhiều tỉnh.",
+        "Trong nhiều xã."
+      ],
+      "answer": 0,
+      "explanation": "Thường nằm trong địa giới hành chính một tỉnh."
+    },
+    {
+      "id": "geo_b14_mcq_10",
+      "lesson": 14,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Trong cơ cấu tổ chức lãnh thổ nông nghiệp nước ta, khu nông nghiệp công nghệ cao giữ vai trò",
+      "options": [
+        "là hạt nhân phát triển.",
+        "thay thế vùng chuyên canh.",
+        "chỉ dành cho ngành dịch vụ.",
+        "hạn chế dùng lao động."
+      ],
+      "answer": 0,
+      "explanation": "Khu nông nghiệp công nghệ cao giữ vai trò là hạt nhân phát triển."
+    },
+    {
+      "id": "geo_b14_mcq_11",
+      "lesson": 14,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Vùng chuyên canh là vùng tập trung phát triển một hoặc vài loại sản phẩm phù hợp với",
+      "options": [
+        "điều kiện sinh thái nông nghiệp.",
+        "diện tích đất trồng.",
+        "mật độ dân cư rất thấp.",
+        "tiến trình đô thị hóa."
+      ],
+      "answer": 0,
+      "explanation": "Vùng chuyên canh phát triển sản phẩm phù hợp với điều kiện sinh thái nông nghiệp."
+    },
+    {
+      "id": "geo_b14_mcq_12",
+      "lesson": 14,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Một trong những mục tiêu chính của việc hình thành các vùng chuyên canh ở nước ta là",
+      "options": [
+        "tạo khối lượng hàng lớn.",
+        "giảm sử dụng lao động.",
+        "tăng cường vốn trong nước.",
+        "phục vụ người dân tại chỗ."
+      ],
+      "answer": 0,
+      "explanation": "Mục tiêu chính là tạo khối lượng hàng hóa lớn đáp ứng thị trường."
+    },
+    {
+      "id": "geo_b14_mcq_13",
+      "lesson": 14,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Khu nông nghiệp công nghệ cao là khu vực",
+      "options": [
+        "nhân giống cây trồng, vật nuôi bằng phương pháp truyền thống.",
+        "trồng trọt và chăn nuôi thông thường với quy mô lớn hoặc rất lớn.",
+        "ứng dụng thành tựu nghiên cứu và phát triển công nghệ cao vào lĩnh vực nông nghiệp.",
+        "thực hiện việc biến nông sản tập trung ứng dụng công nghệ hiện đại."
+      ],
+      "answer": 2,
+      "explanation": "Khu nông nghiệp CNC ứng dụng thành tựu nghiên cứu và phát triển công nghệ cao."
+    },
+    {
+      "id": "geo_b14_mcq_14",
+      "lesson": 14,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Hình thức kinh tế trang trại ở nước ta hiện nay gắn liền với",
+      "options": [
+        "nền kinh tế hàng hóa.",
+        "nền kinh tế bao cấp.",
+        "lối sản xuất tự cấp.",
+        "việc di dân tự phát."
+      ],
+      "answer": 0,
+      "explanation": "Kinh tế trang trại gắn liền với nền kinh tế hàng hóa."
+    },
+    {
+      "id": "geo_b14_mcq_15",
+      "lesson": 14,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Đặc điểm cơ bản của hình thức sản xuất trang trại ở nước ta hiện nay là",
+      "options": [
+        "quy mô sản xuất lớn.",
+        "chỉ sử dụng vốn vay.",
+        "không cần có chủ trại.",
+        "lao động thủ công."
+      ],
+      "answer": 0,
+      "explanation": "Trang trại có quy mô sản xuất hàng hóa lớn."
+    },
+    {
+      "id": "geo_b14_mcq_16",
+      "lesson": 14,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Việc hình thành các vùng chuyên canh cây công nghiệp ở nước ta thường được gắn kết với",
+      "options": [
+        "công nghiệp chế biến.",
+        "vùng đô thị hóa lớn.",
+        "khu vực khai khoáng.",
+        "vùng trồng lúa thâm."
+      ],
+      "answer": 0,
+      "explanation": "Vùng chuyên canh cây công nghiệp gắn kết chặt chẽ với công nghiệp chế biến."
+    },
+    {
+      "id": "geo_b14_mcq_17",
+      "lesson": 14,
+      "type": "mcq",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Khu nông nghiệp công nghệ cao là nơi tập trung thực hiện các hoạt động chủ yếu về",
+      "options": [
+        "nghiên cứu ứng dụng.",
+        "mua bán hải sản tươi.",
+        "trồng cây lương thực.",
+        "khai thác khoáng sản."
+      ],
+      "answer": 0,
+      "explanation": "Khu nông nghiệp công nghệ cao tập trung nghiên cứu ứng dụng và chuyển giao công nghệ."
+    },
+    {
+      "id": "geo_b14_tf_01",
+      "lesson": 14,
+      "type": "tf",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Cho thông tin sau: Hai vùng có số lượng trang trại nhiều nhất là Đồng bằng sông Hồng và Đồng bằng sông Cửu Long. Ở Đồng bằng sông Hồng, trang trại chăn nuôi chiếm tỉ trọng cao; trong khi ở Đồng bằng sông Cửu Long, trang trại nuôi trồng thuỷ sản chiếm tỉ trọng lớn.",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Số lượng trang trại phân bố không đều theo lãnh thổ, tập trung nhiều ở các vùng đồng bằng.",
+          "answer": true,
+          "explanation": "Trang trại tập trung chủ yếu ở ĐBSCL và ĐBSH."
+        },
+        {
+          "label": "b",
+          "text": "Đồng bằng sông Cửu Long có số lượng trang trại thủy sản lớn chủ yếu do có ngành nuôi trồng thủy sản phát triển nhất cả nước.",
+          "answer": true,
+          "explanation": "ĐBSCL có ngành nuôi trồng thủy sản dẫn đầu cả nước nên nhiều trang trại thủy sản."
+        },
+        {
+          "label": "c",
+          "text": "Phát triển mô hình trang trại góp phần đưa nền nông nghiệp nước ta tiến lên sản xuất hàng hóa, tạo nguồn hàng xuất khẩu.",
+          "answer": true,
+          "explanation": "Kinh tế trang trại thúc đẩy sản xuất hàng hóa và xuất khẩu."
+        },
+        {
+          "label": "d",
+          "text": "Các trang trại còn nhiều khó khăn, trong đó khó khăn lớn nhất là còn chưa thu hút được nhiều vốn đầu tư nước ngoài.",
+          "answer": false,
+          "explanation": "Sai: Khó khăn chủ yếu là vốn đầu tư, quy mô đất đai manh mún và thị trường tiêu thụ."
+        }
+      ]
+    },
+    {
+      "id": "geo_b14_tf_02",
+      "lesson": 14,
+      "type": "tf",
+      "sourceTag": "Đề cương Bài 14",
+      "prompt": "Cho thông tin sau: Đồng bằng sông Hồng là khu vực có đất đai trù phú, phù sa màu mỡ. Diện tích và tổng sản lượng lương thực chỉ đứng sau Đồng bằng Sông Cửu Long nhưng là vùng có trình độ thâm canh cao, lâu đời với các vùng chuyên canh nổi tiếng.",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Sản phẩm chuyên môn hóa quan trọng nhất của Đồng bằng sông Hồng là cây lúa nước.",
+          "answer": true,
+          "explanation": "Lúa nước là sản phẩm chuyên môn hóa quan trọng nhất của ĐBSH."
+        },
+        {
+          "label": "b",
+          "text": "Đồng bằng sông Hồng có trình độ thâm canh cao do diện tích nhỏ hẹp nhưng đất tốt, dân cư đông đúc.",
+          "answer": true,
+          "explanation": "ĐBSH diện tích đất hạn chế, dân đông nên thâm canh rất cao."
+        },
+        {
+          "label": "c",
+          "text": "Năng suất lúa của Đồng bằng sông Hồng cao chủ yếu do áp dụng khoa học kĩ thuật vào sản xuất, sử dụng giống mới năng suất cao.",
+          "answer": true,
+          "explanation": "Ứng dụng KH&KT và giống mới giúp năng suất lúa ĐBSH rất cao."
+        },
+        {
+          "label": "d",
+          "text": "Do có một mùa đông lạnh nên vào thời kì này Đồng bằng sông Hồng hầu hết để đất nghỉ chờ đến vụ đông xuân.",
+          "answer": false,
+          "explanation": "Sai: Mùa đông lạnh giúp ĐBSH phát triển mạnh vụ đông (khoai tây, rau màu), không để đất nghỉ."
+        }
+      ]
+    }
+  ],
+  "essays": [
+    {
+      "id": "geo_essay_docx_01",
+      "lesson": 13,
+      "topic": "Tự luận Đề cương – Thủy sản",
+      "prompt": "a. Dựa vào bảng số liệu, hãy nhận xét về sản lượng thủy sản của nước ta giai đoạn 2015 – 2024.\nb. Tại sao ngành nuôi trồng thủy sản luôn cao hơn và tăng nhanh hơn ngành khai thác thủy sản?",
+      "table": {
+        "title": "Sản lượng thủy sản nước ta giai đoạn 2015 – 2024",
+        "unit": "Nghìn tấn",
+        "headers": [
+          "Chỉ tiêu \\ Năm",
+          "2015",
+          "2018",
+          "2020",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Khai thác",
+            "3 049,9",
+            "3 590,0",
+            "3 850,0",
+            "3 838,7"
+          ],
+          [
+            "Nuôi trồng",
+            "3 532,2",
+            "4 150,0",
+            "4 600,0",
+            "5 817,6"
+          ],
+          [
+            "Tổng số",
+            "6 582,1",
+            "7 740,0",
+            "8 450,0",
+            "9 656,3"
+          ]
+        ],
+        "source": "Nguồn: Niên giám Thống kê Việt Nam 2024"
+      },
+      "answerOutline": [
+        "a) Nhận xét: Tổng sản lượng thủy sản tăng liên tục từ 6 582,1 (2015) lên 9 656,3 nghìn tấn (2024), tăng 3 074,2 nghìn tấn (gấp 1,47 lần).",
+        "Sản lượng nuôi trồng tăng nhanh và liên tục (từ 3 532,2 lên 5 817,6 nghìn tấn, tăng 64,7%); khai thác tăng giai đoạn 2015–2020 rồi giảm nhẹ năm 2024 (3 838,7 nghìn tấn).",
+        "Cơ cấu chuyển dịch theo hướng tăng tỉ trọng nuôi trồng (từ 53,7% lên 60,2%), giảm tỉ trọng khai thác (từ 46,3% xuống 39,8%).",
+        "b) Giải thích: Nuôi trồng chủ động được đối tượng, diện tích mặt nước, áp dụng công nghệ cao; ít phụ thuộc biến động ngư trường/thời tiết như khai thác; nhu cầu thị trường xuất khẩu (tôm, cá tra) rất lớn."
+      ]
+    },
+    {
+      "id": "geo_essay_docx_02",
+      "lesson": 12,
+      "topic": "Tự luận Đề cương – Sản xuất lúa",
+      "prompt": "a. Tính năng suất lúa của nước ta giai đoạn 2015 – 2024 (tạ/ha).\nb. Nhận xét về tình hình sản xuất lúa của nước ta giai đoạn 2015 – 2024.",
+      "table": {
+        "title": "Diện tích và sản lượng lúa của nước ta giai đoạn 2015 – 2024",
+        "headers": [
+          "Chỉ tiêu \\ Năm",
+          "2015",
+          "2018",
+          "2020",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Diện tích (nghìn ha)",
+            "7 828,0",
+            "7 570,4",
+            "7 279,8",
+            "7 130,0"
+          ],
+          [
+            "Sản lượng (nghìn tấn)",
+            "45 091,0",
+            "44 046,0",
+            "42 758,9",
+            "43 462,6"
+          ]
+        ],
+        "source": "Nguồn: Niên giám Thống kê Việt Nam 2024"
+      },
+      "answerOutline": [
+        "a) Công thức: Năng suất (tạ/ha) = (Sản lượng nghìn tấn × 10) / Diện tích (nghìn ha).",
+        "Kết quả: 2015 đạt 57,6 tạ/ha; 2018 đạt 58,2 tạ/ha; 2020 đạt 58,7 tạ/ha; 2024 đạt 61,0 tạ/ha.",
+        "b) Nhận xét: Diện tích lúa giảm liên tục (từ 7 828,0 xuống 7 130,0 nghìn ha, giảm 698,0 nghìn ha) do chuyển đổi cơ cấu cây trồng và đô thị hóa.",
+        "Sản lượng có biến động nhẹ (giảm giai đoạn 2015–2020, tăng trở lại vào 2024 đạt 43 462,6 nghìn tấn). Năng suất lúa tăng liên tục (tăng thêm 3,4 tạ/ha) nhờ thâm canh, giống mới và tiến bộ kĩ thuật."
+      ]
+    },
+    {
+      "id": "geo_essay_docx_03",
+      "lesson": 7,
+      "topic": "Tự luận Đề cương – Dân cư",
+      "prompt": "Chứng minh rằng dân cư nước ta phân bố không đều.",
+      "answerOutline": [
+        "Giữa đồng bằng và trung du miền núi: Đồng bằng chiếm khoảng 1/4 diện tích nhưng tập trung khoảng 3/4 dân số (mật độ rất cao ở ĐBSH trên 1 000 người/km², ĐBSCL); miền núi chiếm 3/4 diện tích nhưng dân cư thưa thớt.",
+        "Giữa các vùng kinh tế – xã hội: chênh lệch rõ rệt mật độ dân số giữa các vùng phát triển công nghiệp – dịch vụ lâu đời với các vùng núi cao.",
+        "Giữa thành thị và nông thôn: Tỉ lệ dân nông thôn vẫn chiếm đa số (~62%), dân thành thị chiếm khoảng 38% và tập trung tại các đô thị lớn như Hà Nội, TP. Hồ Chí Minh."
+      ]
+    },
+    {
+      "id": "geo_essay_docx_04",
+      "lesson": 12,
+      "topic": "Tự luận Đề cương – Nhóm cây trồng",
+      "prompt": "a. Nhận xét về diện tích các loại cây trồng phân theo nhóm cây của nước ta, giai đoạn 2018 – 2024.\nb. Giải thích tại sao cây công nghiệp lâu năm luôn cao hơn và tăng nhanh hơn cây công nghiệp hàng năm?",
+      "table": {
+        "title": "Diện tích các loại cây trồng phân theo nhóm cây (2018 – 2024)",
+        "unit": "Nghìn ha",
+        "headers": [
+          "Nhóm cây \\ Năm",
+          "2018",
+          "2019",
+          "2020",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Tổng số",
+            "14 768,5",
+            "14 703,0",
+            "14 487,4",
+            "14 462,4"
+          ],
+          [
+            "Cây hàng năm",
+            "11 271,7",
+            "11 156,8",
+            "10 871,1",
+            "10 658,7"
+          ],
+          [
+            "Cây lâu năm",
+            "3 496,8",
+            "3 546,2",
+            "3 616,3",
+            "3 803,7"
+          ]
+        ]
+      },
+      "answerOutline": [
+        "a) Nhận xét: Tổng diện tích gieo trồng giảm nhẹ từ 14 768,5 xuống 14 462,4 nghìn ha (giảm 306,1 nghìn ha).",
+        "Cây hàng năm chiếm tỉ trọng lớn nhất nhưng diện tích và tỉ trọng đều giảm (từ 11 271,7 xuống 10 658,7 nghìn ha; tỉ trọng từ 76,3% xuống 73,7%).",
+        "Cây lâu năm tăng liên tục cả quy mô (từ 3 496,8 lên 3 803,7 nghìn ha, tăng 8,8%) và tỉ trọng (từ 23,7% lên 26,3%).",
+        "b) Giải thích: Cây CN lâu năm hợp đất bazan, đất feralit rộng lớn; mang lại giá trị kinh tế và kim ngạch xuất khẩu cao, ổn định hơn cây hàng năm."
+      ]
+    },
+    {
+      "id": "geo_essay_docx_05",
+      "lesson": 12,
+      "topic": "Tự luận Đề cương – Lúa và ngô",
+      "prompt": "a. Nhận xét sự thay đổi diện tích lúa và ngô của nước ta giai đoạn 2018 – 2024.\nb. Giải thích tại sao cây lương thực (lúa) của nước ta luôn chiếm tỉ trọng lớn trong tổng diện tích gieo trồng của cả nước?",
+      "table": {
+        "title": "Diện tích gieo trồng lúa và ngô của nước ta (2018 – 2024)",
+        "unit": "Nghìn ha",
+        "headers": [
+          "Cây trồng \\ Năm",
+          "2018",
+          "2019",
+          "2020",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Lúa",
+            "7 570,9",
+            "7 469,9",
+            "7 278,9",
+            "7 127,1"
+          ],
+          [
+            "Ngô",
+            "1 032,9",
+            "986,7",
+            "942,5",
+            "871,5"
+          ]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam, năm 2025"
+      },
+      "answerOutline": [
+        "a) Nhận xét: Cả lúa và ngô đều có diện tích giảm liên tục giai đoạn 2018 – 2024.",
+        "Lúa luôn có diện tích lớn gấp hơn 7–8 lần ngô, giảm 443,8 nghìn ha (giảm 5,9%). Ngô giảm 161,4 nghìn ha nhưng tốc độ giảm nhanh hơn (giảm 15,6%).",
+        "b) Giải thích: Điều kiện tự nhiên thuận lợi (đồng bằng phù sa màu mỡ, khí hậu nhiệt đới ẩm, nguồn nước dồi dào); truyền thống canh tác lâu đời, dân số đông cần đảm bảo an ninh lương thực và xuất khẩu gạo lớn."
+      ]
+    },
+    {
+      "id": "geo_essay_e1_01",
+      "lesson": 12,
+      "exam": 1,
+      "topic": "Đề 1 – Tự luận bảng số liệu",
+      "prompt": "Dựa vào bảng số liệu, hãy nhận xét sự thay đổi về quy mô diện tích và cơ cấu cây công nghiệp lâu năm của nước ta giai đoạn 2015 – 2023.",
+      "table": {
+        "title": "Diện tích gieo trồng cây công nghiệp lâu năm (2015 – 2023)",
+        "unit": "Nghìn ha",
+        "headers": [
+          "Loại cây \\ Năm",
+          "2015",
+          "2023"
+        ],
+        "rows": [
+          [
+            "Tổng số",
+            "2 110,8",
+            "2 245,0"
+          ],
+          [
+            "Cà phê",
+            "645,4",
+            "720,0"
+          ],
+          [
+            "Cao su",
+            "992,4",
+            "910,2"
+          ],
+          [
+            "Hồ tiêu",
+            "101,6",
+            "115,0"
+          ],
+          [
+            "Cây khác",
+            "371,4",
+            "499,8"
+          ]
+        ]
+      },
+      "answerOutline": [
+        "Quy mô: Tổng diện tích cây CN lâu năm tăng từ 2 110,8 lên 2 245,0 nghìn ha (+134,2 nghìn ha, +6,4%). Cà phê, hồ tiêu, cây khác đều tăng; riêng cao su giảm (-82,2 nghìn ha).",
+        "Cơ cấu: Cao su vẫn chiếm tỉ trọng lớn nhất nhưng giảm mạnh từ 47,0% xuống 40,5%. Cà phê tăng từ 30,6% lên 32,1%; hồ tiêu tăng nhẹ (4,8% → 5,1%); cây khác tăng từ 17,6% lên 22,3%."
+      ]
+    },
+    {
+      "id": "geo_essay_e1_02",
+      "lesson": 5,
+      "exam": 1,
+      "topic": "Đề 1 – Tự luận lí thuyết",
+      "prompt": "Dựa vào kiến thức địa lí đã học, hãy giải thích vì sao việc bảo vệ rừng đầu nguồn có ý nghĩa sinh thái đặc biệt quan trọng đối với vùng đồng bằng hạ lưu sông ở nước ta?",
+      "answerOutline": [
+        "Điều tiết dòng chảy: Rừng đầu nguồn giữ nước mưa, làm chậm dòng chảy mặt, hạn chế lũ lụt đột ngột vào mùa mưa và duy trì nguồn nước cho đồng bằng vào mùa khô.",
+        "Chống xói mòn, sạt lở: Tán rừng và bộ rễ giữ đất, hạn chế bồi lấp lòng sông, hồ chứa ở hạ lưu và bảo vệ công trình thủy lợi."
+      ]
+    },
+    {
+      "id": "geo_essay_e2_01",
+      "lesson": 13,
+      "exam": 2,
+      "topic": "Đề 2 – Tự luận bảng số liệu",
+      "prompt": "Dựa vào bảng số liệu, hãy nhận xét sự tăng trưởng về quy mô và sự chuyển dịch cơ cấu sản lượng thủy sản phân theo hoạt động của nước ta giai đoạn 2015 – 2023.",
+      "table": {
+        "title": "Sản lượng thủy sản phân theo hoạt động (2015 – 2023)",
+        "unit": "Nghìn tấn",
+        "headers": [
+          "Hoạt động \\ Năm",
+          "2015",
+          "2023"
+        ],
+        "rows": [
+          [
+            "Tổng số",
+            "6 582,1",
+            "9 400,0"
+          ],
+          [
+            "Khai thác",
+            "3 049,9",
+            "3 985,0"
+          ],
+          [
+            "Nuôi trồng",
+            "3 532,2",
+            "5 415,0"
+          ]
+        ]
+      },
+      "answerOutline": [
+        "Quy mô: Tổng sản lượng tăng từ 6 582,1 lên 9 400,0 nghìn tấn (+42,8%). Nuôi trồng tăng 53,3%, nhanh hơn khai thác (30,7%).",
+        "Cơ cấu: Tỉ trọng nuôi trồng tăng từ 53,7% lên 57,6%; tỉ trọng khai thác giảm từ 46,3% xuống 42,4%. Nuôi trồng ngày càng giữ vai trò chủ đạo."
+      ]
+    },
+    {
+      "id": "geo_essay_e2_02",
+      "lesson": 12,
+      "exam": 2,
+      "topic": "Đề 2 – Tự luận lí thuyết",
+      "prompt": "Dựa vào kiến thức địa lí đã học, hãy giải thích vì sao ngành chăn nuôi ở nước ta hiện nay đang có xu hướng chuyển dịch mạnh mẽ từ phương thức chăn thả rông nhỏ lẻ sang chăn nuôi trang trại công nghiệp tập trung?",
+      "answerOutline": [
+        "Kiểm soát dịch bệnh tốt hơn nhờ quy trình an toàn sinh học, tiêm phòng đồng bộ.",
+        "Nâng cao năng suất, chất lượng sản phẩm đồng đều, đáp ứng tiêu chuẩn vệ sinh an toàn thực phẩm và truy xuất nguồn gốc cho thị trường đô thị và xuất khẩu.",
+        "Thuận lợi áp dụng tự động hóa, công nghệ cao, liên kết chuỗi với công nghiệp chế biến thức ăn và giết mổ."
+      ]
+    },
+    {
+      "id": "geo_essay_e3_01",
+      "lesson": 12,
+      "exam": 3,
+      "topic": "Đề 3 – Tự luận bảng số liệu",
+      "prompt": "Dựa vào bảng số liệu, hãy nhận xét sự biến động về diện tích, sản lượng và tính năng suất mủ cao su (tạ/ha) của nước ta giai đoạn 2015 – 2023.",
+      "table": {
+        "title": "Diện tích và sản lượng cao su của nước ta (2015 – 2023)",
+        "headers": [
+          "Chỉ tiêu \\ Năm",
+          "2015",
+          "2018",
+          "2023"
+        ],
+        "rows": [
+          [
+            "Diện tích (nghìn ha)",
+            "992,4",
+            "965,0",
+            "910,2"
+          ],
+          [
+            "Sản lượng mủ khô (nghìn tấn)",
+            "1 012,0",
+            "1 140,5",
+            "1 290,0"
+          ]
+        ]
+      },
+      "answerOutline": [
+        "Tính năng suất (tạ/ha = Sản lượng nghìn tấn × 10 / Diện tích nghìn ha): 2015 đạt 10,2 tạ/ha; 2018 đạt 11,8 tạ/ha; 2023 đạt 14,2 tạ/ha.",
+        "Nhận xét: Diện tích giảm liên tục (-82,2 nghìn ha) nhưng sản lượng vẫn tăng liên tục (+278,0 nghìn tấn, +27,5%) nhờ năng suất tăng mạnh (+4,0 tạ/ha) do nhiều diện tích bước vào kì khai thác ổn định và giống cao sản."
+      ]
+    },
+    {
+      "id": "geo_essay_e3_02",
+      "lesson": 12,
+      "exam": 3,
+      "topic": "Đề 3 – Tự luận lí thuyết",
+      "prompt": "Dựa vào kiến thức địa lí đã học, hãy giải thích vì sao nước ta cần đẩy mạnh việc chuyển đổi cơ cấu cây trồng và mùa vụ nhằm thích ứng linh hoạt với biến đổi khí hậu?",
+      "answerOutline": [
+        "Biến đổi khí hậu làm gia tăng hạn hán, xâm nhập mặn (nhất là ĐBSCL), bão lũ và thời tiết cực đoan, ảnh hưởng trực tiếp tới mùa vụ truyền thống.",
+        "Chuyển đổi sang giống chịu hạn/chịu mặn, điều chỉnh lịch gieo trồng tránh thiên tai và đa dạng hóa cây trồng giá trị cao giúp giảm rủi ro, ổn định thu nhập và phát triển nông nghiệp bền vững."
+      ]
+    },
+    {
+      "id": "geo_essay_e4_01",
+      "lesson": 7,
+      "exam": 4,
+      "topic": "Đề 4 – Tự luận bảng số liệu",
+      "prompt": "Dựa vào bảng số liệu, hãy nhận xét sự biến đổi cơ cấu dân số theo nhóm tuổi của nước ta giai đoạn 2010 – 2023 và nêu tác động của xu hướng già hóa dân số đến sự phát triển kinh tế – xã hội nước ta.",
+      "table": {
+        "title": "Cơ cấu dân số theo nhóm tuổi của nước ta (2010 – 2023)",
+        "unit": "%",
+        "headers": [
+          "Nhóm tuổi \\ Năm",
+          "2010",
+          "2023"
+        ],
+        "rows": [
+          [
+            "Từ 0 – 14 tuổi",
+            "24,0",
+            "23,2"
+          ],
+          [
+            "Từ 15 – 64 tuổi",
+            "69,1",
+            "67,8"
+          ],
+          [
+            "Từ 65 tuổi trở lên",
+            "6,9",
+            "9,0"
+          ]
+        ]
+      },
+      "answerOutline": [
+        "Nhận xét: Tỉ trọng nhóm 0–14 tuổi giảm (24,0% → 23,2%); nhóm 15–64 tuổi vẫn chiếm đa số nhưng giảm nhẹ (69,1% → 67,8%); nhóm ≥ 65 tuổi tăng nhanh từ 6,9% lên 9,0% → xu hướng già hóa dân số rõ rệt.",
+        "Tác động: Nguồn lao động trẻ tương lai có nguy cơ thu hẹp; gia tăng áp lực lên hệ thống bảo hiểm xã hội, lương hưu, y tế và dịch vụ chăm sóc người cao tuổi; đòi hỏi nâng cao năng suất lao động và thích ứng chính sách an sinh."
+      ]
+    },
+    {
+      "id": "geo_essay_e4_02",
+      "lesson": 12,
+      "exam": 4,
+      "topic": "Đề 4 – Tự luận lí thuyết",
+      "prompt": "Dựa vào kiến thức địa lí đã học, hãy giải thích vì sao Đồng bằng sông Cửu Long trở thành vùng trọng điểm sản xuất lương thực và nuôi trồng thủy sản lớn nhất của nước ta?",
+      "answerOutline": [
+        "Lương thực: Đồng bằng châu thổ rộng lớn nhất (~4 triệu ha), địa hình bằng phẳng, đất phù sa sông màu mỡ; khí hậu cận xích đạo nóng ẩm quanh năm, nguồn nước sông Tiền – sông Hậu dồi dào.",
+        "Nuôi trồng thủy sản: Đường bờ biển dài, nhiều bãi triều, rừng ngập mặn (nuôi tôm nước lợ) và hệ thống sông rạch chằng chịt (nuôi cá tra nước ngọt); người dân giàu kinh nghiệm, gắn với công nghiệp chế biến xuất khẩu phát triển."
+      ]
+    }
+  ]
+}

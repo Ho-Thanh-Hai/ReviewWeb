@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ôn Tập Lớp 12 · Hóa Học &amp; Địa Lí (GDPT 2018)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./shared/style.css">
+</head>
+<body>
+  <header id="rw-topbar"></header>
+
+  <main class="app-container">
+    <section class="hero-card">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem">
+        <div>
+          <span class="pill" style="margin-bottom:0.55rem">GDPT 2018 · Lớp 12</span>
+          <h1 class="hero-title">Chào <span id="home-user-name">bạn</span>, hôm nay mình ôn môn nào?</h1>
+          <p class="muted">Tiến độ tự lưu riêng cho từng tài khoản trên trình duyệt.</p>
+        </div>
+        <div class="action-group">
+          <button type="button" class="btn btn-accent" id="home-switch-acc">Đổi / Tạo tài khoản</button>
+          <button type="button" class="btn" id="home-backup">Sao lưu JSON</button>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Chọn môn học" class="grid-2">
+      <a class="topic-card subject-card" href="./Chemistry/index.html" style="text-decoration:none;color:inherit">
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:0.75rem">
+          <span class="subject-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v5l-5.5 9.5A2 2 0 0 0 6.2 20h11.6a2 2 0 0 0 1.7-2.5L14 8V3"/><path d="M7.5 14h9"/></svg>
+          </span>
+          <span class="pill" id="chem-badge">HK1 &amp; HK2 (Chương 1–8)</span>
+        </div>
+        <div>
+          <h2 style="margin:0.35rem 0 0.25rem;font-size:1.35rem">Hóa học 12</h2>
+          <p class="muted">Ôn từng chương hoặc tổng hợp HK1 (Chương 1–5) và HK2 (Chương 6–8) đủ 3 dạng bài thi mới.</p>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;font-size:0.9rem;margin-bottom:0.35rem">
+            <span>Tiến độ HK1 &amp; HK2</span>
+            <strong id="chem-stat">Đang tải...</strong>
+          </div>
+          <div class="progress-track"><div class="progress-fill" id="chem-bar" style="transform:scaleX(0)"></div></div>
+        </div>
+      </a>
+
+      <a class="topic-card subject-card" href="./Geography/index.html" style="text-decoration:none;color:inherit">
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:0.75rem">
+          <span class="subject-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8"/><path d="M3.6 15h16.8"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>
+          </span>
+          <span class="pill" id="geo-badge">HK1 &amp; Đội tuyển HSG</span>
+        </div>
+        <div>
+          <h2 style="margin:0.35rem 0 0.25rem;font-size:1.35rem">Địa lí 12</h2>
+          <p class="muted">Thi HK1 (Bài 1–15, 4 đề + tự luận) và Thi Đội tuyển HSG (lý thuyết + bảng số liệu).</p>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;font-size:0.9rem;margin-bottom:0.35rem">
+            <span>Tiến độ HK1</span>
+            <strong id="geo-stat">Đang tải...</strong>
+          </div>
+          <div class="progress-track"><div class="progress-fill" id="geo-bar" style="transform:scaleX(0)"></div></div>
+        </div>
+      </a>
+    </section>
+  </main>
+
+  <script src="./shared/storage.js"></script>
+  <script src="./shared/ai.js"></script>
+  <script src="./shared/ui.js"></script>
+  <script>
+    (function () {
+      var counts = { chem: 0, geo: 0 };
+      var shell = window.ReviewUI.initShell({
+        title: 'Ôn Tập Lớp 12',
+        homeHref: './index.html',
+        onAccountChange: renderStats
+      });
+
+      function countSubmitted(bucket) {
+        var ans = window.ReviewStore.getBucket(bucket).answers || {};
+        return Object.keys(ans).filter(function (k) { return ans[k] && ans[k].submitted; }).length;
+      }
+
+      function renderStats() {
+        var acc = window.ReviewStore.getActiveAccount();
+        document.getElementById('home-user-name').textContent = acc.name;
+        var chemDone = countSubmitted('chem_hk1') + countSubmitted('chem_hk2');
+        var geoDone = countSubmitted('geo_hk1');
+        document.getElementById('chem-stat').textContent = chemDone + '/' + (counts.chem || '...') + ' câu';
+        document.getElementById('geo-stat').textContent = geoDone + '/' + (counts.geo || '...') + ' câu';
+        var chemPct = counts.chem ? Math.min(1, chemDone / counts.chem) : 0;
+        var geoPct = counts.geo ? Math.min(1, geoDone / counts.geo) : 0;
+        document.getElementById('chem-bar').style.transform = 'scaleX(' + chemPct + ')';
+        document.getElementById('geo-bar').style.transform = 'scaleX(' + geoPct + ')';
+      }
+
+      document.getElementById('home-switch-acc').onclick = function () {
+        window.ReviewUI.openAccountModal(function () {
+          shell.refreshTopbar();
+          renderStats();
+        });
+      };
+      document.getElementById('home-backup').onclick = function () {
+        window.ReviewUI.openSettingsModal(function () {
+          shell.refreshTopbar();
+          renderStats();
+        });
+      };
+
+      Promise.all([
+        fetch('./Chemistry/data/hk1.json').then(function (r) { return r.json(); }).catch(function () { return null; }),
+        fetch('./Chemistry/data/hk2.json').then(function (r) { return r.json(); }).catch(function () { return null; }),
+        fetch('./Geography/data/hk1.json').then(function (r) { return r.json(); }).catch(function () { return null; })
+      ]).then(function (res) {
+        var chem1 = res[0] && Array.isArray(res[0].questions) ? res[0].questions.length : 0;
+        var chem2 = res[1] && Array.isArray(res[1].questions) ? res[1].questions.length : 0;
+        counts.chem = chem1 + chem2;
+        if (res[2] && Array.isArray(res[2].questions)) counts.geo = res[2].questions.length;
+        renderStats();
+      });
+
+      renderStats();
+    })();
+  </script>
+</body>
+</html>

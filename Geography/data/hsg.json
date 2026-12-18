@@ -1,0 +1,48 @@
+{
+  "subject": "geography",
+  "mode": "HSG",
+  "title": "Địa lí 12 – Thi Đội tuyển Học sinh giỏi",
+  "theoryQuestions": [
+    {
+      "id": "geo_hsg_theory_01",
+      "topic": "Địa lí tự nhiên – Phân hoá thiên nhiên",
+      "prompt": "Phân tích biểu hiện và nguyên nhân của sự phân hoá thiên nhiên theo chiều Bắc – Nam ở nước ta. Tại sao ranh giới trên của đai nhiệt đới gió mùa chân núi ở miền Bắc lại thấp hơn ở miền Nam?",
+      "answerOutline": [
+        "1. Biểu hiện phân hoá Bắc – Nam (ranh giới là dãy Bạch Mã, vĩ tuyến 16°B):",
+        "- Phần lãnh thổ phía Bắc (từ dãy Bạch Mã trở ra): Thiên nhiên đặc trưng cho vùng khí hậu nhiệt đới ẩm gió mùa có mùa đông lạnh (nhiệt độ TB năm > 20°C, biên độ nhiệt năm lớn, có 2–3 tháng dưới 18°C). Cảnh quan tiêu biểu là rừng nhiệt đới gió mùa, xuất hiện cây cận nhiệt và ôn đới vào mùa đông.",
+        "- Phần lãnh thổ phía Nam (từ dãy Bạch Mã trở vào): Thiên nhiên mang sắc thái cận xích đạo gió mùa (nóng quanh năm, nhiệt độ TB năm > 25°C, không có tháng dưới 20°C, biên độ nhiệt nhỏ), phân chia hai mùa mưa – khô rõ rệt; cảnh quan là rừng cận xích đạo gió mùa với nhiều loài cây chịu hạn, rụng lá mùa khô.",
+        "2. Nguyên nhân: Do lãnh thổ trải dài trên nhiều vĩ độ (góc nhập xạ và thời gian chiếu sáng tăng dần từ Bắc vào Nam) kết hợp tác động của gió mùa Đông Bắc bị suy yếu và chắn lại bởi dãy Bạch Mã.",
+        "3. Giải thích độ cao đai nhiệt đới chân núi: Đai nhiệt đới ở miền Bắc lên tới 600–700 m, còn miền Nam lên tới 900–1 000 m vì nền nhiệt trung bình ở miền Bắc thấp hơn miền Nam do ảnh hưởng trực tiếp của gió mùa Đông Bắc lạnh."
+      ]
+    }
+  ],
+  "tableQuestions": [
+    {
+      "id": "geo_hsg_table_01",
+      "topic": "Bảng số liệu – Chuyển dịch cơ cấu kinh tế",
+      "prompt": "Cho bảng số liệu dưới đây. Hãy phân tích sự thay đổi quy mô và chuyển dịch cơ cấu GDP phân theo khu vực kinh tế của nước ta giai đoạn 2010 – 2024, đồng thời giải thích nguyên nhân của sự chuyển dịch đó.",
+      "table": {
+        "title": "GDP theo giá hiện hành phân theo khu vực kinh tế của nước ta giai đoạn 2010 – 2024",
+        "unit": "Tỉ đồng",
+        "headers": ["Khu vực kinh tế \\ Năm", "2010", "2015", "2018", "2020", "2024"],
+        "rows": [
+          ["Tổng GDP", "2 740 023", "5 191 324", "7 009 042", "8 044 386", "11 510 328,9"],
+          ["Nông, lâm, thủy sản", "421 253", "489 989", "535 022", "1 018 527", "1 384 569,9"],
+          ["Công nghiệp, xây dựng", "904 775", "1 778 887", "2 561 274", "2 955 806", "4 318 248,8"],
+          ["Dịch vụ", "1 113 126", "2 190 376", "2 955 777", "3 367 151", "4 875 107,5"],
+          ["Thuế SP trừ trợ cấp SP", "300 869", "470 631", "629 411", "702 902", "932 402,7"]
+        ],
+        "source": "Nguồn: Cục Thống kê Việt Nam (tham khảo Niên giám Thống kê)"
+      },
+      "answerOutline": [
+        "1. Về quy mô và tốc độ tăng trưởng (2010 – 2024):",
+        "- Tổng GDP tăng liên tục và rất nhanh từ 2 740 023 lên 11 510 328,9 tỉ đồng (gấp 4,20 lần).",
+        "- Cả 3 khu vực kinh tế đều tăng về giá trị tuyệt đối: Công nghiệp – xây dựng tăng nhanh nhất (gấp 4,77 lần), tiếp theo là Dịch vụ (gấp 4,38 lần), Nông – lâm – thủy sản tăng chậm hơn (gấp 3,29 lần).",
+        "2. Về chuyển dịch cơ cấu GDP (%):",
+        "- Tỉ trọng Nông, lâm, thủy sản có xu hướng giảm từ 15,4% (2010) xuống 12,0% (2024).",
+        "- Tỉ trọng Công nghiệp – xây dựng tăng mạnh từ 33,0% lên 37,5%; Dịch vụ tăng từ 40,6% lên 42,4% và luôn giữ tỉ trọng lớn nhất.",
+        "3. Giải thích nguyên nhân: Do đẩy mạnh công nghiệp hóa, hiện đại hóa, thu hút vốn đầu tư nước ngoài (FDI) vào công nghiệp chế biến, chế tạo; phát triển các ngành dịch vụ hiện đại (tài chính, logistics, thương mại điện tử, du lịch); còn nông nghiệp tăng trưởng ổn định nhờ thâm canh nhưng tốc độ chậm hơn công nghiệp và dịch vụ."
+      ]
+    }
+  ]
+}

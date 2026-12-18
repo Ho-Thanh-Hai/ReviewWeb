@@ -1,0 +1,716 @@
+{
+  "subject": "chemistry",
+  "semester": "HK1",
+  "title": "Hóa học 12 – Học kì 1 (Kết nối tri thức)",
+  "chapters": [
+    { "id": 1, "title": "Chương 1: Ester – Lipid", "lessons": "Bài 1 – Bài 3" },
+    { "id": 2, "title": "Chương 2: Carbohydrate", "lessons": "Bài 4 – Bài 7" },
+    { "id": 3, "title": "Chương 3: Hợp chất chứa nitrogen", "lessons": "Bài 8 – Bài 11" },
+    { "id": 4, "title": "Chương 4: Polymer", "lessons": "Bài 12 – Bài 14" },
+    { "id": 5, "title": "Chương 5: Pin điện và điện phân", "lessons": "Bài 15 – Bài 17" }
+  ],
+  "questions": [
+    {
+      "id": "chem_c1_mcq_01",
+      "chapter": 1,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 1",
+      "prompt": "Tên gọi của ester HCOOC₂H₅ là",
+      "options": ["methyl formate.", "ethyl formate.", "methyl acetate.", "ethyl acetate."],
+      "answer": 1,
+      "explanation": "HCOO- là gốc formate, -C₂H₅ là gốc ethyl nên tên gọi là ethyl formate."
+    },
+    {
+      "id": "chem_c1_mcq_02",
+      "chapter": 1,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 1",
+      "prompt": "Ester X có mùi đặc trưng giống mùi táo và có công thức phân tử C₅H₁₀O₂. Thuỷ phân X trong dung dịch NaOH thu được sodium butanoate và một alcohol. Công thức của X là",
+      "options": ["CH₃COOCH₂CH₂CH₃.", "CH₃CH₂COOCH₂CH₃.", "CH₃CH₂CH₂COOCH₃.", "(CH₃)₂CHCOOCH₂CH₃."],
+      "answer": 2,
+      "explanation": "Sản phẩm có sodium butanoate (CH₃CH₂CH₂COONa) nên phần acid có 4C mạch không nhánh; ester C₅H₁₀O₂ suy ra gốc alcohol là -CH₃ → CH₃CH₂CH₂COOCH₃."
+    },
+    {
+      "id": "chem_c1_mcq_03",
+      "chapter": 1,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 1",
+      "prompt": "Phản ứng hoá học nào sau đây xảy ra thuận nghịch?",
+      "options": [
+        "Đun nóng ethyl acetate với dung dịch H₂SO₄ loãng.",
+        "Đun nóng ethyl acetate với dung dịch NaOH.",
+        "Hydrogen hoá chất béo có gốc acid không no.",
+        "Đun nóng chất béo với dung dịch NaOH."
+      ],
+      "answer": 0,
+      "explanation": "Phản ứng thuỷ phân ester trong môi trường acid là phản ứng thuận nghịch."
+    },
+    {
+      "id": "chem_c1_mcq_04",
+      "chapter": 1,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 1",
+      "prompt": "Cho các phát biểu sau:\n(1) Một số ester có mùi thơm nên được dùng làm chất tạo hương trong công nghiệp thực phẩm và mĩ phẩm.\n(2) Chất béo là triester của glycerol với acid béo.\n(3) Chất béo tan tốt trong nước.\n(4) Mỡ động vật, dầu thực vật có thể được dùng làm nguyên liệu để sản xuất xà phòng.\n(5) Phản ứng thuỷ phân ester trong môi trường acid luôn là phản ứng một chiều.\nSố phát biểu đúng là",
+      "options": ["2.", "3.", "4.", "5."],
+      "answer": 1,
+      "explanation": "Các phát biểu đúng là (1), (2), (4) → 3 phát biểu. (3) sai vì chất béo không tan trong nước; (5) sai vì thuỷ phân ester trong môi trường acid là phản ứng thuận nghịch."
+    },
+    {
+      "id": "chem_c1_mcq_05",
+      "chapter": 1,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 1",
+      "prompt": "Công thức của triolein (một chất béo lỏng chứa gốc acid béo không no) là",
+      "options": ["(C₁₅H₃₁COO)₃C₃H₅.", "(C₁₇H₃₅COO)₃C₃H₅.", "(C₁₇H₃₃COO)₃C₃H₅.", "(C₁₇H₃₁COO)₃C₃H₅."],
+      "answer": 2,
+      "explanation": "Oleic acid là C₁₇H₃₃COOH (1 liên kết đôi C=C), triester với glycerol là (C₁₇H₃₃COO)₃C₃H₅."
+    },
+    {
+      "id": "chem_c1_mcq_06",
+      "chapter": 1,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 2",
+      "prompt": "Chất nào sau đây thuộc loại chất giặt rửa tổng hợp?",
+      "options": ["C₁₅H₃₁COONa.", "C₁₇H₃₃COOK.", "CH₃[CH₂]₁₁C₆H₄SO₃Na.", "C₁₇H₃₅COONa."],
+      "answer": 2,
+      "explanation": "Xà phòng là muối Na/K của acid béo; chất giặt rửa tổng hợp thường là muối sodium alkylbenzenesulfonate (CH₃[CH₂]₁₁C₆H₄SO₃Na) hoặc sodium alkylsulfate."
+    },
+    {
+      "id": "chem_c1_mcq_07",
+      "chapter": 1,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 1",
+      "prompt": "Ester nào sau đây có nhiệt độ sôi thấp nhất?",
+      "options": ["HCOOCH₃.", "CH₃COOH.", "C₂H₅OH.", "CH₃COOCH₃."],
+      "answer": 0,
+      "explanation": "Ester không tạo liên kết hydrogen giữa các phân tử nên nhiệt độ sôi thấp hơn acid và alcohol có phân tử khối tương đương; HCOOCH₃ có phân tử khối nhỏ nhất."
+    },
+    {
+      "id": "chem_c1_mcq_08",
+      "chapter": 1,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 2",
+      "prompt": "Nhược điểm chính của xà phòng khi sử dụng với nước cứng (chứa nhiều ion Ca²⁺, Mg²⁺) là",
+      "options": [
+        "tạo kết tủa muối calcium, magnesium của acid béo làm giảm khả năng giặt rửa.",
+        "phân huỷ ngay thành acid béo tự do và gây ăn mòn vải.",
+        "tạo bọt quá mức làm tốn nước xả.",
+        "không phân huỷ sinh học được trong môi trường tự nhiên."
+      ],
+      "answer": 0,
+      "explanation": "Gốc RCOO⁻ kết hợp với Ca²⁺, Mg²⁺ tạo muối ít tan bám lên sợi vải, làm giảm hiệu quả giặt rửa."
+    },
+    {
+      "id": "chem_c1_tf_01",
+      "chapter": 1,
+      "type": "tf",
+      "sourceTag": "SGK KNTT – Chương 1",
+      "prompt": "Xét tính chất và ứng dụng của ester và chất béo. Mỗi phát biểu sau đây đúng hay sai?",
+      "statements": [
+        { "label": "a", "text": "Phản ứng xà phòng hoá chất béo là phản ứng đun nóng chất béo với dung dịch kiềm tạo muối của acid béo và glycerol.", "answer": true, "explanation": "Đúng theo định nghĩa phản ứng xà phòng hoá." },
+        { "label": "b", "text": "Hydrogen hoá hoàn toàn triolein (có xúc tác Ni, t°) thu được tristearin ở trạng thái lỏng.", "answer": false, "explanation": "Tristearin chứa gốc acid béo no nên ở trạng thái rắn ở điều kiện thường." },
+        { "label": "c", "text": "Ester no, đơn chức, mạch hở có công thức phân tử chung là CₙH₂ₙO₂ (n ≥ 2).", "answer": true, "explanation": "Đúng, ví dụ HCOOCH₃ (n = 2)." },
+        { "label": "d", "text": "Để tăng hiệu suất phản ứng ester hoá giữa acetic acid và ethanol, người ta dùng H₂SO₄ đặc vừa làm xúc tác vừa hút nước.", "answer": true, "explanation": "Đúng, hút nước giúp cân bằng chuyển dịch theo chiều thuận." }
+      ]
+    },
+    {
+      "id": "chem_c1_tf_02",
+      "chapter": 1,
+      "type": "tf",
+      "sourceTag": "SGK KNTT – Bài 2",
+      "prompt": "Xét cấu tạo và đặc điểm của xà phòng và chất giặt rửa tổng hợp:",
+      "statements": [
+        { "label": "a", "text": "Phân tử chất giặt rửa gồm một đầu ưa nước (phân cực) và một đuôi kị nước (không phân cực).", "answer": true, "explanation": "Đúng, cấu trúc lưỡng cực giúp lôi kéo vết bẩn dầu mỡ vào nước." },
+        { "label": "b", "text": "Chất giặt rửa tổng hợp dễ bị mất tác dụng trong nước cứng giống như xà phòng.", "answer": false, "explanation": "Muối Ca²⁺, Mg²⁺ của chất giặt rửa tổng hợp vẫn tan nên dùng được trong nước cứng." },
+        { "label": "c", "text": "C₁₇H₃₃COOK là thành phần chính của một loại xà phòng.", "answer": true, "explanation": "Đúng, đây là muối potassium của acid béo." },
+        { "label": "d", "text": "Chất giặt rửa tự nhiên (như nước bồ hòn, bồ kết) thân thiện với môi trường hơn chất giặt rửa tổng hợp mạch phân nhánh.", "answer": true, "explanation": "Đúng, hợp chất tự nhiên dễ phân huỷ sinh học." }
+      ]
+    },
+    {
+      "id": "chem_c1_short_01",
+      "chapter": 1,
+      "type": "short",
+      "sourceTag": "SGK KNTT – Bài 1",
+      "prompt": "Có bao nhiêu ester đồng phân cấu tạo ứng với công thức phân tử C₄H₈O₂?",
+      "answer": "4",
+      "accept": ["4"],
+      "explanation": "Gồm 4 đồng phân: HCOOCH₂CH₂CH₃, HCOOCH(CH₃)₂, CH₃COOC₂H₅, C₂H₅COOCH₃."
+    },
+    {
+      "id": "chem_c1_short_02",
+      "chapter": 1,
+      "type": "short",
+      "sourceTag": "SGK KNTT – Bài 1",
+      "prompt": "Thuỷ phân hoàn toàn 8,8 gam ethyl acetate (CH₃COOC₂H₅, M = 88) bằng lượng vừa đủ dung dịch NaOH thu được bao nhiêu gam muối sodium acetate (CH₃COONa, M = 82)?",
+      "answer": "8.2",
+      "accept": ["8,2", "8.2"],
+      "unit": "g",
+      "explanation": "n(ester) = 8,8 / 88 = 0,1 mol → n(CH₃COONa) = 0,1 mol → m = 0,1 × 82 = 8,2 gam."
+    },
+
+    {
+      "id": "chem_c2_mcq_01",
+      "chapter": 2,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 4",
+      "prompt": "Cặp chất nào sau đây đều thuộc loại monosaccharide?",
+      "options": ["Glucose và saccharose.", "Glucose và fructose.", "Saccharose và maltose.", "Tinh bột và cellulose."],
+      "answer": 1,
+      "explanation": "Glucose và fructose là monosaccharide (C₆H₁₂O₆); saccharose và maltose là disaccharide; tinh bột và cellulose là polysaccharide."
+    },
+    {
+      "id": "chem_c2_mcq_02",
+      "chapter": 2,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 2",
+      "prompt": "Thuốc thử nào sau đây phân biệt được dung dịch glucose và dung dịch fructose ở điều kiện thường?",
+      "options": ["Cu(OH)₂/NaOH ở nhiệt độ thường.", "Thuốc thử Tollens (AgNO₃/NH₃).", "Nước bromine (Br₂/H₂O).", "Dung dịch iodine (I₂)."],
+      "answer": 2,
+      "explanation": "Glucose làm mất màu nước bromine do có nhóm -CHO; fructose không làm mất màu nước bromine."
+    },
+    {
+      "id": "chem_c2_mcq_03",
+      "chapter": 2,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 2",
+      "prompt": "Khi ăn cơm, nếu nhai kĩ sẽ thấy vị ngọt vì",
+      "options": [
+        "tinh bột bị thuỷ phân một phần thành maltose và glucose nhờ enzyme amylase trong nước bọt.",
+        "tinh bột tan trực tiếp trong nước tạo vị ngọt.",
+        "cellulose trong hạt gạo chuyển hoá thành fructose.",
+        "nước bọt có sẵn đường saccharose."
+      ],
+      "answer": 0,
+      "explanation": "Enzyme amylase trong nước bọt xúc tác thuỷ phân tinh bột thành maltose có vị ngọt."
+    },
+    {
+      "id": "chem_c2_mcq_04",
+      "chapter": 2,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 2",
+      "prompt": "Nhỏ vài giọt dung dịch iodine lên mặt cắt quả chuối xanh thấy xuất hiện màu xanh tím là do trong chuối xanh có nhiều",
+      "options": ["glucose.", "fructose.", "saccharose.", "tinh bột."],
+      "answer": 3,
+      "explanation": "Tinh bột (amylose) phản ứng với iodine tạo hợp chất có màu xanh tím đặc trưng."
+    },
+    {
+      "id": "chem_c2_mcq_05",
+      "chapter": 2,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 5",
+      "prompt": "Thuỷ phân hoàn toàn saccharose trong môi trường acid thu được sản phẩm gồm",
+      "options": ["chỉ có glucose.", "glucose và fructose.", "chỉ có fructose.", "glucose và maltose."],
+      "answer": 1,
+      "explanation": "1 phân tử saccharose (C₁₂H₂₂O₁₁) thuỷ phân cho 1 phân tử α-glucose và 1 phân tử β-fructose."
+    },
+    {
+      "id": "chem_c2_mcq_06",
+      "chapter": 2,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 6",
+      "prompt": "Carbohydrate nào sau đây không hoà tan được Cu(OH)₂ ở nhiệt độ thường nhưng hoà tan trong nước Schweizer ([Cu(NH₃)₄](OH)₂)?",
+      "options": ["Saccharose.", "Maltose.", "Cellulose.", "Glucose."],
+      "answer": 2,
+      "explanation": "Cellulose không tan trong nước và không phản ứng với Cu(OH)₂/NaOH tạo dung dịch xanh lam, nhưng tan trong nước Schweizer."
+    },
+    {
+      "id": "chem_c2_mcq_07",
+      "chapter": 2,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 5",
+      "prompt": "Phát biểu nào sau đây đúng về saccharose?",
+      "options": [
+        "Tham gia phản ứng tráng bạc với thuốc thử Tollens.",
+        "Làm mất màu nước bromine.",
+        "Hoà tan Cu(OH)₂ ở nhiệt độ thường tạo dung dịch màu xanh lam.",
+        "Là chất rắn màu vàng, không tan trong nước."
+      ],
+      "answer": 2,
+      "explanation": "Saccharose có nhiều nhóm -OH liền kề nên hoà tan Cu(OH)₂ tạo phức xanh lam, nhưng không còn nhóm -OH hemiacetal nên không tráng bạc."
+    },
+    {
+      "id": "chem_c2_mcq_08",
+      "chapter": 2,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 6",
+      "prompt": "Trong cấu tạo phân tử của tinh bột, thành phần nào có mạch phân nhánh?",
+      "options": ["Amylose.", "Amylopectin.", "Cellulose.", "Glycogen nhân tạo."],
+      "answer": 1,
+      "explanation": "Amylose mạch không phân nhánh, còn amylopectin có mạch phân nhánh."
+    },
+    {
+      "id": "chem_c2_tf_01",
+      "chapter": 2,
+      "type": "tf",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 2",
+      "prompt": "Cho các chất sau: glucose, fructose, saccharose, maltose, tinh bột và cellulose. Mỗi phát biểu sau đây đúng hay sai?",
+      "statements": [
+        { "label": "a", "text": "Trong các chất trên, có hai monosaccharide, hai disaccharide và hai polysaccharide.", "answer": true, "explanation": "Đúng: mono (glucose, fructose), di (saccharose, maltose), poly (tinh bột, cellulose)." },
+        { "label": "b", "text": "Cấu tạo phân tử các chất trên đều có nhiều nhóm hydroxy (-OH).", "answer": true, "explanation": "Đúng, carbohydrate là hợp chất tạp chức chứa nhiều nhóm -OH." },
+        { "label": "c", "text": "Glucose và fructose có thể chuyển hoá qua lại với nhau trong môi trường kiềm.", "answer": true, "explanation": "Đúng, nên fructose cũng phản ứng được với thuốc thử Tollens trong môi trường kiềm NH₃." },
+        { "label": "d", "text": "Cả sáu chất trên đều tham gia phản ứng thuỷ phân trong môi trường acid.", "answer": false, "explanation": "Glucose và fructose là monosaccharide nên không bị thuỷ phân." }
+      ]
+    },
+    {
+      "id": "chem_c2_tf_02",
+      "chapter": 2,
+      "type": "tf",
+      "sourceTag": "SGK KNTT – Bài 6",
+      "prompt": "Xét phản ứng của cellulose với nitric acid đặc (xúc tác H₂SO₄ đặc) tạo cellulose trinitrate:",
+      "statements": [
+        { "label": "a", "text": "Mỗi mắt xích glucose trong cellulose còn 3 nhóm -OH tự do.", "answer": true, "explanation": "Công thức mỗi mắt xích là [C₆H₇O₂(OH)₃]." },
+        { "label": "b", "text": "Cellulose trinitrate dễ cháy và nổ mạnh không sinh khói, được dùng làm thuốc súng không khói.", "answer": true, "explanation": "Đúng." },
+        { "label": "c", "text": "Phân tử khối của mỗi mắt xích cellulose trinitrate [C₆H₇O₂(ONO₂)₃] là 297.", "answer": true, "explanation": "162 - 3 + 3×46 = 297." },
+        { "label": "d", "text": "Cellulose thuộc loại disaccharide có nguồn gốc thực vật.", "answer": false, "explanation": "Cellulose là polysaccharide." }
+      ]
+    },
+    {
+      "id": "chem_c2_short_01",
+      "chapter": 2,
+      "type": "short",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 2",
+      "prompt": "Cồn sinh học được sản xuất qua quá trình lên men cellulose. Tính khối lượng ethanol (kg) thu được từ 1 tấn mùn cưa chứa 45% cellulose về khối lượng, biết hiệu suất cả quá trình đạt 70% (làm tròn kết quả đến một chữ số thập phân).",
+      "answer": "178.9",
+      "accept": ["178,9", "178.9"],
+      "unit": "kg",
+      "tolerance": 0.1,
+      "explanation": "m(cellulose) = 450 kg. (C₆H₁₀O₅)ₙ → nC₆H₁₂O₆ → 2nC₂H₅OH. m(C₂H₅OH) = (450 / 162) × 2 × 46 × 0,70 ≈ 178,89 kg ≈ 178,9 kg."
+    },
+    {
+      "id": "chem_c2_short_02",
+      "chapter": 2,
+      "type": "short",
+      "sourceTag": "SGK KNTT – Bài 4",
+      "prompt": "Cho 18 gam glucose phản ứng hoàn toàn với lượng dư thuốc thử Tollens (AgNO₃/NH₃) thu được tối đa bao nhiêu gam bạc (Ag = 108)?",
+      "answer": "21.6",
+      "accept": ["21,6", "21.6"],
+      "unit": "g",
+      "explanation": "n(glucose) = 18 / 180 = 0,1 mol → n(Ag) = 0,2 mol → m(Ag) = 0,2 × 108 = 21,6 gam."
+    },
+
+    {
+      "id": "chem_c3_mcq_01",
+      "chapter": 3,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 3",
+      "prompt": "Trong các đồng phân cấu tạo của amine có công thức C₃H₉N, số amine bậc hai là",
+      "options": ["0.", "1.", "2.", "3."],
+      "answer": 1,
+      "explanation": "C₃H₉N có 1 amine bậc hai duy nhất là CH₃-NH-CH₂CH₃ (ethylmethylamine)."
+    },
+    {
+      "id": "chem_c3_mcq_02",
+      "chapter": 3,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 3",
+      "prompt": "Cho các phát biểu sau:\n(1) Dung dịch ethylamine và dung dịch aniline đều làm xanh giấy quỳ tím.\n(2) Nhỏ từ từ đến dư dung dịch methylamine vào dung dịch copper(II) sulfate, ban đầu thấy kết tủa xanh nhạt, sau đó kết tủa tan tạo dung dịch màu xanh lam.\n(3) Cho dung dịch methylamine vào ống nghiệm đựng dung dịch iron(III) chloride thấy xuất hiện kết tủa nâu đỏ.\n(4) Nhỏ vài giọt dung dịch aniline vào ống nghiệm đựng nước bromine thấy xuất hiện kết tủa trắng.\nSố phát biểu đúng là",
+      "options": ["1.", "2.", "3.", "4."],
+      "answer": 2,
+      "explanation": "(2), (3), (4) đúng → 3 phát biểu. (1) sai vì dung dịch aniline tính base rất yếu, không làm đổi màu quỳ tím."
+    },
+    {
+      "id": "chem_c3_mcq_03",
+      "chapter": 3,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 3",
+      "prompt": "Phát biểu nào sau đây không đúng?",
+      "options": [
+        "Thuỷ phân hoàn toàn polypeptide thu được các phân tử α-amino acid.",
+        "Protein tác dụng với Cu(OH)₂ trong môi trường kiềm tạo dung dịch màu xanh lam.",
+        "Protein có thể bị đông tụ dưới tác dụng của nhiệt, acid hoặc base.",
+        "Protein tác dụng với dung dịch nitric acid đặc tạo thành sản phẩm rắn có màu vàng."
+      ],
+      "answer": 1,
+      "explanation": "Protein (và peptide từ tripeptide trở lên) phản ứng màu biuret với Cu(OH)₂/OH⁻ tạo phức màu tím đặc trưng, không phải xanh lam."
+    },
+    {
+      "id": "chem_c3_mcq_04",
+      "chapter": 3,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 9",
+      "prompt": "Amino acid nào sau đây là thành phần chính tạo vị ngọt umami của mì chính (bột ngọt, dạng muối mononatri)?",
+      "options": ["Glycine.", "Alanine.", "Glutamic acid.", "Lysine."],
+      "answer": 2,
+      "explanation": "Mì chính (bột ngọt) là muối monosodium glutamate của glutamic acid."
+    },
+    {
+      "id": "chem_c3_mcq_05",
+      "chapter": 3,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 9",
+      "prompt": "Dung dịch chất nào sau đây làm quỳ tím chuyển sang màu hồng?",
+      "options": ["Glycine.", "Lysine.", "Alanine.", "Glutamic acid."],
+      "answer": 3,
+      "explanation": "Glutamic acid có 2 nhóm -COOH và 1 nhóm -NH₂ nên dung dịch có môi trường acid, làm quỳ tím hoá hồng."
+    },
+    {
+      "id": "chem_c3_mcq_06",
+      "chapter": 3,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 8",
+      "prompt": "Để rửa sạch ống nghiệm có bám aniline, có thể tráng ống nghiệm trước bằng dung dịch nào sau đây rồi rửa lại bằng nước?",
+      "options": ["Dung dịch NaCl.", "Dung dịch HCl.", "Dung dịch NaOH.", "Nước vôi trong."],
+      "answer": 1,
+      "explanation": "Aniline ít tan trong nước nhưng phản ứng với HCl tạo muối phenylammonium chloride tan tốt trong nước."
+    },
+    {
+      "id": "chem_c3_mcq_07",
+      "chapter": 3,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 9",
+      "prompt": "Trong phân tử dipeptide Gly-Ala, số liên kết peptide (-CO-NH-) là",
+      "options": ["1.", "2.", "3.", "4."],
+      "answer": 0,
+      "explanation": "Dipeptide tạo thành từ 2 gốc α-amino acid nên có 1 liên kết peptide."
+    },
+    {
+      "id": "chem_c3_mcq_08",
+      "chapter": 3,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 10",
+      "prompt": "Đặc điểm nào sau đây đúng với đa số enzyme trong cơ thể sinh vật?",
+      "options": [
+        "Bản chất là lipid và hoạt động tối ưu ở 100°C.",
+        "Có tính chọn lọc cao, thường là protein xúc tác phản ứng sinh hoá.",
+        "Chỉ làm chậm tốc độ phản ứng hoá học.",
+        "Không bị biến tính trong môi trường acid mạnh hoặc kiềm mạnh."
+      ],
+      "answer": 1,
+      "explanation": "Hầu hết enzyme có bản chất protein, có tính chọn lọc rất cao và dễ mất hoạt tính khi pH hoặc nhiệt độ quá cao."
+    },
+    {
+      "id": "chem_c3_tf_01",
+      "chapter": 3,
+      "type": "tf",
+      "sourceTag": "SGK KNTT – Bài 8 & Bài 9",
+      "prompt": "Xét tính chất của aniline (C₆H₅NH₂) và glycine (H₂N-CH₂-COOH):",
+      "statements": [
+        { "label": "a", "text": "Aniline phản ứng với nitrous acid (HNO₂) ở nhiệt độ thấp (0–5°C) tạo muối diazonium.", "answer": true, "explanation": "Đúng, tạo muối benzenediazonium chloride." },
+        { "label": "b", "text": "Trong tinh thể rắn, glycine tồn tại chủ yếu ở dạng ion lưỡng cực H₃N⁺-CH₂-COO⁻.", "answer": true, "explanation": "Đúng, do đó amino acid có nhiệt độ nóng chảy cao và tan tốt trong nước." },
+        { "label": "c", "text": "Glycine có tính lưỡng tính, tác dụng được với cả dung dịch HCl và dung dịch NaOH.", "answer": true, "explanation": "Đúng, do có cả nhóm -NH₂ (base) và -COOH (acid)." },
+        { "label": "d", "text": "Nhỏ dung dịch nước bromine vào dung dịch aniline thấy xuất hiện kết tủa màu vàng.", "answer": false, "explanation": "Tạo 2,4,6-tribromoaniline kết tủa màu trắng." }
+      ]
+    },
+    {
+      "id": "chem_c3_tf_02",
+      "chapter": 3,
+      "type": "tf",
+      "sourceTag": "SGK KNTT – Bài 9 & Bài 10",
+      "prompt": "Xét tetrapeptide Gly-Ala-Glu-Val:",
+      "statements": [
+        { "label": "a", "text": "Trong phân tử tetrapeptide trên có 3 liên kết peptide.", "answer": true, "explanation": "Số liên kết peptide = n - 1 = 4 - 1 = 3." },
+        { "label": "b", "text": "Amino acid đầu N là Gly và amino acid đầu C là Val.", "answer": true, "explanation": "Đúng theo quy ước viết mạch peptide từ đầu N đến đầu C." },
+        { "label": "c", "text": "Thuỷ phân không hoàn toàn tetrapeptide trên thu được tối đa 3 dipeptide khác nhau.", "answer": true, "explanation": "Gồm Gly-Ala, Ala-Glu, Glu-Val." },
+        { "label": "d", "text": "Tetrapeptide trên không có phản ứng màu biuret với Cu(OH)₂ trong môi trường kiềm.", "answer": false, "explanation": "Peptide có từ 2 liên kết peptide trở lên (tripeptide trở lên) đều cho phản ứng màu biuret." }
+      ]
+    },
+    {
+      "id": "chem_c3_short_01",
+      "chapter": 3,
+      "type": "short",
+      "sourceTag": "SGK KNTT – Bài 8",
+      "prompt": "Có bao nhiêu đồng phân cấu tạo amine ứng với công thức phân tử C₃H₉N?",
+      "answer": "4",
+      "accept": ["4"],
+      "explanation": "Gồm 2 amine bậc 1 (CH₃CH₂CH₂NH₂, (CH₃)₂CHNH₂), 1 amine bậc 2 (CH₃NHCH₂CH₃), 1 amine bậc 3 ((CH₃)₃N)."
+    },
+    {
+      "id": "chem_c3_short_02",
+      "chapter": 3,
+      "type": "short",
+      "sourceTag": "SGK KNTT – Bài 9",
+      "prompt": "Phân tử khối của dipeptide Gly-Ala (với Gly = 75, Ala = 89) là bao nhiêu?",
+      "answer": "146",
+      "accept": ["146"],
+      "unit": "g/mol",
+      "explanation": "M(Gly-Ala) = 75 + 89 - 18 = 146."
+    },
+
+    {
+      "id": "chem_c4_mcq_01",
+      "chapter": 4,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 4",
+      "prompt": "Chất dẻo nào sau đây chứa nguyên tố chlorine?",
+      "options": ["PE.", "PVC.", "PS.", "PPF."],
+      "answer": 1,
+      "explanation": "PVC là poly(vinyl chloride), điều chế từ CH₂=CH-Cl."
+    },
+    {
+      "id": "chem_c4_mcq_02",
+      "chapter": 4,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 4",
+      "prompt": "Trùng hợp styrene thu được polymer có kí hiệu viết tắt là",
+      "options": ["PE.", "PP.", "PVC.", "PS."],
+      "answer": 3,
+      "explanation": "Trùng hợp styrene (C₆H₅-CH=CH₂) thu được polystyrene, viết tắt là PS."
+    },
+    {
+      "id": "chem_c4_mcq_03",
+      "chapter": 4,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 4",
+      "prompt": "PE là polymer thông dụng dùng làm màng bọc thực phẩm, túi, bao gói. PE được điều chế từ monomer nào sau đây?",
+      "options": ["Ethylene.", "Propylene.", "Styrene.", "Vinyl chloride."],
+      "answer": 0,
+      "explanation": "PE là polyethylene, trùng hợp từ ethylene (CH₂=CH₂)."
+    },
+    {
+      "id": "chem_c4_mcq_04",
+      "chapter": 4,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 4",
+      "prompt": "Cao su buna-S được sử dụng phổ biến làm lốp xe, băng tải,... Cao su buna-S được tổng hợp từ các chất nào sau đây?",
+      "options": [
+        "CH₂=CH₂ và C₆H₅-CH=CH₂.",
+        "CH₂=CH-CH=CH₂ và lưu huỳnh.",
+        "CH₂=CH-CH₂-CH₃ và C₆H₅-CH=CH₂.",
+        "CH₂=CH-CH=CH₂ và C₆H₅-CH=CH₂."
+      ],
+      "answer": 3,
+      "explanation": "Cao su buna-S được điều chế bằng đồng trùng hợp buta-1,3-diene (CH₂=CH-CH=CH₂) với styrene (C₆H₅-CH=CH₂)."
+    },
+    {
+      "id": "chem_c4_mcq_05",
+      "chapter": 4,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 12",
+      "prompt": "Polymer nào sau đây được điều chế bằng phản ứng trùng ngưng?",
+      "options": ["Polyethylene (PE).", "Poly(vinyl chloride) (PVC).", "Nylon-6,6.", "Polypropylene (PP)."],
+      "answer": 2,
+      "explanation": "Nylon-6,6 được điều chế bằng phản ứng trùng ngưng giữa adipic acid và hexamethylenediamine (có giải phóng H₂O)."
+    },
+    {
+      "id": "chem_c4_mcq_06",
+      "chapter": 4,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 13",
+      "prompt": "Loại tơ nào sau đây thuộc nhóm tơ bán tổng hợp (tơ nhân tạo)?",
+      "options": ["Tơ tằm.", "Tơ visco.", "Tơ nylon-6,6.", "Tơ nitron (olon)."],
+      "answer": 1,
+      "explanation": "Tơ visco và tơ cellulose acetate được chế biến hoá học từ polymer thiên nhiên (cellulose) nên gọi là tơ bán tổng hợp."
+    },
+    {
+      "id": "chem_c4_mcq_07",
+      "chapter": 4,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 13",
+      "prompt": "Quá trình lưu hoá cao su thiên nhiên (đun nóng cao su với lưu huỳnh) làm thay đổi cấu trúc mạch polymer theo hướng nào?",
+      "options": [
+        "Tạo thêm các cầu nối disulfide (-S-S-) hình thành mạch mạng không gian.",
+        "Cắt ngắn mạch polymer thành các monomer.",
+        "Chuyển mạch phân nhánh thành mạch thẳng hoàn toàn.",
+        "Làm cao su dễ tan hơn trong xăng và dầu."
+      ],
+      "answer": 0,
+      "explanation": "Các cầu nối -S-S- nối các mạch polyisoprene tạo cấu trúc mạng không gian, giúp cao su bền cơ học và đàn hồi tốt hơn."
+    },
+    {
+      "id": "chem_c4_mcq_08",
+      "chapter": 4,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 13",
+      "prompt": "Polymer dùng để sản xuất thuỷ tinh hữu cơ (plexiglas) là",
+      "options": ["poly(methyl methacrylate).", "poly(vinyl acetate).", "polyacrylonitrile.", "poly(phenol formaldehyde)."],
+      "answer": 0,
+      "explanation": "Thuỷ tinh hữu cơ là poly(methyl methacrylate) (PMMA), trùng hợp từ CH₂=C(CH₃)COOCH₃."
+    },
+    {
+      "id": "chem_c4_tf_01",
+      "chapter": 4,
+      "type": "tf",
+      "sourceTag": "SGK KNTT – Chương 4",
+      "prompt": "Xét các tính chất và phân loại polymer:",
+      "statements": [
+        { "label": "a", "text": "Tơ capron và tơ nylon-6,6 đều kém bền trong môi trường acid mạnh hoặc kiềm mạnh.", "answer": true, "explanation": "Đúng, vì chúng đều chứa liên kết amide (-CO-NH-) dễ bị thuỷ phân." },
+        { "label": "b", "text": "Bông, len và tơ tằm đều thuộc loại tơ tự nhiên.", "answer": true, "explanation": "Đúng." },
+        { "label": "c", "text": "Poly(phenol formaldehyde) (PPF) có cấu trúc mạch không phân nhánh và dễ nóng chảy khi đun.", "answer": false, "explanation": "Nhựa bakelite (PPF đóng rắn) có cấu trúc mạng không gian, là nhựa nhiệt rắn không nóng chảy lại." },
+        { "label": "d", "text": "Hạn chế sử dụng túi nylon khó phân huỷ và tăng tái chế giúp giảm ô nhiễm rác thải nhựa.", "answer": true, "explanation": "Đúng." }
+      ]
+    },
+    {
+      "id": "chem_c4_tf_02",
+      "chapter": 4,
+      "type": "tf",
+      "sourceTag": "SGK KNTT – Bài 12 & Bài 13",
+      "prompt": "Xét phản ứng tổng hợp một số polymer thông dụng:",
+      "statements": [
+        { "label": "a", "text": "Keo siêu dính 502 đóng rắn trong không khí ẩm nhờ phản ứng trùng hợp methyl cyanoacrylate.", "answer": true, "explanation": "Đúng (mở đầu bằng cơ chế anion với hơi ẩm)." },
+        { "label": "b", "text": "Tơ nitron (olon) được tổng hợp bằng phản ứng trùng ngưng acrylonitrile.", "answer": false, "explanation": "Acrylonitrile (CH₂=CH-CN) tham gia phản ứng trùng hợp, không phải trùng ngưng." },
+        { "label": "c", "text": "Cao su thiên nhiên có cấu tạo gồm các mắt xích isoprene ở dạng cis.", "answer": true, "explanation": "Đúng, poly(cis-isoprene)." },
+        { "label": "d", "text": "Vật liệu composite thường gồm vật liệu nền (polymer) và vật liệu cốt (sợi thuỷ tinh, sợi carbon,...).", "answer": true, "explanation": "Đúng." }
+      ]
+    },
+    {
+      "id": "chem_c4_short_01",
+      "chapter": 4,
+      "type": "short",
+      "sourceTag": "SGK KNTT – Bài 12",
+      "prompt": "Phân tử khối trung bình của một mẫu PVC là 250 000. Hệ số polymer hoá (số mắt xích trung bình) của mẫu PVC đó là bao nhiêu? (Cho M mắt xích -CH₂-CHCl- = 62,5).",
+      "answer": "4000",
+      "accept": ["4000", "4 000"],
+      "explanation": "n = 250 000 / 62,5 = 4 000."
+    },
+    {
+      "id": "chem_c4_short_02",
+      "chapter": 4,
+      "type": "short",
+      "sourceTag": "SGK KNTT – Bài 13",
+      "prompt": "Trùng hợp 5,2 tấn styrene (M = 104) với hiệu suất 80% thu được bao nhiêu tấn polystyrene (PS)?",
+      "answer": "4.16",
+      "accept": ["4,16", "4.16"],
+      "unit": "tấn",
+      "explanation": "Khối lượng PS = 5,2 × 0,80 = 4,16 tấn (bảo toàn khối lượng trong phản ứng trùng hợp)."
+    },
+
+    {
+      "id": "chem_c5_mcq_01",
+      "chapter": 5,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 5",
+      "prompt": "Cho thế điện cực chuẩn (V): E°(Mg²⁺/Mg) = -2,356; E°(Al³⁺/Al) = -1,676; E°(Fe²⁺/Fe) = -0,44; E°(Ag⁺/Ag) = +0,799. Kim loại có tính khử mạnh nhất và yếu nhất trong dãy trên lần lượt là",
+      "options": ["Mg, Ag.", "Al, Ag.", "Al, Fe.", "Mg, Fe."],
+      "answer": 0,
+      "explanation": "E° càng âm thì kim loại có tính khử càng mạnh (Mg mạnh nhất), E° càng dương thì tính khử kim loại càng yếu (Ag yếu nhất)."
+    },
+    {
+      "id": "chem_c5_mcq_02",
+      "chapter": 5,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 5",
+      "prompt": "Với 4 kim loại Mg, Al, Fe, Ag (có thế điện cực chuẩn lần lượt là -2,356 V; -1,676 V; -0,44 V; +0,799 V), số kim loại khử được ion H⁺ thành khí H₂ ở điều kiện chuẩn (E°(2H⁺/H₂) = 0 V) là",
+      "options": ["1.", "2.", "3.", "4."],
+      "answer": 2,
+      "explanation": "Các kim loại có E°(Mⁿ⁺/M) < 0 V khử được H⁺ thành H₂, gồm Mg, Al, Fe (3 kim loại)."
+    },
+    {
+      "id": "chem_c5_mcq_03",
+      "chapter": 5,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 15",
+      "prompt": "Trong pin Galvani hoạt động tự phát, quá trình xảy ra ở hai điện cực là",
+      "options": [
+        "anode xảy ra quá trình khử, cathode xảy ra quá trình oxi hoá.",
+        "anode xảy ra quá trình oxi hoá, cathode xảy ra quá trình khử.",
+        "cả hai điện cực đều xảy ra quá trình oxi hoá.",
+        "cầu muối chỉ dùng để dẫn điện tử từ cathode sang anode."
+      ],
+      "answer": 1,
+      "explanation": "Ở mọi pin điện hoá và bình điện phân: Anode luôn xảy ra sự oxi hoá, Cathode luôn xảy ra sự khử."
+    },
+    {
+      "id": "chem_c5_mcq_04",
+      "chapter": 5,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 16",
+      "prompt": "Trong công nghiệp, kim loại nhôm (Al) được sản xuất bằng phương pháp",
+      "options": [
+        "điện phân dung dịch AlCl₃.",
+        "điện phân nóng chảy Al₂O₃ (có mặt cryolite).",
+        "dùng khí CO khử Al₂O₃ ở nhiệt độ cao.",
+        "dùng kim loại Fe đẩy Al ra khỏi dung dịch Al₂(SO₄)₃."
+      ],
+      "answer": 1,
+      "explanation": "Al hoạt động mạnh nên phải điều chế bằng điện phân nóng chảy Al₂O₃."
+    },
+    {
+      "id": "chem_c5_mcq_05",
+      "chapter": 5,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 16",
+      "prompt": "Khi điện phân dung dịch CuSO₄ với các điện cực trơ (graphite/Pt), sản phẩm thu được ở cathode và anode lần lượt là",
+      "options": ["Cu và O₂.", "H₂ và O₂.", "Cu và H₂.", "Cu và SO₂."],
+      "answer": 0,
+      "explanation": "Cathode khử Cu²⁺ → Cu; Anode oxi hoá H₂O → O₂ + 4H⁺ + 4e."
+    },
+    {
+      "id": "chem_c5_mcq_06",
+      "chapter": 5,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 16",
+      "prompt": "Trong quá trình tinh luyện đồng bằng phương pháp điện phân dung dịch CuSO₄, vật liệu làm anode là",
+      "options": ["thanh đồng tinh khiết.", "thanh đồng thô (chứa tạp chất).", "thanh than chì.", "thanh sắt."],
+      "answer": 1,
+      "explanation": "Anode làm bằng đồng thô để Cu bị oxi hoá tan vào dung dịch, sau đó ion Cu²⁺ di chuyển sang cathode (đồng tinh khiết) và bị khử bám vào."
+    },
+    {
+      "id": "chem_c5_mcq_07",
+      "chapter": 5,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 15",
+      "prompt": "Nhược điểm nào sau đây thuộc về pin sơ cấp (pin khô dùng một lần)?",
+      "options": [
+        "Không sạc lại được và tiềm ẩn nguy cơ ô nhiễm môi trường nếu vứt bừa bãi.",
+        "Mật độ năng lượng cao hơn pin lithium-ion và sạc nhanh.",
+        "Chỉ hoạt động khi có ánh sáng Mặt Trời chiếu trực tiếp.",
+        "Giá thành đắt hơn rất nhiều so với pin nhiên liệu."
+      ],
+      "answer": 0,
+      "explanation": "Pin khô thông thường là pin sơ cấp không sạc lại được và chứa hoá chất/kim loại nặng cần thu gom đúng cách."
+    },
+    {
+      "id": "chem_c5_mcq_08",
+      "chapter": 5,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 15",
+      "prompt": "Cho thế điện cực chuẩn: E°(Fe²⁺/Fe) = -0,44 V; E°(Cu²⁺/Cu) = +0,34 V; E°(Fe³⁺/Fe²⁺) = +0,771 V. Ở điều kiện chuẩn, phản ứng nào sau đây tự xảy ra?",
+      "options": [
+        "Cu + Fe²⁺ → Cu²⁺ + Fe",
+        "2Fe³⁺ + Cu → 2Fe²⁺ + Cu²⁺",
+        "Fe²⁺ + 2Ag → Fe + 2Ag⁺ (biết E°(Ag⁺/Ag) = +0,799 V)",
+        "2Fe²⁺ + Cu²⁺ → 2Fe³⁺ + Cu"
+      ],
+      "answer": 1,
+      "explanation": "Theo quy tắc alpha: E°(Fe³⁺/Fe²⁺) = +0,771 V > E°(Cu²⁺/Cu) = +0,34 V nên Fe³⁺ oxi hoá được Cu thành Cu²⁺ và về Fe²⁺."
+    },
+    {
+      "id": "chem_c5_tf_01",
+      "chapter": 5,
+      "type": "tf",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 5",
+      "prompt": "Cho pin điện hoá tạo bởi hai cặp oxi hoá – khử ở điều kiện chuẩn: Pb²⁺/Pb (E° = -0,126 V) và Zn²⁺/Zn (E° = -0,762 V). Mỗi phát biểu sau đây đúng hay sai?",
+      "statements": [
+        { "label": "a", "text": "Anode (cực âm) của pin là điện cực Zn và cathode (cực dương) là điện cực Pb.", "answer": true, "explanation": "Vì E°(Zn²⁺/Zn) < E°(Pb²⁺/Pb) nên Zn là anode, Pb là cathode." },
+        { "label": "b", "text": "Phản ứng tổng quát xảy ra khi pin hoạt động là Zn + Pb²⁺ → Zn²⁺ + Pb.", "answer": true, "explanation": "Đúng, Zn bị oxi hoá thành Zn²⁺ và Pb²⁺ bị khử thành Pb." },
+        { "label": "c", "text": "Sức điện động chuẩn của pin là 0,888 V.", "answer": false, "explanation": "E°pin = E°cathode - E°anode = -0,126 - (-0,762) = 0,636 V." },
+        { "label": "d", "text": "Trong mạch ngoài, dòng electron chuyển từ điện cực Zn sang điện cực Pb.", "answer": true, "explanation": "Đúng, electron đi từ anode (cực âm) sang cathode (cực dương)." }
+      ]
+    },
+    {
+      "id": "chem_c5_tf_02",
+      "chapter": 5,
+      "type": "tf",
+      "sourceTag": "SGK KNTT – Bài 16",
+      "prompt": "Xét quá trình điện phân dung dịch NaCl bão hoà có màng ngăn xốp với điện cực trơ:",
+      "statements": [
+        { "label": "a", "text": "Tại cathode, nước bị khử tạo khí H₂ và ion OH⁻.", "answer": true, "explanation": "2H₂O + 2e → H₂↑ + 2OH⁻ (Na⁺ không bị khử trong dung dịch)." },
+        { "label": "b", "text": "Tại anode, ion Cl⁻ bị oxi hoá tạo khí Cl₂.", "answer": true, "explanation": "2Cl⁻ → Cl₂↑ + 2e." },
+        { "label": "c", "text": "Màng ngăn xốp ngăn không cho Cl₂ phản ứng với NaOH để thu được xút (NaOH) tinh khiết hơn.", "answer": true, "explanation": "Nếu không có màng ngăn, Cl₂ + 2NaOH tạo nước Javel." },
+        { "label": "d", "text": "Trong quá trình điện phân, giá trị pH của dung dịch ở ngăn cathode giảm dần.", "answer": false, "explanation": "Ngăn cathode sinh ra OH⁻ nên pH tăng dần." }
+      ]
+    },
+    {
+      "id": "chem_c5_short_01",
+      "chapter": 5,
+      "type": "short",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 5",
+      "prompt": "Cho thế điện cực chuẩn (V): E°(Fe²⁺/Fe) = -0,44; E°(Ni²⁺/Ni) = -0,257; E°(Sn²⁺/Sn) = -0,137; E°(Cu²⁺/Cu) = +0,340; E°(Ag⁺/Ag) = +0,799. Sức điện động chuẩn lớn nhất (tính bằng V) của pin điện hoá ghép từ cặp Ag⁺/Ag với một trong 4 cặp còn lại là bao nhiêu? (làm tròn đến 3 chữ số thập phân).",
+      "answer": "1.239",
+      "accept": ["1,239", "1.239"],
+      "unit": "V",
+      "explanation": "Để E°pin lớn nhất thì chọn kim loại có E° nhỏ nhất trong 4 kim loại là Fe (-0,44 V). E°pin = 0,799 - (-0,44) = 1,239 V."
+    },
+    {
+      "id": "chem_c5_short_02",
+      "chapter": 5,
+      "type": "short",
+      "sourceTag": "SGK KNTT – Bài 16",
+      "prompt": "Điện phân nóng chảy hoàn toàn 102 kg Al₂O₃ (M = 102) với hiệu suất 100% thu được tối đa bao nhiêu kg kim loại nhôm (Al = 27)?",
+      "answer": "54",
+      "accept": ["54", "54,0", "54.0"],
+      "unit": "kg",
+      "explanation": "2Al₂O₃ → 4Al + 3O₂. n(Al₂O₃) = 1000 mol → n(Al) = 2000 mol → m(Al) = 2000 × 27 g = 54 kg."
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "subject": "chemistry",
+  "semester": "HK2",
+  "title": "Hóa học 12 – Học kì 2 (Kết nối tri thức)",
+  "chapters": [
+    { "id": 6, "title": "Chương 6: Đại cương về kim loại", "lessons": "Bài 18 – Bài 23" },
+    { "id": 7, "title": "Chương 7: Nguyên tố nhóm IA và nhóm IIA", "lessons": "Bài 24 – Bài 26" },
+    { "id": 8, "title": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất", "lessons": "Bài 27 – Bài 30" }
+  ],
+  "questions": [
+    {
+      "id": "chem_c6_mcq_01",
+      "chapter": 6,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 6",
+      "prompt": "Cho các phát biểu sau về cấu tạo và liên kết kim loại:\n(1) Nguyên tử của các nguyên tố kim loại thường có từ 1 electron đến 3 electron ở lớp electron ngoài cùng.\n(2) Tất cả các nguyên tố nhóm B đều là kim loại.\n(3) Ở trạng thái rắn, đơn chất kim loại có cấu tạo tinh thể.\n(4) Các kim loại đều có bán kính nguyên tử nhỏ hơn bán kính nguyên tử các phi kim thuộc cùng một chu kì.\n(5) Liên kết kim loại được hình thành do lực hút tĩnh điện giữa các electron tự do với các ion dương kim loại trong mạng tinh thể kim loại.\nCác phát biểu đúng là",
+      "options": ["(1), (2), (3), (5).", "(1), (2), (3), (4), (5).", "(1), (2), (3).", "(1), (3), (5)."],
+      "answer": 0,
+      "explanation": "Các phát biểu đúng là (1), (2), (3), (5). Phát biểu (4) sai vì trong cùng một chu kì, nguyên tử kim loại có bán kính lớn hơn nguyên tử phi kim."
+    },
+    {
+      "id": "chem_c6_mcq_02",
+      "chapter": 6,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 6",
+      "prompt": "Kim loại nào sau đây không phản ứng hoá học với dung dịch HCl loãng?",
+      "options": ["Đồng.", "Calcium.", "Magnesium.", "Kẽm."],
+      "answer": 0,
+      "explanation": "Đồng (Cu) có thế điện cực chuẩn E°(Cu²⁺/Cu) = +0,340 V > 0 V (đứng sau H trong dãy hoạt động hoá học) nên không khử được ion H⁺ trong dung dịch HCl loãng."
+    },
+    {
+      "id": "chem_c6_mcq_03",
+      "chapter": 6,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 6",
+      "prompt": "Trường hợp nào sau đây có xảy ra phản ứng hoá học?",
+      "options": [
+        "Nhúng thanh Cu vào dung dịch NaCl.",
+        "Nhúng thanh Al vào dung dịch MgCl₂.",
+        "Nhúng thanh Ag vào dung dịch FeSO₄.",
+        "Nhúng thanh Cu vào dung dịch AgNO₃."
+      ],
+      "answer": 3,
+      "explanation": "E°(Cu²⁺/Cu) = +0,340 V < E°(Ag⁺/Ag) = +0,799 V nên Cu khử được ion Ag⁺: Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag."
+    },
+    {
+      "id": "chem_c6_mcq_04",
+      "chapter": 6,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 6",
+      "prompt": "Cho các phản ứng xảy ra ở điều kiện chuẩn:\nFe + CuSO₄ → FeSO₄ + Cu\nCu + Fe₂(SO₄)₃ → 2FeSO₄ + CuSO₄\nSự sắp xếp các cặp oxi hoá – khử nào sau đây đúng theo thứ tự tăng dần thế điện cực chuẩn?",
+      "options": [
+        "Fe²⁺/Fe; Cu²⁺/Cu; Fe³⁺/Fe²⁺.",
+        "Fe³⁺/Fe²⁺; Cu²⁺/Cu; Fe²⁺/Fe.",
+        "Cu²⁺/Cu; Fe²⁺/Fe; Fe³⁺/Fe²⁺.",
+        "Cu²⁺/Cu; Fe³⁺/Fe²⁺; Fe²⁺/Fe."
+      ],
+      "answer": 0,
+      "explanation": "Fe khử được Cu²⁺ nên E°(Fe²⁺/Fe) < E°(Cu²⁺/Cu); Cu khử được Fe³⁺ về Fe²⁺ nên E°(Cu²⁺/Cu) < E°(Fe³⁺/Fe²⁺). Thứ tự tăng dần là Fe²⁺/Fe < Cu²⁺/Cu < Fe³⁺/Fe²⁺."
+    },
+    {
+      "id": "chem_c6_mcq_05",
+      "chapter": 6,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 19",
+      "prompt": "Ở điều kiện thường, kim loại nào sau đây có độ dẫn điện và dẫn nhiệt tốt nhất trong tất cả các kim loại?",
+      "options": ["Đồng (Cu).", "Nhôm (Al).", "Vàng (Au).", "Bạc (Ag)."],
+      "answer": 3,
+      "explanation": "Thứ tự dẫn điện của các kim loại phổ biến giảm dần: Ag > Cu > Au > Al > Fe. Bạc (Ag) dẫn điện và dẫn nhiệt tốt nhất."
+    },
+    {
+      "id": "chem_c6_mcq_06",
+      "chapter": 6,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 20",
+      "prompt": "Nguyên tắc chung để điều chế các kim loại hoạt động hoá học mạnh (như Na, Mg, Al) trong công nghiệp là",
+      "options": [
+        "điện phân dung dịch muối của chúng với điện cực trơ.",
+        "điện phân nóng chảy hợp chất (muối halide hoặc oxide) của chúng.",
+        "dùng khí CO hoặc H₂ khử oxide của chúng ở nhiệt độ cao.",
+        "dùng kim loại hoạt động hơn đẩy ion kim loại ra khỏi dung dịch muối."
+      ],
+      "answer": 1,
+      "explanation": "Ion của kim loại hoạt động mạnh rất khó bị khử bằng chất khử thông thường hoặc từ dung dịch nước, nên phải dùng phương pháp điện phân nóng chảy."
+    },
+    {
+      "id": "chem_c6_mcq_07",
+      "chapter": 6,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 21",
+      "prompt": "Khi so sánh tính chất của hợp kim với các kim loại thành phần tạo nên nó, nhận định nào sau đây thường đúng?",
+      "options": [
+        "Hợp kim thường có độ cứng lớn hơn và độ dẻo kém hơn kim loại thành phần.",
+        "Hợp kim luôn có nhiệt độ nóng chảy cao hơn tất cả kim loại thành phần.",
+        "Hợp kim dẫn điện và dẫn nhiệt tốt hơn kim loại nguyên chất thành phần.",
+        "Tính chất hoá học của hợp kim khác hoàn toàn với kim loại thành phần."
+      ],
+      "answer": 0,
+      "explanation": "Do cấu trúc mạng tinh thể bị biến dạng khi pha tạp nguyên tử khác kích thước, hợp kim thường cứng hơn, giòn/kém dẻo hơn và dẫn điện kém hơn kim loại nguyên chất; tính chất hoá học tương tự kim loại thành phần."
+    },
+    {
+      "id": "chem_c6_mcq_08",
+      "chapter": 6,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 22",
+      "prompt": "Để chống ăn mòn cho vỏ tàu biển bằng thép (chứa chủ yếu Fe), người ta thường gắn thêm các tấm kẽm (Zn) vào mặt ngoài phần vỏ ngâm dưới nước biển. Đây là biện pháp bảo vệ kim loại bằng phương pháp",
+      "options": [
+        "phủ bề mặt bằng sơn chống gỉ.",
+        "mạ điện phân lớp bảo vệ.",
+        "điện hoá (sử dụng anode hi sinh).",
+        "tạo hợp kim không gỉ."
+      ],
+      "answer": 2,
+      "explanation": "Zn có tính khử mạnh hơn Fe nên khi nối với vỏ thép trong nước biển (chất điện li), Zn đóng vai trò anode hi sinh bị ăn mòn thay cho vỏ tàu thép."
+    },
+    {
+      "id": "chem_c6_tf_01",
+      "chapter": 6,
+      "type": "tf",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 6",
+      "prompt": "Nhúng hai thanh kẽm giống nhau vào hai cốc (1) và (2) cùng chứa 5 mL dung dịch HCl 1 M. Nhỏ thêm vào cốc (2) vài giọt dung dịch CuSO₄ 1 M. Mỗi phát biểu sau đây đúng hay sai?",
+      "statements": [
+        { "label": "a", "text": "Ở cốc (1), thanh kẽm chỉ bị ăn mòn hoá học do phản ứng trực tiếp với dung dịch HCl.", "answer": true, "explanation": "Không có cặp điện cực khác nhau nên cốc (1) chỉ xảy ra ăn mòn hoá học." },
+        { "label": "b", "text": "Ở cốc (2), Cu sinh ra bám trên thanh Zn tạo nên pin điện hoá Zn – Cu, dẫn tới xảy ra ăn mòn điện hoá học.", "answer": true, "explanation": "Zn đẩy Cu²⁺ tạo kim loại Cu bám trực tiếp lên Zn trong môi trường điện li HCl → đủ 3 điều kiện ăn mòn điện hoá." },
+        { "label": "c", "text": "Tốc độ thoát khí H₂ ở cốc (2) chậm hơn so với ở cốc (1).", "answer": false, "explanation": "Ăn mòn điện hoá xảy ra nhanh hơn nhiều so với ăn mòn hoá học nên khí H₂ ở cốc (2) thoát ra nhanh hơn." },
+        { "label": "d", "text": "Trong quá trình ăn mòn điện hoá ở cốc (2), thanh kẽm đóng vai trò cực âm (anode) và bị oxi hoá thành Zn²⁺.", "answer": true, "explanation": "Ở anode Zn: Zn → Zn²⁺ + 2e; còn ion H⁺ nhận electron ở bề mặt Cu tạo khí H₂." }
+      ]
+    },
+    {
+      "id": "chem_c6_tf_02",
+      "chapter": 6,
+      "type": "tf",
+      "sourceTag": "SGK KNTT – Bài 20",
+      "prompt": "Xét các phương pháp tách và tái chế kim loại trong thực tiễn:",
+      "statements": [
+        { "label": "a", "text": "Có thể tách kim loại đồng từ dung dịch CuSO₄ bằng phương pháp thuỷ luyện (dùng Fe đẩy Cu) hoặc điện phân dung dịch.", "answer": true, "explanation": "Cu là kim loại hoạt động yếu nên tách được bằng cả thuỷ luyện và điện phân dung dịch." },
+        { "label": "b", "text": "Trong công nghiệp luyện kim, khí CO được dùng để khử iron(III) oxide (Fe₂O₃) ở nhiệt độ cao theo phương pháp nhiệt luyện.", "answer": true, "explanation": "Phản ứng trong lò cao dùng CO khử quặng sắt oxide thành Fe." },
+        { "label": "c", "text": "Cho kim loại sodium (Na) vào dung dịch CuSO₄ sẽ thu được kết tủa kim loại Cu tinh khiết.", "answer": false, "explanation": "Na phản ứng trước với nước tạo NaOH và H₂, sau đó NaOH tạo kết tủa Cu(OH)₂ màu xanh chứ không thu được Cu." },
+        { "label": "d", "text": "Việc tái chế sắt, nhôm, đồng từ phế liệu giúp tiết kiệm khoáng sản, năng lượng và giảm thiểu ô nhiễm môi trường.", "answer": true, "explanation": "Tái chế kim loại tiêu tốn ít năng lượng hơn nhiều so với sản xuất từ quặng nguyên sinh." }
+      ]
+    },
+    {
+      "id": "chem_c6_short_01",
+      "chapter": 6,
+      "type": "short",
+      "sourceTag": "SGK KNTT – Bài 20",
+      "prompt": "Khử hoàn toàn 16 gam iron(III) oxide (Fe₂O₃, M = 160) bằng khí CO dư ở nhiệt độ cao theo phương pháp nhiệt luyện. Khối lượng kim loại sắt (Fe = 56) thu được tối đa là bao nhiêu gam?",
+      "answer": "11.2",
+      "accept": ["11,2", "11.2"],
+      "unit": "g",
+      "explanation": "Fe₂O₃ + 3CO → 2Fe + 3CO₂. n(Fe₂O₃) = 16 / 160 = 0,1 mol → n(Fe) = 0,2 mol → m(Fe) = 0,2 × 56 = 11,2 g."
+    },
+    {
+      "id": "chem_c6_short_02",
+      "chapter": 6,
+      "type": "short",
+      "sourceTag": "SGK KNTT – Bài 19",
+      "prompt": "Ngâm một đinh sắt sạch (dư) vào 200 mL dung dịch CuSO₄ 0,5 M. Sau khi phản ứng xảy ra hoàn toàn, khối lượng kim loại đồng (Cu = 64) bám lên đinh sắt tối đa là bao nhiêu gam?",
+      "answer": "6.4",
+      "accept": ["6,4", "6.4"],
+      "unit": "g",
+      "explanation": "Fe + CuSO₄ → FeSO₄ + Cu. n(CuSO₄) = 0,2 × 0,5 = 0,1 mol → n(Cu) = 0,1 mol → m(Cu) = 0,1 × 64 = 6,4 g."
+    },
+
+    {
+      "id": "chem_c7_mcq_01",
+      "chapter": 7,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 7",
+      "prompt": "Khi so sánh kim loại nhóm IA với các kim loại khác trong cùng chu kì, nhận định nào sau đây không đúng?",
+      "options": [
+        "Có tính khử mạnh nhất.",
+        "Có thế điện cực chuẩn âm nhất.",
+        "Có bán kính nguyên tử lớn nhất.",
+        "Có nhiều electron hoá trị nhất."
+      ],
+      "answer": 3,
+      "explanation": "Kim loại nhóm IA chỉ có 1 electron lớp ngoài cùng (ns¹) nên có số electron hoá trị ít nhất trong chu kì."
+    },
+    {
+      "id": "chem_c7_mcq_02",
+      "chapter": 7,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 7",
+      "prompt": "Trong quá trình Solvay, ở giai đoạn tạo thành NaHCO₃ tồn tại cân bằng sau:\nNaCl + NH₃ + CO₂ + H₂O ⇌ NaHCO₃ + NH₄Cl\nKhi làm lạnh dung dịch trên, muối bị tách ra khỏi dung dịch là",
+      "options": ["NaHCO₃.", "NH₄Cl.", "NaCl.", "NH₄HCO₃."],
+      "answer": 0,
+      "explanation": "Ở nhiệt độ thấp, NaHCO₃ có độ tan nhỏ nhất trong các muối có mặt nên kết tinh tách ra trước; nung NaHCO₃ thu được Na₂CO₃."
+    },
+    {
+      "id": "chem_c7_mcq_03",
+      "chapter": 7,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 7",
+      "prompt": "Độ tan trong nước của dãy muối sulfate từ MgSO₄ đến BaSO₄ biến đổi như thế nào?",
+      "options": ["Tăng dần.", "Giảm dần.", "Không có quy luật.", "Không đổi."],
+      "answer": 1,
+      "explanation": "Từ MgSO₄ đến BaSO₄ độ tan giảm dần: MgSO₄ dễ tan, CaSO₄ ít tan, SrSO₄ và BaSO₄ hầu như không tan."
+    },
+    {
+      "id": "chem_c7_mcq_04",
+      "chapter": 7,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 7",
+      "prompt": "Độ bền nhiệt trong dãy muối carbonate từ MgCO₃ đến BaCO₃ biến đổi như thế nào?",
+      "options": ["Tăng dần.", "Giảm dần.", "Không có quy luật.", "Không đổi."],
+      "answer": 0,
+      "explanation": "Từ BeCO₃/MgCO₃ đến BaCO₃, bán kính ion kim loại M²⁺ tăng nên độ phân cực đối với anion CO₃²⁻ giảm, làm độ bền nhiệt của muối carbonate tăng dần."
+    },
+    {
+      "id": "chem_c7_mcq_05",
+      "chapter": 7,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 7",
+      "prompt": "Nguyên tắc làm mềm nước cứng là làm giảm nồng độ của các ion nào sau đây?",
+      "options": [
+        "Ion sulfate và ion chloride.",
+        "Ion nitrate và ion hydrogencarbonate.",
+        "Ion magnesium và ion calcium.",
+        "Ion sodium và ion potassium."
+      ],
+      "answer": 2,
+      "explanation": "Nước cứng là nước chứa nhiều ion Ca²⁺ và Mg²⁺; làm mềm nước cứng là loại bỏ bớt hai ion này (bằng kết tủa hoặc trao đổi ion)."
+    },
+    {
+      "id": "chem_c7_mcq_06",
+      "chapter": 7,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 24 & 25",
+      "prompt": "Khi đốt các hợp chất chứa ion Na⁺, K⁺, Ca²⁺, Ba²⁺ trên ngọn lửa không màu, màu ngọn lửa quan sát được lần lượt là",
+      "options": [
+        "vàng, tím nhạt, đỏ cam, lục.",
+        "đỏ tía, vàng, đỏ cam, lục.",
+        "vàng, đỏ son, tím nhạt, xanh lam.",
+        "đỏ cam, tím nhạt, vàng, lục."
+      ],
+      "answer": 0,
+      "explanation": "Màu ngọn lửa đặc trưng: Li⁺ đỏ tía, Na⁺ vàng, K⁺ tím nhạt, Ca²⁺ đỏ cam, Sr²⁺ đỏ son, Ba²⁺ lục."
+    },
+    {
+      "id": "chem_c7_mcq_07",
+      "chapter": 7,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 24",
+      "prompt": "Trong phòng thí nghiệm, kim loại kiềm như Na, K thường được bảo quản bằng cách ngâm chìm trong",
+      "options": ["nước cất.", "dung dịch NaCl bão hoà.", "dầu hoả.", "cồn 96°."],
+      "answer": 2,
+      "explanation": "Kim loại nhóm IA phản ứng rất mạnh với nước, oxygen và alcohol, nên được ngâm trong dầu hoả để cách li với không khí ẩm."
+    },
+    {
+      "id": "chem_c7_mcq_08",
+      "chapter": 7,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 25",
+      "prompt": "Nước có tính cứng tạm thời (chứa nhiều Ca²⁺, Mg²⁺ và HCO₃⁻) có thể được làm mềm bằng cách đơn giản nào sau đây?",
+      "options": [
+        "Đun sôi nước (rồi lọc bỏ kết tủa).",
+        "Sục khí CO₂ dư vào nước.",
+        "Thêm dung dịch HCl loãng.",
+        "Thêm dung dịch NaCl."
+      ],
+      "answer": 0,
+      "explanation": "Khi đun sôi, ion HCO₃⁻ bị nhiệt phân tạo CO₃²⁻ kết tủa CaCO₃ và MgCO₃ (hoặc Mg(OH)₂), làm giảm nồng độ Ca²⁺ và Mg²⁺."
+    },
+    {
+      "id": "chem_c7_tf_01",
+      "chapter": 7,
+      "type": "tf",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 7",
+      "prompt": "Trong công nghiệp, quá trình nung vôi được thực hiện theo phản ứng: CaCO₃(s) → CaO(s) + CO₂(g) với biến thiên enthalpy chuẩn ΔrH°₂₉₈ = +179,2 kJ.",
+      "statements": [
+        { "label": "a", "text": "Quá trình nung vôi là quá trình thu nhiệt nên cần cung cấp nhiệt liên tục.", "answer": true, "explanation": "ΔrH°₂₉₈ = +179,2 kJ > 0 nên phản ứng thu nhiệt." },
+        { "label": "b", "text": "Vôi sống (CaO) là nguyên liệu quan trọng để khử chua đất trồng trọt, xử lí nước thải và sản xuất vật liệu xây dựng.", "answer": true, "explanation": "CaO tác dụng với nước tạo Ca(OH)₂ có tính base dùng trung hoà acid trong đất và nước thải." },
+        { "label": "c", "text": "Lò nung vôi thủ công thải nhiều khí CO₂ và bụi, gây ô nhiễm không khí và gia tăng hiệu ứng nhà kính.", "answer": true, "explanation": "Đốt nhiên liệu và phân huỷ CaCO₃ phát thải lớn lượng CO₂ và khói bụi nếu không xử lí." },
+        { "label": "d", "text": "Ở điều kiện thường, beryllium (Be) phản ứng mãnh liệt với nước tương tự calcium và barium.", "answer": false, "explanation": "Ở điều kiện thường, Be không phản ứng với nước, Mg phản ứng rất chậm, còn Ca, Sr, Ba phản ứng mạnh." }
+      ]
+    },
+    {
+      "id": "chem_c7_tf_02",
+      "chapter": 7,
+      "type": "tf",
+      "sourceTag": "SGK KNTT – Bài 24",
+      "prompt": "Xét đơn chất và hợp chất của các nguyên tố kim loại nhóm IA (Li, Na, K, Rb, Cs):",
+      "statements": [
+        { "label": "a", "text": "Từ Li đến Cs, nhiệt độ nóng chảy và nhiệt độ sôi có xu hướng giảm dần.", "answer": true, "explanation": "Bán kính nguyên tử tăng làm mật độ electron và độ bền liên kết kim loại giảm dần." },
+        { "label": "b", "text": "Từ Li đến Cs, mức độ phản ứng với nước, O₂ và Cl₂ giảm dần.", "answer": false, "explanation": "Tính khử tăng dần từ Li đến Cs nên mức độ phản ứng tăng dần." },
+        { "label": "c", "text": "Sodium hydrogencarbonate (NaHCO₃) được dùng làm bột nở trong thực phẩm và làm thuốc giảm đau dạ dày do thừa acid.", "answer": true, "explanation": "HCO₃⁻ trung hoà bớt HCl dư trong dạ dày và dễ phân huỷ sinh khí CO₂ giúp bánh xốp." },
+        { "label": "d", "text": "Phản ứng điện phân dung dịch NaCl bão hoà có màng ngăn là cơ sở của công nghiệp chlorine – kiềm.", "answer": true, "explanation": "2NaCl + 2H₂O → 2NaOH + H₂↑ + Cl₂↑ (đpdd có màng ngăn)." }
+      ]
+    },
+    {
+      "id": "chem_c7_short_01",
+      "chapter": 7,
+      "type": "short",
+      "sourceTag": "SGK KNTT – Bài 25",
+      "prompt": "Nung hoàn toàn 50 kg đá vôi chứa 80% khối lượng CaCO₃ (M = 100), phần còn lại là tạp chất trơ không bị phân huỷ. Khối lượng vôi sống CaO (M = 56) nguyên chất thu được là bao nhiêu kg?",
+      "answer": "22.4",
+      "accept": ["22,4", "22.4"],
+      "unit": "kg",
+      "explanation": "m(CaCO₃) = 50 × 80% = 40 kg → n(CaCO₃) = 0,4 kmol → m(CaO) = 0,4 × 56 = 22,4 kg."
+    },
+    {
+      "id": "chem_c7_short_02",
+      "chapter": 7,
+      "type": "short",
+      "sourceTag": "SGK KNTT – Bài 25",
+      "prompt": "Một mẫu nước cứng chứa ion Ca²⁺ nồng độ 0,002 M và ion Mg²⁺ nồng độ 0,003 M (cùng với Cl⁻, SO₄²⁻). Để làm kết tủa hoàn toàn Ca²⁺ và Mg²⁺ trong 10 lít mẫu nước trên bằng Na₂CO₃ (M = 106), khối lượng Na₂CO₃ tối thiểu cần dùng là bao nhiêu gam?",
+      "answer": "5.3",
+      "accept": ["5,3", "5.3"],
+      "unit": "g",
+      "explanation": "Tổng số mol ion Ca²⁺ và Mg²⁺ trong 10 lít nước là 10 × (0,002 + 0,003) = 0,05 mol. Cần tối thiểu 0,05 mol Na₂CO₃ → m = 0,05 × 106 = 5,3 g."
+    },
+
+    {
+      "id": "chem_c8_mcq_01",
+      "chapter": 8,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 8",
+      "prompt": "Cấu hình electron của ion Fe²⁺ (biết Z(Fe) = 26) là",
+      "options": [
+        "1s²2s²2p⁶3s²3p⁶3d⁶4s².",
+        "1s²2s²2p⁶3s²3p⁶3d⁶.",
+        "1s²2s²2p⁶3s²3p⁶4s²3d⁶.",
+        "1s²2s²2p⁶3s²3p⁶3d⁴4s²."
+      ],
+      "answer": 1,
+      "explanation": "Nguyên tử Fe (Z = 26) có cấu hình 1s²2s²2p⁶3s²3p⁶3d⁶4s². Khi nhường 2 electron ở phân lớp ngoài cùng 4s tạo Fe²⁺: 1s²2s²2p⁶3s²3p⁶3d⁶."
+    },
+    {
+      "id": "chem_c8_mcq_02",
+      "chapter": 8,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 8",
+      "prompt": "Phát biểu nào sau đây đúng?",
+      "options": [
+        "Cấu hình electron của nguyên tử kim loại chuyển tiếp dãy thứ nhất đều có phân lớp 3d chưa bão hoà.",
+        "Tất cả các nguyên tố chuyển tiếp dãy thứ nhất đều là kim loại.",
+        "Tất cả các nguyên tố thuộc nhóm B, chu kì 4 đều là nguyên tố chuyển tiếp dãy thứ nhất.",
+        "Tất cả các kim loại chuyển tiếp dãy thứ nhất đều là kim loại nặng."
+      ],
+      "answer": 1,
+      "explanation": "9 nguyên tố chuyển tiếp dãy thứ nhất (từ Sc, Z = 21 đến Cu, Z = 29) đều là kim loại. (A) sai vì Cu có 3d¹⁰ bão hoà; (C) sai vì Zn thuộc nhóm IIB (Z = 30) không xếp vào dãy chuyển tiếp thứ nhất; (D) sai vì Sc và Ti có khối lượng riêng nhỏ hơn 5 g/cm³."
+    },
+    {
+      "id": "chem_c8_mcq_03",
+      "chapter": 8,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 8",
+      "prompt": "Phát biểu nào sau đây đúng về dãy kim loại chuyển tiếp thứ nhất?",
+      "options": [
+        "Các kim loại chuyển tiếp dãy thứ nhất đều có nhiệt độ nóng chảy cao hơn các kim loại nhóm IA và nhóm IIA.",
+        "Các kim loại chuyển tiếp dãy thứ nhất có xu hướng thể hiện nhiều trạng thái oxi hoá.",
+        "Tất cả hợp chất của kim loại chuyển tiếp dãy thứ nhất đều có màu.",
+        "Cấu hình electron của nguyên tử kim loại chuyển tiếp dãy thứ nhất đều có phân lớp 4s đã bão hoà."
+      ],
+      "answer": 1,
+      "explanation": "Do năng lượng các phân lớp 3d và 4s gần nhau nên kim loại chuyển tiếp dãy thứ nhất thường có nhiều trạng thái oxi hoá. Cr (3d⁵4s¹) và Cu (3d¹⁰4s¹) có 4s chưa bão hoà; một số hợp chất như TiO₂, ScCl₃ không màu."
+    },
+    {
+      "id": "chem_c8_mcq_04",
+      "chapter": 8,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 8",
+      "prompt": "Trong phức chất [PtCl₂(NH₃)₂], nguyên tử trung tâm và các phối tử lần lượt là",
+      "options": [
+        "nguyên tử trung tâm Pt (Pt²⁺); các phối tử Cl⁻ và NH₃.",
+        "nguyên tử trung tâm NH₃; các phối tử Pt và Cl⁻.",
+        "nguyên tử trung tâm Cl⁻; các phối tử Pt và NH₃.",
+        "nguyên tử trung tâm Pt; các phối tử Cl₂ và N₂H₆."
+      ],
+      "answer": 0,
+      "explanation": "Trong [PtCl₂(NH₃)₂], ion kim loại Pt²⁺ (Pt) đóng vai trò nguyên tử trung tâm, liên kết với 2 phối tử Cl⁻ và 2 phối tử NH₃."
+    },
+    {
+      "id": "chem_c8_mcq_05",
+      "chapter": 8,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 8",
+      "prompt": "Dạng hình học phổ biến có thể có của phức chất có công thức tổng quát [ML₄] (bỏ qua điện tích của phức chất) là",
+      "options": [
+        "đường thẳng hoặc tam giác phẳng.",
+        "tứ diện hoặc vuông phẳng.",
+        "bát diện đều.",
+        "lăng trụ lục giác."
+      ],
+      "answer": 1,
+      "explanation": "Phức chất [ML₄] có số phối trí 4 nên thường có dạng hình học tứ diện (như [Zn(OH)₄]²⁻) hoặc vuông phẳng (như [PtCl₄]²⁻, [PtCl₂(NH₃)₂])."
+    },
+    {
+      "id": "chem_c8_mcq_06",
+      "chapter": 8,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 27",
+      "prompt": "Có thể nhận biết sự có mặt của ion Cu²⁺ và ion Fe³⁺ trong từng dung dịch riêng biệt bằng dung dịch kiềm (như NaOH) nhờ hiện tượng tạo kết tủa lần lượt có màu",
+      "options": [
+        "trắng xanh và vàng lục.",
+        "xanh nhạt và nâu đỏ.",
+        "nâu đỏ và xanh nhạt.",
+        "đen và trắng keo."
+      ],
+      "answer": 1,
+      "explanation": "Cu(OH)₂ kết tủa màu xanh nhạt; Fe(OH)₃ kết tủa màu nâu đỏ."
+    },
+    {
+      "id": "chem_c8_mcq_07",
+      "chapter": 8,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Bài 28",
+      "prompt": "Trong phức chất aqua [Cu(H₂O)₆]²⁺, liên kết giữa mỗi phân tử H₂O với ion Cu²⁺ được hình thành bằng cách",
+      "options": [
+        "H₂O nhận cặp electron từ orbital d của Cu²⁺ tạo liên kết ion.",
+        "H₂O cho cặp electron chưa liên kết trên nguyên tử O vào orbital trống của Cu²⁺ tạo liên kết cho – nhận.",
+        "góp chung 2 electron giữa H và Cu²⁺ tạo liên kết kim loại.",
+        "tạo cầu nối hydrogen giữa các nguyên tử Cu²⁺ với nhau."
+      ],
+      "answer": 1,
+      "explanation": "Phối tử H₂O dùng cặp electron chưa liên kết của nguyên tử O đưa vào orbital trống của nguyên tử trung tâm Cu²⁺ tạo liên kết cho – nhận."
+    },
+    {
+      "id": "chem_c8_mcq_08",
+      "chapter": 8,
+      "type": "mcq",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 8",
+      "prompt": "Nhỏ từ từ dung dịch NH₃ vào ống nghiệm chứa kết tủa AgCl thu được phức chất [Ag(NH₃)₂]⁺. Dấu hiệu chứng tỏ phản ứng tạo phức chất đã xảy ra là",
+      "options": [
+        "kết tủa trắng AgCl tan dần tạo dung dịch đồng nhất, không màu.",
+        "xuất hiện kết tủa mới màu vàng đậm và khí mùi khai.",
+        "dung dịch chuyển sang màu tím sẫm và sủi bọt khí H₂.",
+        "kết tủa chuyển sang màu xanh lam đậm."
+      ],
+      "answer": 0,
+      "explanation": "Sự tạo thành phức chất [Ag(NH₃)₂]⁺ tan được làm kết tủa trắng AgCl tan dần: AgCl(s) + 2NH₃(aq) → [Ag(NH₃)₂]⁺(aq) + Cl⁻(aq)."
+    },
+    {
+      "id": "chem_c8_tf_01",
+      "chapter": 8,
+      "type": "tf",
+      "sourceTag": "SGK KNTT – Bài 27",
+      "prompt": "Xét dãy kim loại chuyển tiếp thứ nhất (từ Sc, Z = 21 đến Cu, Z = 29) và phương pháp chuẩn độ ion Fe²⁺:",
+      "statements": [
+        { "label": "a", "text": "Dãy kim loại chuyển tiếp thứ nhất gồm 9 nguyên tố thuộc chu kì 4, có cấu hình electron hoá trị dạng 3d¹⁻¹⁰4s¹⁻².", "answer": true, "explanation": "Từ Sc (3d¹4s²) đến Cu (3d¹⁰4s¹) gồm 9 nguyên tố thuộc chu kì 4." },
+        { "label": "b", "text": "Các kim loại chuyển tiếp dãy thứ nhất thường có nhiệt độ nóng chảy cao, độ cứng lớn hơn các kim loại nhóm IA và IIA cùng chu kì.", "answer": true, "explanation": "Do có nhiều electron tham gia liên kết kim loại và bán kính nguyên tử nhỏ hơn." },
+        { "label": "c", "text": "Có thể xác định nồng độ dung dịch FeSO₄ bằng cách chuẩn độ với dung dịch KMnO₄ trong môi trường acid H₂SO₄ loãng.", "answer": true, "explanation": "Phản ứng: 5Fe²⁺ + MnO₄⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H₂O xảy ra nhanh và hoàn toàn ở nhiệt độ thường." },
+        { "label": "d", "text": "Tại điểm dừng chuẩn độ Fe²⁺ bằng dung dịch KMnO₄ (nhỏ từ burette xuống bình tam giác chứa FeSO₄/H₂SO₄), dung dịch chuyển từ màu tím sang không màu.", "answer": false, "explanation": "Dung dịch trong bình tam giác ban đầu gần như không màu; khi dư 1 giọt KMnO₄, dung dịch chuyển sang màu hồng nhạt bền." }
+      ]
+    },
+    {
+      "id": "chem_c8_tf_02",
+      "chapter": 8,
+      "type": "tf",
+      "sourceTag": "SGK KNTT – Ôn tập Chương 8",
+      "prompt": "Cho phức chất [Zn(OH)₄]²⁻ và phản ứng thế phối tử: [PtCl₄]²⁻ + 2NH₃ → [PtCl₂(NH₃)₂] + 2Cl⁻.",
+      "statements": [
+        { "label": "a", "text": "Trong phức chất [Zn(OH)₄]²⁻, nguyên tử trung tâm là Zn (Zn²⁺) liên kết với 4 phối tử OH⁻.", "answer": true, "explanation": "Số lượng phối tử OH⁻ quanh Zn²⁺ là 4." },
+        { "label": "b", "text": "Trong phản ứng trên, có 2 phối tử Cl⁻ trong phức chất [PtCl₄]²⁻ đã bị thay thế bởi 2 phối tử NH₃.", "answer": true, "explanation": "Số lượng phối tử Cl⁻ giảm từ 4 xuống 2 và có 2 phối tử NH₃ đi vào cầu nội." },
+        { "label": "c", "text": "Phức chất [PtCl₂(NH₃)₂] có đồng phân hình học cis – trans; đồng phân cis (cisplatin) được ứng dụng trong y học để điều trị ung thư.", "answer": true, "explanation": "Cisplatin là phức vuông phẳng có 2 phối tử NH₃ nằm cùng phía, được dùng làm thuốc hoá trị ung thư." },
+        { "label": "d", "text": "Trong dung dịch nước, các ion kim loại chuyển tiếp chỉ tồn tại ở dạng ion đơn tự do chứ không tạo phức chất aqua.", "answer": false, "explanation": "Trong dung dịch nước, các ion kim loại chuyển tiếp tạo phức chất aqua (hầu hết có dạng bát diện như [Cu(H₂O)₆]²⁺, [Fe(H₂O)₆]³⁺)." }
+      ]
+    },
+    {
+      "id": "chem_c8_short_01",
+      "chapter": 8,
+      "type": "short",
+      "sourceTag": "SGK KNTT – Bài 28",
+      "prompt": "Trong phức chất bát diện [Co(NH₃)₅Cl]²⁺, tổng số phối tử liên kết với nguyên tử trung tâm cobalt là bao nhiêu?",
+      "answer": "6",
+      "accept": ["6"],
+      "unit": "phối tử",
+      "explanation": "Phức chất [Co(NH₃)₅Cl]²⁺ gồm 5 phối tử NH₃ và 1 phối tử Cl⁻ → tổng cộng có 6 phối tử."
+    },
+    {
+      "id": "chem_c8_short_02",
+      "chapter": 8,
+      "type": "short",
+      "sourceTag": "SGK KNTT – Bài 27",
+      "prompt": "Chuẩn độ 10,0 mL dung dịch FeSO₄ (đã acid hoá bằng H₂SO₄ loãng dư) thì dùng vừa hết 20,0 mL dung dịch KMnO₄ 0,02 M. Nồng độ mol (mol/L) của dung dịch FeSO₄ là bao nhiêu?",
+      "answer": "0.2",
+      "accept": ["0,2", "0.2", "0,20", "0.20"],
+      "unit": "M",
+      "explanation": "5Fe²⁺ + MnO₄⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H₂O. n(KMnO₄) = 0,020 × 0,02 = 0,0004 mol → n(Fe²⁺) = 5 × 0,0004 = 0,002 mol → C_M(FeSO₄) = 0,002 / 0,010 = 0,2 M."
+    }
+  ]
+}
